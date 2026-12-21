@@ -1,0 +1,25 @@
+name: Auto Telegram Quiz Poll
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+jobs:
+  post-poll:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Extract poll files from zip
+        run: |
+          if [ -f Studybuzz_Direct_Upload.zip ]; then
+            unzip -o Studybuzz_Direct_Upload.zip community-poll.js scripts/auto_telegram_poll.py
+          fi
+      - name: Post Telugu Quiz Poll to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 scripts/auto_telegram_poll.py
