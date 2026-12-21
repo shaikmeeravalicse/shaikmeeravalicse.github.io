@@ -1,0 +1,58 @@
+name: Auto Telegram Daily Hub (Morning/Poster/Evening/YouTube)
+
+on:
+  schedule:
+    - cron: '0 2 * * *'   # 7:30 AM IST — Morning 5Q Mini-Test + Links
+    - cron: '0 3 * * *'   # 8:30 AM IST — Top 5 PIB/CA Telugu Poster PNG
+    - cron: '30 13 * * *' # 7:00 PM IST — Evening App Features Guide + Links
+    - cron: '15 * * * *'  # Hourly — New YouTube Video/Short Auto-Alert
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Run mode (morning, poster, evening, youtube)'
+        required: true
+        default: 'poster'
+        type: choice
+        options:
+          - morning
+          - poster
+          - evening
+          - youtube
+
+jobs:
+  daily-hub:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Unzip app pack if script not extracted
+        run: |
+          if [ ! -f scripts/auto_telegram_daily_hub.py ] && [ -f Studybuzz_Direct_Upload.zip ]; then
+            unzip -oq Studybuzz_Direct_Upload.zip
+          fi
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install Pillow & Telugu Noto Font (for Poster)
+        run: |
+          pip install -q pillow
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core || true
+      - name: Run Telegram Daily Hub
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          INPUT_MODE: ${{ github.event.inputs.mode }}
+        run: |
+          MODE="$INPUT_MODE"
+          if [ -z "$MODE" ]; then
+            case "$EVENT_SCHEDULE" in
+              "0 2 * * *") MODE="morning" ;;
+              "0 3 * * *") MODE="poster" ;;
+              "30 13 * * *") MODE="evening" ;;
+              *) MODE="youtube" ;;
+            esac
+          fi
+          echo "Running mode: $MODE"
+          python3 scripts/auto_telegram_daily_hub.py "$MODE"
