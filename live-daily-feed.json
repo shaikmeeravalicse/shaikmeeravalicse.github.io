@@ -1,70 +1,45 @@
 {
-  "updatedAtIST": "22 Dec 2026, 03:25 PM IST",
+  "updatedAtIST": "22 Dec 2026, 07:31 PM IST",
   "updatedIsoDate": "2026-12-22",
   "schedule": "ప్రతి 2 గంటలకు ఆటో-అప్‌డేట్ (24x7 IST)",
   "aspirants": [
     {
-      "id": "pib_20261222_sc_judges",
+      "id": "auto_5855be4e1847",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "📰 తాజా కరెంట్ అఫైర్స్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "12:30 AM IST",
+      "title": "Current Affairs: కరెంట్‌ అఫైర్స్‌ - Eenadu",
+      "origTitle": "",
+      "org": "Telugu Current Affairs & Govt Schemes",
+      "details": [
+        "Current Affairs: కరెంట్‌ అఫైర్స్‌ Eenadu"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNzFIeWNRSkpjMTVGb1hfSnluTlBJZnJvLU9PTjNqMUlITExuMWg3WFdXQjMwYWF3T25UZmFWMkN3SUMyR1lONkQ5S0F3NzZRNVZyWS1mX1M0SUphdkRqdURicVhSSUNoXzhJVnBWUl8xaElDOEUzWmJvV1dXa0FVblpQZ3jSAYQBQVVfeXFMTzcxSHljUUpKYzE1Rm9YX0p5bk5QSWZyby1PT04zajFJSExMbjFoN1hXV0IzMGFhd09uVGZhVjJDd0lDMkdZTjZEOUtBdzc2UTVWclktZl9TNElKYXZEanVEYnFYUklDaF84SVZwVlJfMWhJQzhFM1pib1dXV2tBVW5aUGd4?oc=5",
+      "aspSource": "video_ca",
+      "aspirantSource": "video_ca"
+    },
+    {
+      "id": "pib_20261222_nhrc_full",
       "kind": "aspirant_gov",
       "exam": "all",
       "badge": "🏛️ PIB అధికారిక ప్రకటన",
       "date": "22 Dec 2026",
       "isoDate": "2026-12-22",
-      "time": "01:00 PM IST",
-      "title": "సుప్రీంకోర్టు కొత్త న్యాయమూర్తులుగా జస్టిస్ అశ్వనీ కుమార్ మిశ్రా & సీనియర్ అడ్వకేట్ కె.ఎం. నటరాజ్ నియామకం",
-      "origTitle": "President appoints Justice Ashwani Kumar Mishra and Senior Advocate K. M. Nataraj as Judges of the Supreme Court of India",
-      "org": "కేంద్ర న్యాయ & న్యాయశాఖ (PIB Delhi)",
+      "time": "12:22 PM IST",
+      "title": "NHRC ఫుల్ కమిషన్ కీలక నిర్ణయం: పాఠశాలల్లో క్రిస్మస్ వేడుకలపై సింగిల్ మెంబర్ బెంచ్ ఆదేశం రద్దు",
+      "origTitle": "NHRC Full Commission sets aside its Single Member Bench order on children's participation in Christmas celebrations",
+      "org": "జాతీయ మానవ హక్కుల కమిషన్ (PIB Delhi)",
       "details": [
-        "▸ నియామకం : భారత రాష్ట్రపతి ద్రౌపది ముర్ము రాజ్యాంగ అధికరణం 124(2) ప్రకారం ఇద్దరు కొత్త సుప్రీంకోర్టు న్యాయమూర్తులను నియమించారు.",
-        "▸ జస్టిస్ అశ్వనీ కుమార్ మిశ్రా : పంజాబ్ & హర్యానా హైకోర్టు ప్రధాన న్యాయమూర్తి (మాతృ హైకోర్టు: అలహాబాద్).",
-        "▸ కె.ఎం. నటరాజ్ : సీనియర్ అడ్వకేట్ (బార్ నుండి నేరుగా సుప్రీంకోర్టు న్యాయమూర్తిగా నియామకం).",
-        "▸ పరీక్షా కోణం : సుప్రీంకోర్టు 53వ CJI జస్టిస్ సూర్యకాంత్ • గరిష్ట న్యాయమూర్తుల సంఖ్య 34 (1 CJI + 33) • పదవీ విరమణ వయస్సు 65 ఏళ్లు."
+        "▸ నిర్ణయం : తల్లిదండ్రుల అనుమతి లేకుండా క్రిస్మస్ వేడుకల్లో పిల్లల భాగస్వామ్యంపై సింగిల్ మెంబర్ బెంచ్ ఇచ్చిన ఆదేశాన్ని NHRC ఫుల్ కమిషన్ రద్దు చేసింది.",
+        "▸ NHRC స్థాపన : 12 అక్టోబర్ 1993 — మానవ హక్కుల పరిరక్షణ చట్టం 1993 కింద ఏర్పడిన చట్టబద్ధ సంస్థ (Statutory Body).",
+        "▸ ప్రస్తుత చైర్‌పర్సన్ : జస్టిస్ వి. రామసుబ్రమణియన్ (9వ చైర్‌పర్సన్) • పదవీకాలం: 3 ఏళ్లు లేదా 70 ఏళ్ల వయస్సు (2019 సవరణ)."
       ],
-      "examTip": "ఆర్టికల్ 124(2) — రాష్ట్రపతి సుప్రీంకోర్టు న్యాయమూర్తులను కొలీజియం సిఫార్సుతో నియమిస్తారు.",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352905",
-      "aspSource": "pib",
-      "aspirantSource": "pib"
-    },
-    {
-      "id": "pib_20261222_pm_vgsy",
-      "kind": "aspirant_gov",
-      "exam": "all",
-      "badge": "🏛️ PIB అధికారిక ప్రకటన",
-      "date": "22 Dec 2026",
-      "isoDate": "2026-12-22",
-      "time": "02:03 PM IST",
-      "title": "ప్రధానమంత్రి వికసిత్ గ్రామ స్వరాజ్ యోజన (PM-VGSY): ₹7,395.55 కోట్లతో 2.55 లక్షల గ్రామ పంచాయతీల బలోపేతం",
-      "origTitle": "Strengthening of Gram Panchayats — Pradhan Mantri Viksit Gram Swaraj Yojana (PM-VGSY)",
-      "org": "కేంద్ర పంచాయతీరాజ్ శాఖ (PIB Delhi)",
-      "details": [
-        "▸ పథకం పేరు : ప్రధానమంత్రి వికసిత్ గ్రామ స్వరాజ్ యోజన (PM-VGSY) — కేంద్ర ప్రాయోజిత పథకం (ఆమోదం: 28 అక్టోబర్ 2026).",
-        "▸ కాలపరిమితి & బడ్జెట్ : FY 2026–27 నుండి FY 2030–31 వరకు 5 ఏళ్లకు మొత్తం ₹7,395.55 కోట్ల వ్యయం.",
-        "▸ పరిధి : దేశవ్యాప్తంగా 2.55 లక్షల గ్రామ పంచాయతీలు & నాన్-పార్ట్ IX ప్రాంతాల్లోని సంప్రదాయ స్థానిక సంస్థలు.",
-        "▸ వెల్లడించిన మంత్రి : కేంద్ర పంచాయతీరాజ్ మంత్రి రాజీవ్ రంజన్ సింగ్ (లలన్ సింగ్) లోక్‌సభ లిఖితపూర్వక సమాధానంలో తెలిపారు."
-      ],
-      "examTip": "73వ రాజ్యాంగ సవరణ (1992) — పార్ట్ IX (ఆర్టికల్ 243–243O) & 11వ షెడ్యూల్ (29 అంశాలు).",
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352945",
-      "aspSource": "pib",
-      "aspirantSource": "pib"
-    },
-    {
-      "id": "pib_20261222_digital_panchayat_ap",
-      "kind": "aspirant_gov",
-      "exam": "appsc",
-      "badge": "🏛️ PIB అధికారిక ప్రకటన",
-      "date": "22 Dec 2026",
-      "isoDate": "2026-12-22",
-      "time": "02:04 PM IST",
-      "title": "డిజిటల్ పంచాయతీ చొరవ (PIB లోక్‌సభ నివేదిక): ఆంధ్రప్రదేశ్‌లో 13,327 గ్రామ పంచాయతీల డిజిటల్ పురోగతి",
-      "origTitle": "Digital Panchayat Initiative — State-wise Progress including Andhra Pradesh",
-      "org": "కేంద్ర పంచాయతీరాజ్ శాఖ (PIB Delhi)",
-      "details": [
-        "▸ ఆంధ్రప్రదేశ్ గణాంకాలు : రాష్ట్రంలో మొత్తం 13,327 గ్రామ పంచాయతీలు కాగా 13,320 పంచాయతీలు డిజిటల్ ప్లాట్‌ఫారమ్‌లో నమోదయ్యాయి.",
-        "▸ ఆర్థిక వ్యయం : ఆంధ్రప్రదేశ్‌కు సంబంధించి ₹1,575.4 కోట్ల నిధుల వివరాలు లోక్‌సభలో వెల్లడించారు.",
-        "▸ పరీక్షా కోణం : eGramSwaraj పోర్టల్, SVAMITVA పథకం & పంచాయతీ ఆడిట్ ఆన్‌లైన్ — APPSC Group-1, Group-2 లో ముఖ్యం."
-      ],
-      "examTip": "ఆంధ్రప్రదేశ్‌లో గ్రామ పంచాయతీల సంఖ్య (13,327) & డిజిటల్ పంచాయతీ నిధులు (₹1,575.4 కోట్లు) గుర్తుంచుకోండి.",
-      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352947",
+      "examTip": "NHRC చట్టబద్ధ సంస్థ (రాజ్యాంగ సంస్థ కాదు); 2019 సవరణ తర్వాత మాజీ CJI లేదా సుప్రీంకోర్టు మాజీ న్యాయమూర్తి చైర్‌పర్సన్ కావచ్చు.",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352869",
       "aspSource": "pib",
       "aspirantSource": "pib"
     },
@@ -92,25 +67,43 @@
       "aspirantSource": "pib"
     },
     {
-      "id": "pib_20261222_nhrc_full",
+      "id": "pib_20261222_youth_yer",
       "kind": "aspirant_gov",
       "exam": "all",
-      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "badge": "🏛️ PIB ఇయర్-ఎండ్ రివ్యూ",
       "date": "22 Dec 2026",
       "isoDate": "2026-12-22",
-      "time": "12:22 PM IST",
-      "title": "NHRC ఫుల్ కమిషన్ కీలక నిర్ణయం: పాఠశాలల్లో క్రిస్మస్ వేడుకలపై సింగిల్ మెంబర్ బెంచ్ ఆదేశం రద్దు",
-      "origTitle": "NHRC Full Commission sets aside its Single Member Bench order on children's participation in Christmas celebrations",
-      "org": "జాతీయ మానవ హక్కుల కమిషన్ (PIB Delhi)",
+      "time": "12:00 PM IST",
+      "title": "కేంద్ర యువజన వ్యవహారాల శాఖ Year-End Review 2026: మేరా యువ భారత్ (MY Bharat) ప్రధాన విజయాలు",
+      "origTitle": "Year-End Review 2026: Major Achievements and Milestones of the Department of Youth Affairs",
+      "org": "కేంద్ర యువజన వ్యవహారాలు & క్రీడల శాఖ (PIB Delhi)",
       "details": [
-        "▸ నిర్ణయం : తల్లిదండ్రుల అనుమతి లేకుండా క్రిస్మస్ వేడుకల్లో పిల్లల భాగస్వామ్యంపై సింగిల్ మెంబర్ బెంచ్ ఇచ్చిన ఆదేశాన్ని NHRC ఫుల్ కమిషన్ రద్దు చేసింది.",
-        "▸ NHRC స్థాపన : 12 అక్టోబర్ 1993 — మానవ హక్కుల పరిరక్షణ చట్టం 1993 కింద ఏర్పడిన చట్టబద్ధ సంస్థ (Statutory Body).",
-        "▸ ప్రస్తుత చైర్‌పర్సన్ : జస్టిస్ వి. రామసుబ్రమణియన్ (9వ చైర్‌పర్సన్) • పదవీకాలం: 3 ఏళ్లు లేదా 70 ఏళ్ల వయస్సు (2019 సవరణ)."
+        "▸ MY Bharat (మేరా యువ భారత్) : 15–29 ఏళ్ల యువత నాయకత్వ & నైపుణ్య అభివృద్ధికి కేంద్రం ఏర్పాటు చేసిన స్వయంప్రతిపత్త డిజిటల్ ప్లాట్‌ఫారమ్.",
+        "▸ 2026 సమీక్ష : యువ వాలంటీర్లు, వికసిత్ భారత్ యూత్ లీడర్స్ డైలాగ్ & జాతీయ సేవా పథకం (NSS) విస్తరణపై ప్రధాన మైలురాళ్లు."
       ],
-      "examTip": "NHRC చట్టబద్ధ సంస్థ (రాజ్యాంగ సంస్థ కాదు); 2019 సవరణ తర్వాత మాజీ CJI లేదా సుప్రీంకోర్టు మాజీ న్యాయమూర్తి చైర్‌పర్సన్ కావచ్చు.",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352869",
+      "examTip": "MY Bharat (Mera Yuva Bharat) — జాతీయ యువజన విధానం ప్రకారం 15–29 ఏళ్ల వయస్సు యువతకు అంకితం.",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352855",
       "aspSource": "pib",
       "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_a523addee20d",
+      "kind": "aspirant_gov",
+      "exam": "appsc",
+      "badge": "🏛️ AP & TS అప్‌డేట్స్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "11:25 AM IST",
+      "title": "‘మీ భూమి’ పోర్టల్ సేవలను తిరిగి ప్రారంభించండి: సీఎం చంద్రబాబు - AndhraJyothy",
+      "origTitle": "",
+      "org": "AP & TS ప్రభుత్వ పథకాలు & నోటిఫికేషన్లు",
+      "details": [
+        "‘మీ భూమి’ పోర్టల్ సేవలను తిరిగి ప్రారంభించండి: సీఎం చంద్రబాబు AndhraJyothy"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ21xdVlGS0RfdVJqZ2tXeWJiMXRrWjVlRUZrQmI0MndJYnoycEZ0b1lQR1F1ekNySkJvMXFjXzNLdUwtLU5CRU5nSHBQVW5HMHhrWGlkV1puUDdJR1VKS284RXd3YmJUQkN2ZW5HLUNsTWJvb2Vzekp2QlAyeThyc195d3pQUjJTYlprZHZLbTdDaXVpN253NWFQajBaRHAyNGc?oc=5",
+      "aspSource": "ap_state",
+      "aspirantSource": "ap_state"
     },
     {
       "id": "pib_20261222_pm_varanasi",
@@ -135,24 +128,729 @@
       "aspirantSource": "pib"
     },
     {
-      "id": "pib_20261222_youth_yer",
+      "id": "auto_74de911b8811",
       "kind": "aspirant_gov",
-      "exam": "all",
-      "badge": "🏛️ PIB ఇయర్-ఎండ్ రివ్యూ",
+      "exam": "appsc",
+      "badge": "🏛️ AP & TS అప్‌డేట్స్",
       "date": "22 Dec 2026",
       "isoDate": "2026-12-22",
-      "time": "12:00 PM IST",
-      "title": "కేంద్ర యువజన వ్యవహారాల శాఖ Year-End Review 2026: మేరా యువ భారత్ (MY Bharat) ప్రధాన విజయాలు",
-      "origTitle": "Year-End Review 2026: Major Achievements and Milestones of the Department of Youth Affairs",
-      "org": "కేంద్ర యువజన వ్యవహారాలు & క్రీడల శాఖ (PIB Delhi)",
+      "time": "08:35 AM IST",
+      "title": "DADA | బాలయ్య ‘దాదా’కు ఏపీ ప్రభుత్వం గ్రీన్ సిగ్నల్.. టికెట్ ధరల పెంపు, తెల్లవారుజామునే ప్రీమియర్ షోలు! - Namasthe Telangana",
+      "origTitle": "",
+      "org": "AP & TS ప్రభుత్వ పథకాలు & నోటిఫికేషన్లు",
       "details": [
-        "▸ MY Bharat (మేరా యువ భారత్) : 15–29 ఏళ్ల యువత నాయకత్వ & నైపుణ్య అభివృద్ధికి కేంద్రం ఏర్పాటు చేసిన స్వయంప్రతిపత్త డిజిటల్ ప్లాట్‌ఫారమ్.",
-        "▸ 2026 సమీక్ష : యువ వాలంటీర్లు, వికసిత్ భారత్ యూత్ లీడర్స్ డైలాగ్ & జాతీయ సేవా పథకం (NSS) విస్తరణపై ప్రధాన మైలురాళ్లు."
+        "DADA | బాలయ్య ‘దాదా’కు ఏపీ ప్రభుత్వం గ్రీన్ సిగ్నల్.. టికెట్ ధరల పెంపు, తెల్లవారుజామునే ప్రీమియర్ షోలు! Namasthe Telangana"
       ],
-      "examTip": "MY Bharat (Mera Yuva Bharat) — జాతీయ యువజన విధానం ప్రకారం 15–29 ఏళ్ల వయస్సు యువతకు అంకితం.",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352855",
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fUEh5Y2FJRl9Qb2s5bGVsNEpkTjc2Z3dGZkJMWlF2LUlPOVBBcVlpd3hDZ3VuWTB3NUFiS0o2ZG5OcFlLTkNwY2FyLU1kWENRcmJPWDREdWR0NmQ4UmZVZzMwZ0puZmVUQTVXMVFreHp3X3F0eWloUWc2X0g?oc=5",
+      "aspSource": "ap_state",
+      "aspirantSource": "ap_state"
+    },
+    {
+      "id": "auto_d06f7f89133b",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "07:31 PM IST",
+      "title": "केंद्रीय कृषि मंत्री श्री शिवराज सिंह चौहान ने दिल्ली में की भारतीय कृषि अनुसंधान परिषद की मासिक समीक्षा",
+      "origTitle": "",
+      "org": "Press Information Bureau (PIB Delhi)",
+      "details": [
+        "केंद्रीय कृषि मंत्री श्री शिवराज सिंह चौहान ने दिल्ली में की भारतीय कृषि अनुसंधान परिषद की मासिक समीक्षा"
+      ],
+      "examTip": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353340",
       "aspSource": "pib",
       "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_ed3fc99f1878",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "07:31 PM IST",
+      "title": "भारत सरकार के अंतर-मंत्रालयी दल ने प्रस्तावित सियांग अपर बहुउद्देशीय परियोजना के संबंध में हितधारकों से संवाद के लिए अरुणाचल प्रदेश का अपना दौरा संपन्न किया",
+      "origTitle": "",
+      "org": "Press Information Bureau (PIB Delhi)",
+      "details": [
+        "भारत सरकार के अंतर-मंत्रालयी दल ने प्रस्तावित सियांग अपर बहुउद्देशीय परियोजना के संबंध में हितधारकों से संवाद के लिए अरुणाचल प्रदेश का अपना दौरा संपन्न किया"
+      ],
+      "examTip": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353301",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_9c7c095c8329",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "07:31 PM IST",
+      "title": "प्रधानमंत्री आवास योजना–ग्रामीण के अंतर्गत स्वीकृत घर",
+      "origTitle": "",
+      "org": "Press Information Bureau (PIB Delhi)",
+      "details": [
+        "प्रधानमंत्री आवास योजना–ग्रामीण के अंतर्गत स्वीकृत घर"
+      ],
+      "examTip": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353350",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_0fb4b939ddb3",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "07:31 PM IST",
+      "title": "रिलीफ पहल के तहत निर्यात ऋण बीमा कवर के ज़रिए 1,383 निर्यातकों को सहायता मिली",
+      "origTitle": "",
+      "org": "Press Information Bureau (PIB Delhi)",
+      "details": [
+        "रिलीफ पहल के तहत निर्यात ऋण बीमा कवर के ज़रिए 1,383 निर्यातकों को सहायता मिली"
+      ],
+      "examTip": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353351",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_b9384274d7d3",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "07:31 PM IST",
+      "title": "गुजरात के मूंगफली किसानों को केंद्र सरकार का बड़ा तोहफा, 3,758 करोड़ रुपये से अधिक की एमएसपी खरीद को केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने दी मंजूरी",
+      "origTitle": "",
+      "org": "Press Information Bureau (PIB Delhi)",
+      "details": [
+        "गुजरात के मूंगफली किसानों को केंद्र सरकार का बड़ा तोहफा, 3,758 करोड़ रुपये से अधिक की एमएसपी खरीद को केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने दी मंजूरी"
+      ],
+      "examTip": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353236",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_9d29e261d4b4",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "07:31 PM IST",
+      "title": "विभाग-संबंधित कार्मिक, लोक शिकायत, विधि और न्याय संबंधी संसदीय स्थायी समिति की 167वीं से 171 वीं रिपोर्ट पर प्रेस विज्ञप्ति",
+      "origTitle": "",
+      "org": "Press Information Bureau (PIB Delhi)",
+      "details": [
+        "विभाग-संबंधित कार्मिक, लोक शिकायत, विधि और न्याय संबंधी संसदीय स्थायी समिति की 167वीं से 171 वीं रिपोर्ट पर प्रेस विज्ञप्ति"
+      ],
+      "examTip": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353233",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_bcf40fc1344d",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "07:31 PM IST",
+      "title": "सहारा और पीएसीएल समूह द्वारा वापस की गई धनराशि",
+      "origTitle": "",
+      "org": "Press Information Bureau (PIB Delhi)",
+      "details": [
+        "सहारा और पीएसीएल समूह द्वारा वापस की गई धनराशि"
+      ],
+      "examTip": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353219",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_717c03ebfa0f",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "07:31 PM IST",
+      "title": "आरसीएस कार्यालयों के लिए एकीकृत डिजिटल पोर्टल",
+      "origTitle": "",
+      "org": "Press Information Bureau (PIB Delhi)",
+      "details": [
+        "आरसीएस कार्यालयों के लिए एकीकृत डिजिटल पोर्टल"
+      ],
+      "examTip": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353211",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_a6ded22ce1a2",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "07:31 PM IST",
+      "title": "बहुराज्यीय सहकारी क्षेत्र पर फर्जी संस्थाओं का प्रभाव",
+      "origTitle": "",
+      "org": "Press Information Bureau (PIB Delhi)",
+      "details": [
+        "बहुराज्यीय सहकारी क्षेत्र पर फर्जी संस्थाओं का प्रभाव"
+      ],
+      "examTip": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353205",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_44cc4f331950",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "07:31 PM IST",
+      "title": "डिजिटल परिवर्तन और ईआरपी कार्यान्वयन",
+      "origTitle": "",
+      "org": "Press Information Bureau (PIB Delhi)",
+      "details": [
+        "डिजिटल परिवर्तन और ईआरपी कार्यान्वयन"
+      ],
+      "examTip": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353198",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_4a723915e801",
+      "kind": "aspirant_gov",
+      "exam": "appsc",
+      "badge": "🏛️ AP & TS అప్‌డేట్స్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "07:20 AM IST",
+      "title": "ఏపీలో ప్రభుత్వ ఉద్యోగులకు బ్యాడ్‌న్యూస్.. బదిలీలపై కీలక ఆదేశాలు, కేంద్రం నో చెప్పడంతో! - Samayam Telugu",
+      "origTitle": "",
+      "org": "AP & TS ప్రభుత్వ పథకాలు & నోటిఫికేషన్లు",
+      "details": [
+        "ఏపీలో ప్రభుత్వ ఉద్యోగులకు బ్యాడ్‌న్యూస్.. బదిలీలపై కీలక ఆదేశాలు, కేంద్రం నో చెప్పడంతో! Samayam Telugu"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOcHJKRGl1cWpNT1pDeXpyZms0VHRpcGh6R1RiUlRFcDFGRU9VNUZnYkY0bFpaNUFKb21KcUxLSG9qbVdtVTFwRlhZQUFCaFRtYnBKWTNqRVZpZzhZblNlLXNVcXl2elpVZm0wTFRhNVptcHFNWlFRUks2NWxEZXI1cUh6Y1BpNWlsMVdSMjk1Sk5FMVBrVDdRRlQ0WHRma2U0c3JZLUFoRlAwUHNyd3I1SlRBYm5pcWJIQ0FxNl9XM1RpUENpNzF1OHZZTlcxYkdxSllwSzNhMWwxY0NIR1RqQjNBdFJ2Z1YtY294S0JUNUxlZGYtd1V4T3FkZC12WDlQc0JPdTY1eDQ1T0ZyeU16bl9WQzJIQWM0dzZpUVlnYzVwVm1uaGR2MkhDbzROU0pyeFpwLdIBugJBVV95cUxPS1A1TjdSVWhNSFJpX05nU1NXOWpUb3FtZGdvakE5TWptTlVibHl0cVV6YTBrdjNZVGd6WUNvNXk2NkwxTnFENlRHYzB0V2VZZ0pJMkhveGVuQ2xpbkJKdUgwc19NcjBfejRMYzBXNXJGcWRIcm1sMThuWnlDLUgxVHZFNGNWNWdRMVQ4V2dHc2FvUDlGNkFmT0tjaHBJV0Q3WnFRV2U3MlJiSlYzNVl0MVZTYlo3ZzBEYkFraDlNWFF1MVZ1WE5ta0ZwWElFWlYyWVBVcDlOMkEtUFdYQ1FvdDFGMlhKdFNXbjhLbmZ0Z251TTlkNTVwTkhqZERWTldDS0FGODJjUFZ5Vzd3RXk2M0I5N3pKeHZIWWh6emNYTklrU1RqcjczeW91dUJIdDZRazZIZ1gyVVc2Zw?oc=5",
+      "aspSource": "ap_state",
+      "aspirantSource": "ap_state"
+    },
+    {
+      "id": "auto_01753ba9ce99",
+      "kind": "aspirant_gov",
+      "exam": "tgpsc",
+      "badge": "📋 TS ఎగ్జామ్ & రిజల్ట్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "06:32 AM IST",
+      "title": "TGPSC Recruitment 2026: Notification Out for 235 Technical Posts; Apply Online from December 23 - Sakshi Education",
+      "origTitle": "",
+      "org": "TGPSC / TSLPRB / TS High Court / TG DSC రిజల్ట్స్ & జాబ్స్",
+      "details": [
+        "TGPSC Recruitment 2026: Notification Out for 235 Technical Posts; Apply Online from December 23 Sakshi Education"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM3VsOXQ2cTVNU2JoZ2xVeXZObEZwTnRSOFNnU0xzd0lOSXdmUmZDbUwzWVBGdHIyNFZxSWlTSjJGSkttd2pSZkd5ZkxwM0ZNWVduTG1yZVE0WlE2V3E3TWMydGJGNldVbFBVLVd3Q2pSbmVjYWlGbmFkcVBEcTY4YU05bDdSTXJMVHk2ekg1MU5HMFdZMzNXdEQ5UzRzWHJxd0h6bmUxb1Nkb0w2OEJ2VG5VWjFXQTJYNHlOYTdaMGdjdWFVeWlkVEU3TFZUX1RCenpzRktSTlo0cDJX?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_3487e577dfea",
+      "kind": "aspirant_gov",
+      "exam": "tgpsc",
+      "badge": "📋 TS ఎగ్జామ్ & రిజల్ట్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "05:31 PM IST",
+      "title": "TGPSC Technical Posts Recruitment 2026: Notification Out for 235 Vacancies, Apply Online from December 23 - PW",
+      "origTitle": "",
+      "org": "TGPSC / TSLPRB / TS High Court / TG DSC రిజల్ట్స్ & జాబ్స్",
+      "details": [
+        "TGPSC Technical Posts Recruitment 2026: Notification Out for 235 Vacancies, Apply Online from December 23 PW"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnUUdMNGZtTzRGRXlyLXpvM2xUYUZqR0lCa0RPS3Z5UEpQZ29sajVvSDN2WkYzeThLdHRPdTJhRFNfWC03X29SZm41Ui1yVU9aempYN1RMb3gzV09tR1pCQ05UdVBqOGIyb1JvdnEyTVc?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_a38f6e66feeb",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "05:27 PM IST",
+      "title": "MY Bharat-NSS records over 73,000 participations in Week 14 of ‘Nasha Mukt Yuva for Viksit Bharat’ campaign - Press Information Bureau",
+      "origTitle": "",
+      "org": "PIB India (Latest Press Releases)",
+      "details": [
+        "MY Bharat-NSS records over 73,000 participations in Week 14 of ‘Nasha Mukt Yuva for Viksit Bharat’ campaign Press Information Bureau"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xTzEzQ0RiU2o5cVZORnJ6ZlRka2NKblgySlI2WDZ2c1QteWQ5Q0ZRTm95X2ljWkdVcjkwTi1zZ1hwYUJjNGl6bmhjVUEtRTBBazhpU3dnOGhGc0VSNXY3dnItSTJIdnAxeHBJ?oc=5",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_eb58e90f4cb9",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "05:19 PM IST",
+      "title": "Department of Justice holds meeting with Law Firms of Delhi NCR under Nyaya Bandhu Programme to strengthen Pro Bono Legal Services - Press Information Bureau",
+      "origTitle": "",
+      "org": "PIB India (Latest Press Releases)",
+      "details": [
+        "Department of Justice holds meeting with Law Firms of Delhi NCR under Nyaya Bandhu Programme to strengthen Pro Bono Legal Services Press Information Bureau"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfM0N6N3RmWUE1QzdNZTVIQUZEblZheUV0b0FXWWt4WmtHMTI2SEN5VGQwYXJzN2o5MXpuYWoxeVFfYlRaSnZpcExtel9DSDVhWC1BRFdHUG1HVlVhWXBUeEdseVZpZ2hwdy0w?oc=5",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_6815546bcddb",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "05:02 PM IST",
+      "title": "MoSJE Strengthens Senior Citizen Welfare through Atal Vayo Abhyuday Yojana (AVYAY) - Press Information Bureau",
+      "origTitle": "",
+      "org": "PIB India (Latest Press Releases)",
+      "details": [
+        "MoSJE Strengthens Senior Citizen Welfare through Atal Vayo Abhyuday Yojana (AVYAY) Press Information Bureau"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMTzVPWkVZR1RfTFNnWGhSVi01aFpqS045bDJ4aUluNm02ZzA4M3JYLXZaR3hLdGl6NFZjNTJWZlRHZXh6RVhDNXlkSjRkcjdPb3VBUlpHRm56dENSNDFtSVFlaS1zSnhyWXZJ?oc=5",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_2663dcb48fa9",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "05:01 PM IST",
+      "title": "Aatmanirbhar Bharat: MoD inks Rs 440 crore contract with BEL for two Shakti Electronic Warfare systems for Indian Navy - Press Information Bureau",
+      "origTitle": "",
+      "org": "PIB India (Latest Press Releases)",
+      "details": [
+        "Aatmanirbhar Bharat: MoD inks Rs 440 crore contract with BEL for two Shakti Electronic Warfare systems for Indian Navy Press Information Bureau"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHVXkzRzBKOW4tTjhYYkVaTVNIbmNES3QtdXR3Z2UwdjRwTDFrZHc5SFd6Y0k1a0VSQkpWelFyQ3RXaXRnQzlyVDgybHJ2RlZHazV2UDZfYkR2RmZGTDlGM1o1U0d6ZmVSRXZv?oc=5",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_0ae5d651ce12",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "04:58 PM IST",
+      "title": "Union Minister of Communications Shri Jyotiraditya M. Scindia presents awards at Yuva Bharat Postal Quiz National Finale and releases Commemorative Postage Stamp on Jataka Tales - Press Information Bureau",
+      "origTitle": "",
+      "org": "PIB India (Latest Press Releases)",
+      "details": [
+        "Union Minister of Communications Shri Jyotiraditya M. Scindia presents awards at Yuva Bharat Postal Quiz National Finale and releases Commemorative Postage Stamp on Jataka Tales Press Information Bureau"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHU1AzeVV1VXd0YTBISjRwRlpFeWpZbjdfbXdxZnBMX09GamVGTTB3QlRVdUdBOGpObUFNTExMMURiZjlJb0N1bUJGMEo4X3RieWpGNmp5ekV0ZFFpVjNfekw1eTRmMUJfQ2tB?oc=5",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_9f02bd3d0dd4",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "📰 తాజా కరెంట్ అఫైర్స్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "04:51 PM IST",
+      "title": "Current Affairs 17.12.26 MCQS in Telugu: ఐపీఎల్–2027 ఆటగాళ్ల వేలాన్ని ఏ రాష్ట్రంలో నిర్వహించారు? - Sakshi Education",
+      "origTitle": "",
+      "org": "Telugu Current Affairs & Govt Schemes",
+      "details": [
+        "Current Affairs 17.12.26 MCQS in Telugu: ఐపీఎల్–2027 ఆటగాళ్ల వేలాన్ని ఏ రాష్ట్రంలో నిర్వహించారు? Sakshi Education"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNX0FQbERmOTNsUXpFbFl4aFZFWnJZTjhqN09Lb1JYWWplVDhDX2l0UzBSVTJQV01aeWFvVUJpT3NHV19kekYtaXphZ0JBdmQzX0lRdFZvM1pGNlBvS0FkTmlFV3I3SGFaRnJOZmV4LWlnUWlzNHNWMUM3R0lxSHFhdTI4aElITzB0R0VQcC14MW9YcWEzVVJYalJlYjQ1Y2dKVXRGRUttRi1Oemc4c3F0U1Z6YldIc3d0ZWdkNTdxTGhJRUtDVXg0RC1lcHExdy1kdGEyUzV3VmRLZU1tRE9zdG05VVkyV3p4U01CUXd3Y1A?oc=5",
+      "aspSource": "video_ca",
+      "aspirantSource": "video_ca"
+    },
+    {
+      "id": "auto_6cd158b2f742",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🇮🇳 MyGov ముఖ్య అప్‌డేట్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "04:47 PM IST",
+      "title": "MyGov Twitter - MyGov Quiz",
+      "origTitle": "",
+      "org": "MyGov India (Campaigns & Quizzes)",
+      "details": [
+        "MyGov Twitter MyGov Quiz"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMHY0c0Z5QnZsVmtjQTN0d05qNDJVYk1uZ25SN3R3NXJVVEtqTlVvZThwZHo0WjJ1TE1WTHhhQkRIc3FXQ2xueFdzNDBQckJNdEc5Sldsam9CVXd6eE5qeE9zSFRnR1RuZmtUUHB1Z2Y3Y01UN2N1dXFneG9FLWpJSUo2cjhVZDdocmRvbW1icw?oc=5",
+      "aspSource": "mygov",
+      "aspirantSource": "mygov"
+    },
+    {
+      "id": "auto_1b58b7c64c42",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "📰 తాజా కరెంట్ అఫైర్స్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "04:40 PM IST",
+      "title": "అన్ని పోటీ పరీక్షలకు కరెంట్ అఫైర్స్(22.12.2026) తెలుగులో.. - Sakshi Education",
+      "origTitle": "",
+      "org": "Telugu Current Affairs & Govt Schemes",
+      "details": [
+        "అన్ని పోటీ పరీక్షలకు కరెంట్ అఫైర్స్(22.12.2026) తెలుగులో.. Sakshi Education"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUEVYSTFHWVVtM3pVOWsyODhFNXVaTGdoMEFLMWoyeGRWZjBtTVhRTVF5T0VzaS1RTkptSEJGZVFzMV9tdFVSajdtc0VUTnlCbnhWa3ptWkMxVGg5ZFZrOV9zUXB0RGFLWlNVY0c3b1NEdjJWalZFZ1dLQU5ZU0dNMVhyTlNiWEc2Nl9xY1FXc2hKcW1VT3hCS1JvT0tsbVBIYUhQTnN2ZGdYY3lCc0NNdjRLTkZkZw?oc=5",
+      "aspSource": "video_ca",
+      "aspirantSource": "video_ca"
+    },
+    {
+      "id": "auto_417be2968d1b",
+      "kind": "aspirant_gov",
+      "exam": "appsc",
+      "badge": "⚖️ AP ఎగ్జామ్ & రిజల్ట్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "04:09 PM IST",
+      "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in - Adda247",
+      "origTitle": "",
+      "org": "AP High Court / APPSC / AP Police / AP DSC రిజల్ట్స్ & జాబ్స్",
+      "details": [
+        "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in Adda247"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PSmJ6Y0I3WGFfLVpuRGNSUTVlOXZnME04X0o3WEdqODV5QVdrZ2ZFWlVkcFg2NkRfaGFwdnBSZmFnVThNamdFblF4aGJsaTFWYTdlMkJkUjF0cF9fOURfUG1fVzI2b0NtbXZQVVJsc0NLRXZiOHhfWFB3?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_242aab5c7f34",
+      "kind": "aspirant_gov",
+      "exam": "appsc",
+      "badge": "🏛️ AP & TS అప్‌డేట్స్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "04:07 PM IST",
+      "title": "జెరూసలెం యాత్రికులకు ఏపీ ప్రభుత్వం ఆర్థిక సాయం.. మార్గదర్శకాలు రెడీ చేసిన మైనార్టీ శాఖ - విశాలాంధ్ర",
+      "origTitle": "",
+      "org": "AP & TS ప్రభుత్వ పథకాలు & నోటిఫికేషన్లు",
+      "details": [
+        "జెరూసలెం యాత్రికులకు ఏపీ ప్రభుత్వం ఆర్థిక సాయం.. మార్గదర్శకాలు రెడీ చేసిన మైనార్టీ శాఖ విశాలాంధ్ర"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOUxkaUtvWDRCSmYzbERSV2xQYVhaYnRsajZvd2VpV0F6RTZzNV9vUHZEZUJzUDlYUDUyajVFVWpnLWJBMEVfTlkxNFdDOXpBRXU0djJQaUdfbktCQTJ3TzBvV19wUTBXV0dMY0R4X0Fkc2IwWXN2SGVlUEplVm9fbWMwWWhEMC1XcFZqYWxlMVJpUmRfS3hNWG1yNnN0RlBqRjk4Q3djaE0yTmQwRlZ3TFRMdjdENTBJQVNWb2pfWmFLaXNrcFRNczIyaGRLdw?oc=5",
+      "aspSource": "ap_state",
+      "aspirantSource": "ap_state"
+    },
+    {
+      "id": "auto_7d58d62b5009",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "03:55 PM IST",
+      "title": "From Financial Constraints to Academic Aspirations - Press Information Bureau",
+      "origTitle": "",
+      "org": "PIB India (Latest Press Releases)",
+      "details": [
+        "From Financial Constraints to Academic Aspirations Press Information Bureau"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwNUtCdXpKeDV5UWNfR29lNEljUEQ2S00zaTNYOE5VUU5qOTlIbzFzeUE5bzEwbmx5Yks4ajA0VjQtZXF6YmU0VVNMMnVGbE9zTjVqNWtaNVpkSWloREJoNEozY0d4NVpkRjA0?oc=5",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_2ea4ec3007a3",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "📰 తాజా కరెంట్ అఫైర్స్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "03:36 PM IST",
+      "title": "Current Affairs 15.12.26 MCQS in Telugu: 2026 ప్రపంచ మాస్టర్స్ పవర్‌లిఫ్టింగ్ ఛాంపియన్‌షిప్‌ను ఎక్కడ నిర్వహించారు? - Sakshi Education",
+      "origTitle": "",
+      "org": "Telugu Current Affairs & Govt Schemes",
+      "details": [
+        "Current Affairs 15.12.26 MCQS in Telugu: 2026 ప్రపంచ మాస్టర్స్ పవర్‌లిఫ్టింగ్ ఛాంపియన్‌షిప్‌ను ఎక్కడ నిర్వహించారు? Sakshi Education"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVnVKVkFyc1ZZY0NfOXNLckthNk5HTS0xWVNCQjZqWG9GdUhZUWdVQnNhOUtaQXBHVzZTZmt4SVZTcHlVNXVUQmx1ckRWZ3J3QTMzWVBLV0ljVWZFUUFlNWtPZXktcHpTMnRjUmgyMjRkdXVIR0hXRzN1cFVSdkpZNUpCQlpZRWpRdFVlWldUNFVsYVNrSXY5V2Z6TTlaMWxyU3JRa0pIbHh4dDkzX3lmNldueTlFbFZjYVJpY2ZwallpUFJiSWNYSTQ2YnowVFExWjVxWW1PV3lVV3lVQ210YXpZbGxTY1lFT3JkaWdrSG8?oc=5",
+      "aspSource": "video_ca",
+      "aspirantSource": "video_ca"
+    },
+    {
+      "id": "auto_23a4d43401d7",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "📰 తాజా కరెంట్ అఫైర్స్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "03:11 PM IST",
+      "title": "1. రైల్వే మంత్రిత్వ శాఖ పరిధిలో మహారత్న హోదా పొందిన తొలి కేంద్ర ప్రభుత్వ రంగ సంస్థ ఏది? - Sakshi Education",
+      "origTitle": "",
+      "org": "Telugu Current Affairs & Govt Schemes",
+      "details": [
+        "1. రైల్వే మంత్రిత్వ శాఖ పరిధిలో మహారత్న హోదా పొందిన తొలి కేంద్ర ప్రభుత్వ రంగ సంస్థ ఏది? Sakshi Education"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZlhONnk1NVVYQ0pnQUxJalphRl9rWkZSbVJ5WHdidXBZVHlkOGpLaHRGWnBXT1d5Y2hQaHVIeFZZVEh2WDdwM0Y2U0M0bHZyY2FQWVVrdS1UR3ZVajFwWXNZRkFrMEtDVmo3Q0o0bk5SNXNfb0twVlBUWVFwb0VETkxIWHpXaHozXzV3dW56NDFWVWJyTlV2RUZjZWcwNXdjRXZPNjRpODc0ODdQVFEwby13VW44amhIVVdEamhhSWJ1QklES1U2TDF0VkRFakZ0b2Y5cWhNNTlDcThlWVZwTEV0S0p3cVVZOWJiNmRaUUc?oc=5",
+      "aspSource": "video_ca",
+      "aspirantSource": "video_ca"
+    },
+    {
+      "id": "pib_20261222_digital_panchayat_ap",
+      "kind": "aspirant_gov",
+      "exam": "appsc",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "02:04 PM IST",
+      "title": "డిజిటల్ పంచాయతీ చొరవ (PIB లోక్‌సభ నివేదిక): ఆంధ్రప్రదేశ్‌లో 13,327 గ్రామ పంచాయతీల డిజిటల్ పురోగతి",
+      "origTitle": "Digital Panchayat Initiative — State-wise Progress including Andhra Pradesh",
+      "org": "కేంద్ర పంచాయతీరాజ్ శాఖ (PIB Delhi)",
+      "details": [
+        "▸ ఆంధ్రప్రదేశ్ గణాంకాలు : రాష్ట్రంలో మొత్తం 13,327 గ్రామ పంచాయతీలు కాగా 13,320 పంచాయతీలు డిజిటల్ ప్లాట్‌ఫారమ్‌లో నమోదయ్యాయి.",
+        "▸ ఆర్థిక వ్యయం : ఆంధ్రప్రదేశ్‌కు సంబంధించి ₹1,575.4 కోట్ల నిధుల వివరాలు లోక్‌సభలో వెల్లడించారు.",
+        "▸ పరీక్షా కోణం : eGramSwaraj పోర్టల్, SVAMITVA పథకం & పంచాయతీ ఆడిట్ ఆన్‌లైన్ — APPSC Group-1, Group-2 లో ముఖ్యం."
+      ],
+      "examTip": "ఆంధ్రప్రదేశ్‌లో గ్రామ పంచాయతీల సంఖ్య (13,327) & డిజిటల్ పంచాయతీ నిధులు (₹1,575.4 కోట్లు) గుర్తుంచుకోండి.",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352947",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "pib_20261222_pm_vgsy",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "02:03 PM IST",
+      "title": "ప్రధానమంత్రి వికసిత్ గ్రామ స్వరాజ్ యోజన (PM-VGSY): ₹7,395.55 కోట్లతో 2.55 లక్షల గ్రామ పంచాయతీల బలోపేతం",
+      "origTitle": "Strengthening of Gram Panchayats — Pradhan Mantri Viksit Gram Swaraj Yojana (PM-VGSY)",
+      "org": "కేంద్ర పంచాయతీరాజ్ శాఖ (PIB Delhi)",
+      "details": [
+        "▸ పథకం పేరు : ప్రధానమంత్రి వికసిత్ గ్రామ స్వరాజ్ యోజన (PM-VGSY) — కేంద్ర ప్రాయోజిత పథకం (ఆమోదం: 28 అక్టోబర్ 2026).",
+        "▸ కాలపరిమితి & బడ్జెట్ : FY 2026–27 నుండి FY 2030–31 వరకు 5 ఏళ్లకు మొత్తం ₹7,395.55 కోట్ల వ్యయం.",
+        "▸ పరిధి : దేశవ్యాప్తంగా 2.55 లక్షల గ్రామ పంచాయతీలు & నాన్-పార్ట్ IX ప్రాంతాల్లోని సంప్రదాయ స్థానిక సంస్థలు.",
+        "▸ వెల్లడించిన మంత్రి : కేంద్ర పంచాయతీరాజ్ మంత్రి రాజీవ్ రంజన్ సింగ్ (లలన్ సింగ్) లోక్‌సభ లిఖితపూర్వక సమాధానంలో తెలిపారు."
+      ],
+      "examTip": "73వ రాజ్యాంగ సవరణ (1992) — పార్ట్ IX (ఆర్టికల్ 243–243O) & 11వ షెడ్యూల్ (29 అంశాలు).",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352945",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_10602e18ba1a",
+      "kind": "aspirant_gov",
+      "exam": "appsc",
+      "badge": "🏛️ AP & TS అప్‌డేట్స్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "01:25 PM IST",
+      "title": "Illegal Egg Scam: అండాల దందా కేసుపై తెలంగాణ ప్రభుత్వం కీలక నిర్ణయం? సీబీఐకి అప్పగించే యోచన! - News18 Telugu",
+      "origTitle": "",
+      "org": "AP & TS ప్రభుత్వ పథకాలు & నోటిఫికేషన్లు",
+      "details": [
+        "Illegal Egg Scam: అండాల దందా కేసుపై తెలంగాణ ప్రభుత్వం కీలక నిర్ణయం? సీబీఐకి అప్పగించే యోచన! News18 Telugu"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSXBFUlRiakp6dzBjN0hCQ1Q1SEpaQUJnZ1BoN0QwZHVvQ2N3M0t3NTFvWFBYdDhYaGZmUDZ4NUJUTUJrRURUQnkybzd6eHAycWpfQjRPNzhtNWRyMEtHWlBXYWlUNXU0NnVWSHcwVHFHRi1DUUVNZ3ZiSFN2am5ySUhYQlpqLUJCeGhRNWswWUlCakk0XzNSZ3RjNkZFMWc3V244bERvOTJyRGQtdHRpWmYtN3FiQUE5ZkFCOVFaUGc0U081XzlmU1BUQ2JKSFBqeXVuRTVJZ3lmVVZDQWVhT09Fd3czN1htZDJWby13?oc=5",
+      "aspSource": "ap_state",
+      "aspirantSource": "ap_state"
+    },
+    {
+      "id": "auto_60386bdf6fa7",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "💼 సెంట్రల్ జాబ్స్ & రిజల్ట్స్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "01:15 PM IST",
+      "title": "IBPS RRB PO Answer Key 2026 Out (Prelims), Download CRP RRBs-XV Response Sheet PDF - Career Power",
+      "origTitle": "",
+      "org": "RRB / SSC / UPSC / IBPS / SBI / Banking అన్ని జాబ్స్ & రిజల్ట్స్",
+      "details": [
+        "IBPS RRB PO Answer Key 2026 Out (Prelims), Download CRP RRBs-XV Response Sheet PDF Career Power"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSNXFvMmVEUm9OcXhXQ1ZfQXF6N1NBZFhFSnQwVnIzelJVa2k0QjVsQU1nNTVMODBLaTd2cWpuM3hubEo3RGRVUTdVRll2a2NRb1FZNkVnNGN0M1VJdC1XRHdkSGFzMHdybjJKb2pHSQ?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "pib_20261222_sc_judges",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "01:00 PM IST",
+      "title": "సుప్రీంకోర్టు కొత్త న్యాయమూర్తులుగా జస్టిస్ అశ్వనీ కుమార్ మిశ్రా & సీనియర్ అడ్వకేట్ కె.ఎం. నటరాజ్ నియామకం",
+      "origTitle": "President appoints Justice Ashwani Kumar Mishra and Senior Advocate K. M. Nataraj as Judges of the Supreme Court of India",
+      "org": "కేంద్ర న్యాయ & న్యాయశాఖ (PIB Delhi)",
+      "details": [
+        "▸ నియామకం : భారత రాష్ట్రపతి ద్రౌపది ముర్ము రాజ్యాంగ అధికరణం 124(2) ప్రకారం ఇద్దరు కొత్త సుప్రీంకోర్టు న్యాయమూర్తులను నియమించారు.",
+        "▸ జస్టిస్ అశ్వనీ కుమార్ మిశ్రా : పంజాబ్ & హర్యానా హైకోర్టు ప్రధాన న్యాయమూర్తి (మాతృ హైకోర్టు: అలహాబాద్).",
+        "▸ కె.ఎం. నటరాజ్ : సీనియర్ అడ్వకేట్ (బార్ నుండి నేరుగా సుప్రీంకోర్టు న్యాయమూర్తిగా నియామకం).",
+        "▸ పరీక్షా కోణం : సుప్రీంకోర్టు 53వ CJI జస్టిస్ సూర్యకాంత్ • గరిష్ట న్యాయమూర్తుల సంఖ్య 34 (1 CJI + 33) • పదవీ విరమణ వయస్సు 65 ఏళ్లు."
+      ],
+      "examTip": "ఆర్టికల్ 124(2) — రాష్ట్రపతి సుప్రీంకోర్టు న్యాయమూర్తులను కొలీజియం సిఫార్సుతో నియమిస్తారు.",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352905",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_24a60ec8ba67",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "21 Dec 2026",
+      "isoDate": "2026-12-21",
+      "time": "11:52 AM IST",
+      "title": "PIB Backgrounder - Press Information Bureau",
+      "origTitle": "",
+      "org": "PIB India (Live Fresh 3d)",
+      "details": [
+        "PIB Backgrounder Press Information Bureau"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQekxFMkZfQkV2endyaXpIdGxLMVliOG4ycTlOZmRtTk5hZTVLSXNqUUZPN3dyTWdVdzZGOW1PeEliNW5YR2s4WEFscllfaWdQSmE1NzhseE9VdTEtaU1XUEM4N3pNZFVZUEs0NEhFdjlNMzgtLV9ZNGlQZ0NSbUhORnlQcU9oY0tmYVE?oc=5",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_d687d35a2310",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "21 Dec 2026",
+      "isoDate": "2026-12-21",
+      "time": "11:49 AM IST",
+      "title": "YEAR END REVIEW, 2026- Ministry of Power - Press Information Bureau",
+      "origTitle": "",
+      "org": "PIB India (Live Fresh 3d)",
+      "details": [
+        "YEAR END REVIEW, 2026- Ministry of Power Press Information Bureau"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jcGNnX2pTLWd1RTJYejVjSUdreVRVcXcyMER2b1U3OEYtZVJ1cG9NZmRwVU9NRW5OekVhajNJS2VQa2hMd0VtZmRmZ2Y0ek8tNjItcW1MYV8ydFVCUENwZGhNakdWdXZIQWVlaEZCaDJRZFN1aFN4MDFjTU8?oc=5",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "live_mygov_20261221_1",
+      "kind": "aspirant_gov",
+      "aspSource": "mygov",
+      "aspirantSource": "mygov",
+      "exam": "all",
+      "badge": "🇮🇳 MyGov ముఖ్య అప్‌డేట్",
+      "date": "21 Dec 2026",
+      "isoDate": "2026-12-21",
+      "time": "09:30 AM IST",
+      "title": "MyGov వికసిత్ భారత్ 2047: DRDO, రక్షా శక్తి, బ్లూ ఎకానమీ & WDRA (e-KUN / e-NWR) జాతీయ క్విజ్‌లు & సైబర్‌దోస్త్ (I4C) క్యాంపెయిన్",
+      "org": "MyGov India (mygov.in) • కేంద్ర హోం & రక్షణ శాఖలు",
+      "details": [
+        "MyGov లో డిసెంబర్ 2026 ముఖ్య పోటీలు: బ్లూ ఎకానమీ & ఫిషరీస్ క్విజ్ (చివరి తేదీ డిసెంబర్ 22), మౌసమ్ క్వెస్ట్ (డిసెంబర్ 27), DRDO & రక్షా శక్తి ఆత్మనిర్భర్ భారత్ క్విజ్, WDRA అవేర్‌నెస్ క్విజ్ (డిసెంబర్ 31).",
+        "WDRA (వేర్‌హౌసింగ్ డెవలప్‌మెంట్ అండ్ రెగ్యులేటరీ అథారిటీ) కింద రైతుల కోసం e-KUN (ఇ-కిసాన్ ఉపజ్ నిధి) & e-NWR (ఎలక్ట్రానిక్ నెగోషియబుల్ వేర్‌హౌస్ రిసీప్ట్) ప్రయోజనాలపై అవగాహన.",
+        "కేంద్ర హోం శాఖ I4C (CyberDost) & MyGov సంయుక్తంగా 'సైబర్‌క్రైమ్ అవేర్‌నెస్ క్యాంపెయిన్ 2026' & నేషనల్ సైబర్ సేఫ్టీ పోల్ (డిసెంబర్ 31 వరకు) నిర్వహిస్తున్నాయి.",
+        "🎯 Exam View (స్టాటిక్ GK): I4C (Indian Cyber Crime Coordination Centre) కేంద్ర హోం శాఖ ఆధ్వర్యంలో పనిచేస్తుంది; సైబర్ మోసాల జాతీయ హెల్ప్‌లైన్ నంబర్ 1930."
+      ],
+      "examTip": "MyGov e-KUN & e-NWR (WDRA) రైతులకు గోదాము నిల్వలపై సులభ రుణాలకు ఉపయోగపడతాయి; సైబర్ హెల్ప్‌లైన్: 1930.",
+      "url": "https://www.mygov.in/",
+      "bg_points": [
+        "[రక్షణ & సైన్స్ సంస్థలు]\n▸ DRDO స్థాపన: 1958 (ప్రధాని జవహర్‌లాల్ నెహ్రూ) • ప్రధాన కార్యాలయం: న్యూఢిల్లీ\n▸ మోటో: 'బలస్య మూలం విజ్ఞానం' (అగ్ని, ఆకాశ్, బ్రహ్మోస్ క్షిపణులు)\n▸ సైబర్ నేరాల నియంత్రణ: I4C (హోంశాఖ) • హెల్ప్‌లైన్: 1930",
+        "[ఎకానమీ & వ్యవసాయం]\n▸ WDRA ఏర్పాటు: 2010 చట్టం (వినియోగదారుల వ్యవహారాల శాఖ)\n▸ e-NWR (డిజిటల్ వేర్‌హౌస్ రసీదు): రైతులకు తక్కువ వడ్డీ బ్యాంకు రుణాలు\n▸ MyGov ప్రారంభం: 2014 జులై 26 (ప్రధాని నరేంద్ర మోదీ)",
+        "[జాగ్రఫీ & బ్లూ ఎకానమీ]\n▸ భారత్ సవరించిన తీరరేఖ: గుజరాత్ (మొదటి స్థానం), తమిళనాడు (2వ), ఆంధ్రప్రదేశ్ (3వ)\n▸ EEZ (ప్రత్యేక ఆర్థిక మండలం): తీరం నుండి 200 నాటికల్ మైళ్లు\n▸ లోతైన సముద్ర యాత్ర: 'సముద్రయాన్' (మత్స్య–6000 సబ్‌మెర్సిబుల్)",
+        "[సోషల్ & విజన్]\n▸ వికసిత్ భారత్ 2047: స్వాతంత్ర్య శతాబ్ది నాటికి భారత్ అభివృద్ధి చెందిన దేశంగా మారడం\n▸ ప్రజా భాగస్వామ్యం (Jan Bhagidari) ద్వారా యువతకు జాతీయ క్విజ్‌లు"
+      ]
+    },
+    {
+      "id": "live_mygov_20261221_2",
+      "kind": "aspirant_gov",
+      "aspSource": "mygov",
+      "aspirantSource": "mygov",
+      "exam": "all",
+      "badge": "🇮🇳 MyGov • మన్ కీ బాత్ 141",
+      "date": "21 Dec 2026",
+      "isoDate": "2026-12-21",
+      "time": "09:15 AM IST",
+      "title": "141వ 'మన్ కీ బాత్' (డిసెంబర్ 27, 2026) సూచనలు & 'వికసిత్ భారత్ – సామర్థ్య ఔర్ సంకల్ప్' జాతీయ వ్యాస పోటీ",
+      "org": "MyGov India (mygov.in)",
+      "details": [
+        "డిసెంబర్ 27, 2026న ప్రసారం కానున్న ప్రధానమంత్రి 141వ 'మన్ కీ బాత్' ఎపిసోడ్ కోసం MyGov లో డిసెంబర్ 25 వరకు పౌరుల ఆలోచనలు ఆహ్వానిస్తున్నారు.",
+        "'వికసిత్ భారత్ – సామర్థ్య ఔర్ సంకల్ప్' జాతీయ వ్యాస పోటీ (నగదు బహుమతి, చివరి తేదీ డిసెంబర్ 31, 2026) & 'సైన్స్ నెక్స్ట్' పోస్టర్ పోటీ (డిసెంబర్ 27 వరకు) అందుబాటులో ఉన్నాయి.",
+        "🎯 Exam View (స్టాటిక్ GK): మన్ కీ బాత్ తొలి ఎపిసోడ్ అక్టోబర్ 3, 2014 (విజయదశమి)న ఆకాశవాణిలో ప్రారంభమైంది; MyGov పోర్టల్ జూలై 26, 2014న ప్రారంభమైంది."
+      ],
+      "examTip": "MyGov ప్రారంభ తేదీ: జూలై 26, 2014 | మన్ కీ బాత్ ప్రారంభం: అక్టోబర్ 3, 2014.",
+      "url": "https://www.mygov.in/",
+      "bg_points": [
+        "[ప్రారంభం & ప్రసార సంస్థలు]\n▸ 'మన్ కీ బాత్' ప్రారంభం: 2014 అక్టోబర్ 3 (ప్రధాని నరేంద్ర మోదీ)\n▸ ఆకాశవాణి (AIR) స్థాపన: 1936 • మోటో: 'బహుజన హితాయ బహుజన సుఖాయ'\n▸ ప్రసార భారతి ఏర్పాటు: 1997 చట్టం (స్వయంప్రతిపత్తి సంస్థ)",
+        "[చరిత్ర & దినోత్సవం]\n▸ భారతదేశంలో తొలి రేడియో ప్రసారం: 1923 (రేడియో క్లబ్ ఆఫ్ బాంబే)\n▸ ప్రపంచ రేడియో దినోత్సవం: ప్రతి ఏటా ఫిబ్రవరి 13\n▸ దూరదర్శన్ ప్రారంభం: 1959 సెప్టెంబర్ 15 (న్యూఢిల్లీ)",
+        "[సోషల్ & పథకాల ప్రభావం]\n▸ స్వచ్ఛ భారత్, వోకల్ ఫర్ లోకల్, జల్ సంరక్షణ, బేటీ బచావో–బేటీ పడావో\n▸ గ్రామీణ మహిళా స్వయం సహాయక సంఘాలు (SHGs) & స్టార్టప్‌ల ప్రోత్సాహం"
+      ]
+    },
+    {
+      "id": "auto_b8c50517354f",
+      "kind": "aspirant_gov",
+      "exam": "appsc",
+      "badge": "🏛️ AP & TS అప్‌డేట్స్",
+      "date": "21 Dec 2026",
+      "isoDate": "2026-12-21",
+      "time": "08:05 AM IST",
+      "title": "రేషన్ కార్డుదారులకు ఏపీ ప్రభుత్వం శుభవార్త.. రూ.250కే నిత్యావసర సరుకులు - NewsMeter Telugu",
+      "origTitle": "",
+      "org": "AP & TS ప్రభుత్వ పథకాలు & నోటిఫికేషన్లు",
+      "details": [
+        "రేషన్ కార్డుదారులకు ఏపీ ప్రభుత్వం శుభవార్త.. రూ.250కే నిత్యావసర సరుకులు NewsMeter Telugu"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVmhMSm1Ja010SzZzV0F0Tk10ZkU0YUZGOWZzZUZodl9UQ053T3ZNdXowVjVTb1BsTW1uZU1FMDRhNVAyVW5GaU1iQi0wZExWWVpfbktkbkpmMUsyRWJ0RGNqLU81Wm8xT0pmTXg1b3Z3WTRFR2xlUG5yb2tSM3hNYmZJYUwxVUFNdGNuMXR0b1dvQUFNZW9MNWliQmZOQm9MU2w1dVlmZzBNaDFXRGZnVGtiTUszYjlpMnlMeWlYa2VoTmplaWJYYmR1UGQ?oc=5",
+      "aspSource": "ap_state",
+      "aspirantSource": "ap_state"
     },
     {
       "id": "live_pib_20261221_3",
@@ -234,81 +932,156 @@
       ]
     },
     {
-      "id": "live_mygov_20261221_1",
+      "id": "auto_9d901ca5d24c",
       "kind": "aspirant_gov",
-      "aspSource": "mygov",
-      "aspirantSource": "mygov",
       "exam": "all",
       "badge": "🇮🇳 MyGov ముఖ్య అప్‌డేట్",
       "date": "21 Dec 2026",
       "isoDate": "2026-12-21",
-      "time": "09:30 AM IST",
-      "title": "MyGov వికసిత్ భారత్ 2047: DRDO, రక్షా శక్తి, బ్లూ ఎకానమీ & WDRA (e-KUN / e-NWR) జాతీయ క్విజ్‌లు & సైబర్‌దోస్త్ (I4C) క్యాంపెయిన్",
-      "org": "MyGov India (mygov.in) • కేంద్ర హోం & రక్షణ శాఖలు",
+      "time": "05:12 PM IST",
+      "title": "About Quiz - MyGov Quiz",
+      "origTitle": "",
+      "org": "MyGov India (Campaigns & Quizzes)",
       "details": [
-        "MyGov లో డిసెంబర్ 2026 ముఖ్య పోటీలు: బ్లూ ఎకానమీ & ఫిషరీస్ క్విజ్ (చివరి తేదీ డిసెంబర్ 22), మౌసమ్ క్వెస్ట్ (డిసెంబర్ 27), DRDO & రక్షా శక్తి ఆత్మనిర్భర్ భారత్ క్విజ్, WDRA అవేర్‌నెస్ క్విజ్ (డిసెంబర్ 31).",
-        "WDRA (వేర్‌హౌసింగ్ డెవలప్‌మెంట్ అండ్ రెగ్యులేటరీ అథారిటీ) కింద రైతుల కోసం e-KUN (ఇ-కిసాన్ ఉపజ్ నిధి) & e-NWR (ఎలక్ట్రానిక్ నెగోషియబుల్ వేర్‌హౌస్ రిసీప్ట్) ప్రయోజనాలపై అవగాహన.",
-        "కేంద్ర హోం శాఖ I4C (CyberDost) & MyGov సంయుక్తంగా 'సైబర్‌క్రైమ్ అవేర్‌నెస్ క్యాంపెయిన్ 2026' & నేషనల్ సైబర్ సేఫ్టీ పోల్ (డిసెంబర్ 31 వరకు) నిర్వహిస్తున్నాయి.",
-        "🎯 Exam View (స్టాటిక్ GK): I4C (Indian Cyber Crime Coordination Centre) కేంద్ర హోం శాఖ ఆధ్వర్యంలో పనిచేస్తుంది; సైబర్ మోసాల జాతీయ హెల్ప్‌లైన్ నంబర్ 1930."
+        "About Quiz MyGov Quiz"
       ],
-      "examTip": "MyGov e-KUN & e-NWR (WDRA) రైతులకు గోదాము నిల్వలపై సులభ రుణాలకు ఉపయోగపడతాయి; సైబర్ హెల్ప్‌లైన్: 1930.",
-      "url": "https://www.mygov.in/",
-      "bg_points": [
-        "[రక్షణ & సైన్స్ సంస్థలు]\n▸ DRDO స్థాపన: 1958 (ప్రధాని జవహర్‌లాల్ నెహ్రూ) • ప్రధాన కార్యాలయం: న్యూఢిల్లీ\n▸ మోటో: 'బలస్య మూలం విజ్ఞానం' (అగ్ని, ఆకాశ్, బ్రహ్మోస్ క్షిపణులు)\n▸ సైబర్ నేరాల నియంత్రణ: I4C (హోంశాఖ) • హెల్ప్‌లైన్: 1930",
-        "[ఎకానమీ & వ్యవసాయం]\n▸ WDRA ఏర్పాటు: 2010 చట్టం (వినియోగదారుల వ్యవహారాల శాఖ)\n▸ e-NWR (డిజిటల్ వేర్‌హౌస్ రసీదు): రైతులకు తక్కువ వడ్డీ బ్యాంకు రుణాలు\n▸ MyGov ప్రారంభం: 2014 జులై 26 (ప్రధాని నరేంద్ర మోదీ)",
-        "[జాగ్రఫీ & బ్లూ ఎకానమీ]\n▸ భారత్ సవరించిన తీరరేఖ: గుజరాత్ (మొదటి స్థానం), తమిళనాడు (2వ), ఆంధ్రప్రదేశ్ (3వ)\n▸ EEZ (ప్రత్యేక ఆర్థిక మండలం): తీరం నుండి 200 నాటికల్ మైళ్లు\n▸ లోతైన సముద్ర యాత్ర: 'సముద్రయాన్' (మత్స్య–6000 సబ్‌మెర్సిబుల్)",
-        "[సోషల్ & విజన్]\n▸ వికసిత్ భారత్ 2047: స్వాతంత్ర్య శతాబ్ది నాటికి భారత్ అభివృద్ధి చెందిన దేశంగా మారడం\n▸ ప్రజా భాగస్వామ్యం (Jan Bhagidari) ద్వారా యువతకు జాతీయ క్విజ్‌లు"
-      ]
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYTltUXNfbkxkYnhGcTJoOWFvNjE2ZFNkclYzWV9lQVBrNjNVTk5fSktiZDNoaVAwUUc3Q25JR2lQTzRTWmNOckZ0MFZaV2RoYXdkbmo5OFl3a2lOWUtIWmx2Wl96WkR6MnMwSjE3eWd6R1JYUDBrTzREWEZLNURTSXBHX0htMDFQN21hZTFNMnZ5cVpF?oc=5",
+      "aspSource": "mygov",
+      "aspirantSource": "mygov"
     },
     {
-      "id": "live_mygov_20261221_2",
+      "id": "auto_ae1027f5fbc3",
       "kind": "aspirant_gov",
-      "aspSource": "mygov",
-      "aspirantSource": "mygov",
       "exam": "all",
-      "badge": "🇮🇳 MyGov • మన్ కీ బాత్ 141",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
       "date": "21 Dec 2026",
       "isoDate": "2026-12-21",
-      "time": "09:15 AM IST",
-      "title": "141వ 'మన్ కీ బాత్' (డిసెంబర్ 27, 2026) సూచనలు & 'వికసిత్ భారత్ – సామర్థ్య ఔర్ సంకల్ప్' జాతీయ వ్యాస పోటీ",
-      "org": "MyGov India (mygov.in)",
+      "time": "04:37 PM IST",
+      "title": "Suo moto Statement in Rajya Sabha by Shri Piyush Goyal, Hon’ble Minister of Commerce and Industry on “Trade Agreements” - Press Information Bureau",
+      "origTitle": "",
+      "org": "PIB India (Live Fresh 3d)",
       "details": [
-        "డిసెంబర్ 27, 2026న ప్రసారం కానున్న ప్రధానమంత్రి 141వ 'మన్ కీ బాత్' ఎపిసోడ్ కోసం MyGov లో డిసెంబర్ 25 వరకు పౌరుల ఆలోచనలు ఆహ్వానిస్తున్నారు.",
-        "'వికసిత్ భారత్ – సామర్థ్య ఔర్ సంకల్ప్' జాతీయ వ్యాస పోటీ (నగదు బహుమతి, చివరి తేదీ డిసెంబర్ 31, 2026) & 'సైన్స్ నెక్స్ట్' పోస్టర్ పోటీ (డిసెంబర్ 27 వరకు) అందుబాటులో ఉన్నాయి.",
-        "🎯 Exam View (స్టాటిక్ GK): మన్ కీ బాత్ తొలి ఎపిసోడ్ అక్టోబర్ 3, 2014 (విజయదశమి)న ఆకాశవాణిలో ప్రారంభమైంది; MyGov పోర్టల్ జూలై 26, 2014న ప్రారంభమైంది."
+        "Suo moto Statement in Rajya Sabha by Shri Piyush Goyal, Hon’ble Minister of Commerce and Industry on “Trade Agreements” Press Information Bureau"
       ],
-      "examTip": "MyGov ప్రారంభ తేదీ: జూలై 26, 2014 | మన్ కీ బాత్ ప్రారంభం: అక్టోబర్ 3, 2014.",
-      "url": "https://www.mygov.in/",
-      "bg_points": [
-        "[ప్రారంభం & ప్రసార సంస్థలు]\n▸ 'మన్ కీ బాత్' ప్రారంభం: 2014 అక్టోబర్ 3 (ప్రధాని నరేంద్ర మోదీ)\n▸ ఆకాశవాణి (AIR) స్థాపన: 1936 • మోటో: 'బహుజన హితాయ బహుజన సుఖాయ'\n▸ ప్రసార భారతి ఏర్పాటు: 1997 చట్టం (స్వయంప్రతిపత్తి సంస్థ)",
-        "[చరిత్ర & దినోత్సవం]\n▸ భారతదేశంలో తొలి రేడియో ప్రసారం: 1923 (రేడియో క్లబ్ ఆఫ్ బాంబే)\n▸ ప్రపంచ రేడియో దినోత్సవం: ప్రతి ఏటా ఫిబ్రవరి 13\n▸ దూరదర్శన్ ప్రారంభం: 1959 సెప్టెంబర్ 15 (న్యూఢిల్లీ)",
-        "[సోషల్ & పథకాల ప్రభావం]\n▸ స్వచ్ఛ భారత్, వోకల్ ఫర్ లోకల్, జల్ సంరక్షణ, బేటీ బచావో–బేటీ పడావో\n▸ గ్రామీణ మహిళా స్వయం సహాయక సంఘాలు (SHGs) & స్టార్టప్‌ల ప్రోత్సాహం"
-      ]
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByNXVkMVhvZHFEdDRCa3h0cVEzTkRNZEhpY19FM0hxeTU2dVhxdFppcUF3ZHJvcndPNHNCQlZrX01HWHpxTmZTU0tfY0U2OTdwdkR2ZkpmRnFmNExVMFBWMFVlVWV6c1BOcE9UY1F0TUZ0UmVBVUFfeWgxMA?oc=5",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
     },
     {
-      "id": "live_pib_20261220_1",
+      "id": "auto_8676dcbe0b1c",
       "kind": "aspirant_gov",
-      "aspSource": "pib",
       "exam": "all",
-      "badge": "🏛️ PIB రక్షణ శాఖ",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "21 Dec 2026",
+      "isoDate": "2026-12-21",
+      "time": "03:57 PM IST",
+      "title": "IMPLEMENTATION OF UNIFIED NATIONAL ELECTRICITY DATA SHARING FRAMEWORK - Press Information Bureau",
+      "origTitle": "",
+      "org": "PIB India (Live Fresh 3d)",
+      "details": [
+        "IMPLEMENTATION OF UNIFIED NATIONAL ELECTRICITY DATA SHARING FRAMEWORK Press Information Bureau"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxckxGOWtvRGVUb09vWjFiMUZqaDVneHFGSGRkLUxkNjY0bkp6U0NUWmNHaGs3XzZheFJocUl4Q2M5UEF5S1V0RmYtRnVPT3VkSUtzX1ZRTUl1ell5emM5T2RCMmR1bXZ4ZmhCWmlHc2NUM1N5NEs0bi1abw?oc=5",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_762e671bd51e",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "21 Dec 2026",
+      "isoDate": "2026-12-21",
+      "time": "02:46 PM IST",
+      "title": "PM to visit Varanasi on 22 December - Press Information Bureau",
+      "origTitle": "",
+      "org": "PIB India (Live Fresh 3d)",
+      "details": [
+        "PM to visit Varanasi on 22 December Press Information Bureau"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpQmR5bnc3M1czak45UGE3blU2aFhOc0V1WXNFOVdacVhxbF9FelBsNEZ1Y3BlUUs4bjR5c3JLWk9aZURLVzk5VWVmV0FQY1M5TGFHV3RxVXAyWVhJSHdaeGF4akV5eE5oX044?oc=5",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_643194ab08ac",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "💼 సెంట్రల్ జాబ్స్ & రిజల్ట్స్",
+      "date": "21 Dec 2026",
+      "isoDate": "2026-12-21",
+      "time": "02:46 PM IST",
+      "title": "IBPS Clerk Main 2026 Admit Card OUT @ibps.in; Exam on December 27 - Shiksha.com",
+      "origTitle": "",
+      "org": "RRB / SSC / UPSC / IBPS / SBI / Banking అన్ని జాబ్స్ & రిజల్ట్స్",
+      "details": [
+        "IBPS Clerk Main 2026 Admit Card OUT @ibps.in; Exam on December 27 Shiksha.com"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ2dhRlJFRzlyZlhBa0swazM3ZmFGeXBBc1RCbzZHVU5CQzNEVVhfb0Y0Si01WDJ6T0tpT1NITG51bkJ4MllwdURFVXdLY2NvTzVja1lINUk2UFVQVG9wQ09KX0JNV293a1Fvcm1vR09BZmhGOU4tUmhMbkhJRXRXY2hpRXU3MDN5c1lMR1pfREh1QUJTYndfOVhqV0VGN2VxeUE2MVdsLWhXRC1ib1laWnNCZ0dqMi1KVlVQQQ?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_7261bba8fee8",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "📰 తాజా కరెంట్ అఫైర్స్",
       "date": "20 Dec 2026",
       "isoDate": "2026-12-20",
-      "time": "06:00 PM IST",
-      "title": "స్వదేశీ HTT-40 (అంకుర్) ట్రైనర్ విమానం భారత వైమానిక దళంలో చేరిక — తాంబరం ఎయిర్ బేస్",
-      "org": "Press Information Bureau (PIB) • రక్షణ మంత్రిత్వ శాఖ",
+      "time": "12:55 AM IST",
+      "title": "నల్లమలలో తొలిసారిగా పరిశోధకులు కనుగొన్న పుష్పించే పరాన్నజీవి మొక్క పేరు? - Namasthe Telangana",
+      "origTitle": "",
+      "org": "Telugu Current Affairs & Govt Schemes",
       "details": [
-        "హిందూస్తాన్ ఏరోనాటిక్స్ లిమిటెడ్ (HAL) స్వదేశీయంగా తయారు చేసిన HTT-40 (అంకుర్) బేసిక్ ట్రైనర్ విమానాన్ని తాంబరం ఎయిర్ ఫోర్స్ స్టేషన్‌లో IAF ప్రవేశపెట్టనుంది.",
-        "ఆత్మనిర్భర్ భారత్ కింద పైలట్ల ప్రాథమిక శిక్షణలో స్వదేశీ స్వావలంబనకు ఇది కీలక మైలురాయి.",
-        "🎯 Exam View (స్టాటిక్ GK): HAL ప్రధాన కార్యాలయం బెంగళూరు (1940 స్థాపన); భారత వైమానిక దళ దినోత్సవం అక్టోబర్ 8."
+        "నల్లమలలో తొలిసారిగా పరిశోధకులు కనుగొన్న పుష్పించే పరాన్నజీవి మొక్క పేరు? Namasthe Telangana"
       ],
-      "examTip": "HTT-40 (అంకుర్): HAL రూపొందించిన స్వదేశీ బేసిక్ ట్రైనర్ విమానం.",
-      "url": "https://pib.gov.in/",
-      "aspirantSource": "pib",
-      "bg_points": [
-        "[రక్షణ సంస్థ HAL వివరాలు]\n▸ HAL (హిందుస్థాన్ ఏరోనాటిక్స్ లిమిటెడ్) స్థాపన: 1940 (వాల్‌చంద్ హీరాచంద్)\n▸ ప్రధాన కార్యాలయం: బెంగళూరు (కర్ణాటక) • రక్షణ మంత్రిత్వ శాఖ పరిధిలో\n▸ HTT-40 ('అంకుర్'): స్వదేశీ బేసిక్ ట్రైనర్ విమానం (70 విమానాల ఒప్పందం)",
-        "[తమిళనాడు & ఎయిర్ బేస్]\n▸ తాంబరం ఎయిర్ ఫోర్స్ స్టేషన్: చెన్నై సమీపం, తమిళనాడు\n▸ తమిళనాడు గవర్నర్: రాజేంద్ర విశ్వనాథ్ అర్లేకర్\n▸ తమిళనాడు శాస్త్రీయ నృత్యం: భరతనాట్యం • నేషనల్ పార్క్: గిండీ, ముదుమలై",
-        "[పాలిటీ & వాయుసేన]\n▸ భారత వైమానిక దళం (IAF) స్థాపన: 1932 అక్టోబర్ 8\n▸ IAF మోటో: 'నభః స్పృశం దీప్తం' (భగవద్గీత) • ఆర్టికల్ 53(2): రాష్ట్రపతి సుప్రీం కమాండర్\n▸ ఎకానమీ: ఆత్మనిర్భర్ భారత్ ద్వారా రక్షణ దిగుమతుల తగ్గింపు"
-      ]
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZGlWT1BrZDRkaUZEWlZleUJ0UkFyWTh1VkpFVlZsb1paT0FhdTRuaDFtMFNlc1pQTXZDbXNDZ2dOd2VjV3RCR2hwdm9oRS1lM2M4dVBsU2V4SXJHbkVZa3VFNnppY1dIRUpNOUlSV2ZjVEdpMHkzS1dDRkdPTVBIeDdQZ014REphZEtRLXpzWklfakYtRVJEamdZbXZNVXR3UDR4RklsOEJpY2pTT3VoQy01TjBLTzBQdFRJeHpRbWJkdnpST2lDbzB6SVFHVXdYUy1oRUlNT0tSM2Fnc3RPZTBxTW04R3pHVFJqMHFPSmJoQ25iU01v?oc=5",
+      "aspSource": "video_ca",
+      "aspirantSource": "video_ca"
+    },
+    {
+      "id": "auto_89de3b427945",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "20 Dec 2026",
+      "isoDate": "2026-12-20",
+      "time": "12:41 PM IST",
+      "title": "NBA disburses Rs. 13.97 Crore under Access and Benefit-Sharing Mechanism for Biodiversity Conservation and Community Welfare - Press Information Bureau",
+      "origTitle": "",
+      "org": "PIB India (Live Fresh 3d)",
+      "details": [
+        "NBA disburses Rs. 13.97 Crore under Access and Benefit-Sharing Mechanism for Biodiversity Conservation and Community Welfare Press Information Bureau"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12emZDWGlYNXotUHQ0WEpyVWtHV3RoQ2R5cllTTTJqcDNBbGw0dEZxdDFaYWp6OWpOTTVyQTNRZ1Q4NVZ3WUVVcXpnZE9ibHpiTjVWNzFhcjlZTEhNVDg3Q3FjNEtDQkZy?oc=5",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_09440e05083b",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "💼 సెంట్రల్ జాబ్స్ & రిజల్ట్స్",
+      "date": "20 Dec 2026",
+      "isoDate": "2026-12-20",
+      "time": "09:36 AM IST",
+      "title": "IBPS Clerk Mains Admit Card 2026 Released! Download CSA Phase 2 call letter link active at ibps.in - Education Times",
+      "origTitle": "",
+      "org": "RRB / SSC / UPSC / IBPS / SBI / Banking అన్ని జాబ్స్ & రిజల్ట్స్",
+      "details": [
+        "IBPS Clerk Mains Admit Card 2026 Released! Download CSA Phase 2 call letter link active at ibps.in Education Times"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNanF0SjB1OGF3RlVucVZrdFZmdWo3NXc4WEFvNUNnNzIxaVJUOXh2TThhYXlXYS1PZmUwUk92OGE1RUxmdUc5R1gwSGxhS1VkME9Scm04aVdDeFVodERNM1k3aG45RGR3RTlOZkdlNEFZSjJPQWJ6cVEzMTdJazd6THlQckZTbjhFZGhTVXhRWFRXX1htNDEyMFA5bWFmdGNCY29wN1NJNlNWVjFBRjIyNEduQnh5cV9SMlJLamRCaU9qcVp2c0V3R1MxbVd5NUVCSUo5RzNscTBqT2hoNGZRcmQyRXoxSFNYbUc3LTVGYnbSAfYBQVVfeXFMT0hmb0V4cE1CWlRnTE9URHRGaUxxMDNyNEZ6T0hjU2phOWV4am9GTlRmeTRPNU05YkJZTU5iX05DUTVFUXZOUWx3NHNSbVhiN2VjcnBLc2xQZ21Ud2lWc3pFVFk4eDhwZUg1NV9fWkVfeE1fRUlWMzR0V1V3MXFhNTZRZ0hSbE9XSGFHMGMyZUg2V2RiaU9BWjFlVFdKVTVSeWp3dGI0a0luOWlOWVMyMXdMb0RiUnhqVnU3TVRQb0hiTDFobV9ZX3pCRXpCaTJBX3R6NFRfaUZyd21KeHJ4aE82a01BU1NmODVmS2dGRE9kdV9Kd21n?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
     },
     {
       "id": "live_ap_20261220_3",
@@ -362,9 +1135,603 @@
         "[డీలిమిటేషన్ & న్యాయవ్యవస్థ]\n▸ ఆర్టికల్ 82: ప్రతి జనగణన తర్వాత పార్లమెంటు డీలిమిటేషన్ చట్టం\n▸ 84వ సవరణ (2001): 2026 తర్వాత తొలి జనగణన వరకు లోక్‌సభ సీట్ల స్థిరీకరణ\n▸ తొలి CJI: హెచ్.జె. కానియా • ప్రస్తుత 53వ CJI: జస్టిస్ సూర్యకాంత్",
         "[నీతి ఆయోగ్ & NAKSHA]\n▸ నీతి ఆయోగ్ స్థాపన: 2015 జనవరి 1 (ప్రణాళికా సంఘం స్థానంలో, ప్రధాని మోదీ)\n▸ ప్రధాన కార్యాలయం: న్యూఢిల్లీ • చైర్మన్: ప్రధానమంత్రి\n▸ NAKSHA: పట్టణ భూ రికార్డుల జియోస్పేషియల్ డిజిటల్ సర్వే కార్యక్రమం"
       ]
+    },
+    {
+      "id": "live_pib_20261220_1",
+      "kind": "aspirant_gov",
+      "aspSource": "pib",
+      "exam": "all",
+      "badge": "🏛️ PIB రక్షణ శాఖ",
+      "date": "20 Dec 2026",
+      "isoDate": "2026-12-20",
+      "time": "06:00 PM IST",
+      "title": "స్వదేశీ HTT-40 (అంకుర్) ట్రైనర్ విమానం భారత వైమానిక దళంలో చేరిక — తాంబరం ఎయిర్ బేస్",
+      "org": "Press Information Bureau (PIB) • రక్షణ మంత్రిత్వ శాఖ",
+      "details": [
+        "హిందూస్తాన్ ఏరోనాటిక్స్ లిమిటెడ్ (HAL) స్వదేశీయంగా తయారు చేసిన HTT-40 (అంకుర్) బేసిక్ ట్రైనర్ విమానాన్ని తాంబరం ఎయిర్ ఫోర్స్ స్టేషన్‌లో IAF ప్రవేశపెట్టనుంది.",
+        "ఆత్మనిర్భర్ భారత్ కింద పైలట్ల ప్రాథమిక శిక్షణలో స్వదేశీ స్వావలంబనకు ఇది కీలక మైలురాయి.",
+        "🎯 Exam View (స్టాటిక్ GK): HAL ప్రధాన కార్యాలయం బెంగళూరు (1940 స్థాపన); భారత వైమానిక దళ దినోత్సవం అక్టోబర్ 8."
+      ],
+      "examTip": "HTT-40 (అంకుర్): HAL రూపొందించిన స్వదేశీ బేసిక్ ట్రైనర్ విమానం.",
+      "url": "https://pib.gov.in/",
+      "aspirantSource": "pib",
+      "bg_points": [
+        "[రక్షణ సంస్థ HAL వివరాలు]\n▸ HAL (హిందుస్థాన్ ఏరోనాటిక్స్ లిమిటెడ్) స్థాపన: 1940 (వాల్‌చంద్ హీరాచంద్)\n▸ ప్రధాన కార్యాలయం: బెంగళూరు (కర్ణాటక) • రక్షణ మంత్రిత్వ శాఖ పరిధిలో\n▸ HTT-40 ('అంకుర్'): స్వదేశీ బేసిక్ ట్రైనర్ విమానం (70 విమానాల ఒప్పందం)",
+        "[తమిళనాడు & ఎయిర్ బేస్]\n▸ తాంబరం ఎయిర్ ఫోర్స్ స్టేషన్: చెన్నై సమీపం, తమిళనాడు\n▸ తమిళనాడు గవర్నర్: రాజేంద్ర విశ్వనాథ్ అర్లేకర్\n▸ తమిళనాడు శాస్త్రీయ నృత్యం: భరతనాట్యం • నేషనల్ పార్క్: గిండీ, ముదుమలై",
+        "[పాలిటీ & వాయుసేన]\n▸ భారత వైమానిక దళం (IAF) స్థాపన: 1932 అక్టోబర్ 8\n▸ IAF మోటో: 'నభః స్పృశం దీప్తం' (భగవద్గీత) • ఆర్టికల్ 53(2): రాష్ట్రపతి సుప్రీం కమాండర్\n▸ ఎకానమీ: ఆత్మనిర్భర్ భారత్ ద్వారా రక్షణ దిగుమతుల తగ్గింపు"
+      ]
+    },
+    {
+      "id": "auto_1b9c190fe8e8",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "20 Dec 2026",
+      "isoDate": "2026-12-20",
+      "time": "04:07 PM IST",
+      "title": "Meeting with Leaders of All Political Parties in Parliament held today, the 20th December 2026 - Press Information Bureau",
+      "origTitle": "",
+      "org": "PIB India (Live Fresh 3d)",
+      "details": [
+        "Meeting with Leaders of All Political Parties in Parliament held today, the 20th December 2026 Press Information Bureau"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yZkwzZ0NpS0Q1ZUZ0ckJyVFZfUmJRa1lJNFJySmZTSUIzYVpiX1hVRXlCYy1qYVVicGlYNmlVRnBkbVhhZFdWaVluLXdWaUR1MGtUQXB0TEFWODVSZGpVTkVpbWZhNGxGYjFBMWVlbTYtOHFzb0VYckljZ2c?oc=5",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_e750f78caf31",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "💼 సెంట్రల్ జాబ్స్ & రిజల్ట్స్",
+      "date": "20 Dec 2026",
+      "isoDate": "2026-12-20",
+      "time": "02:17 PM IST",
+      "title": "IBPS Clerk Mains 2026 admit card out at ibps.in; exam on December 27 - Careers360",
+      "origTitle": "",
+      "org": "RRB / SSC / UPSC / IBPS / SBI / Banking అన్ని జాబ్స్ & రిజల్ట్స్",
+      "details": [
+        "IBPS Clerk Mains 2026 admit card out at ibps.in; exam on December 27 Careers360"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX2NIbExEZ0g5dlloT0xTS05GN2lvb1NUcm50ejk0TGF4R3VveE9aTXJma1pJMGF5bTA5dzU1VG45Z3NhOVp1S0xleFRFYUdUUjR1TFVBdDAtOVVCRUREa0YwZUhZc1ZUOHNLYVc4LUlGbmxLS2UtN0Zab3UtTE5SNzJGV2pWckRRMl9ac1hqZFJrNktoR3FtZzRhYndGZGtZSnlGZ3N4Wk5uR244bVlnbmRrLUVHUFdmUHFlUtIBwgFBVV95cUxNWkNwOU0tSXNzRi1ZaGEtdFlTMTljazFWaHgwcjc5aGVOTjRWakQ1M1hvTlZidFdBOXJqd0RsOWpncjVhbnozU1B1NVJFUDg1aUFFVm81TWRkZXVoN1VaS0tlX1dKdE8xQmtaTFlXWDJ4WkE1WkpqbXg4T0R1THFMcGRhSk0wS09JTUxwWlg0aWh3TUtfUVVpWkVydS1qYllfYlBqSDRrMlFla0hyQ2p1cUExWTVzbEp3cndoR3hqMDd2UQ?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_fa515802f8bd",
+      "kind": "aspirant_gov",
+      "exam": "appsc",
+      "badge": "⚖️ AP ఎగ్జామ్ & రిజల్ట్",
+      "date": "20 Dec 2026",
+      "isoDate": "2026-12-20",
+      "time": "01:30 PM IST",
+      "title": "AP DSC Hall Ticket 2026 Out, Exam Starts 26 December, Download APTRT Admit Card Link - Career Power",
+      "origTitle": "",
+      "org": "AP High Court / APPSC / AP Police / AP DSC రిజల్ట్స్ & జాబ్స్",
+      "details": [
+        "AP DSC Hall Ticket 2026 Out, Exam Starts 26 December, Download APTRT Admit Card Link Career Power"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hazBwc3doc1dwTll6OEJwRV8weFgxOVN3b1U2cDZNanVWRWJ0b0p6bFNkTmpmMkNnOUVmTUp2MHpncGNLYVp4Y3ZNYlBRUzY2eUNsQkRPTHdaVlUzQ2tj?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_a561a40930b9",
+      "kind": "aspirant_gov",
+      "exam": "appsc",
+      "badge": "⚖️ AP ఎగ్జామ్ & రిజల్ట్",
+      "date": "19 Dec 2026",
+      "isoDate": "2026-12-19",
+      "time": "11:30 AM IST",
+      "title": "AP DSC-2026 Hall Tickets Released, exams from 26 Dec - The Hans India",
+      "origTitle": "",
+      "org": "AP High Court / APPSC / AP Police / AP DSC రిజల్ట్స్ & జాబ్స్",
+      "details": [
+        "AP DSC-2026 Hall Tickets Released, exams from 26 Dec The Hans India"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSTJoZkh2d3lfZGY3OW5qbThrTlZwY1BaVFhlWVhCeUJNb2F1U245QWV3QTVYaHladnJjUkJfdkltdHNlcVR3OUNpTlBDN3k0T1VoaUlqUnR3bWJ0Sk94STA5YUF1UFpIUV92aGl3cG1zX2hPNkVWN3ZyUWpsM1hOSG1WNjdUemZCbzVsaVVENmJjNVNnb3dHQU12QW1HaTFvTUlSTHBR0gGrAUFVX3lxTFA1UFNEclhhZXJnVGh4S1FVb1NacG9zZEtmcE5ScTUwdlpaRHZiMGZjeWFjNEh5NFBmQlB1V3NlNXBxdHVZTDhtVHJaV3NlaVFsbUZxUXJGc3ROMGZOd1dLeTBVMTZRd2FFcDVmaXlnVkZUcHNqeDF4ekNlM2FUN05MVXloYUdrdmY2VFRNTjBrZWdGTS13RVNiV3Z4WlVadVJHSGJDNmR3WFVzTQ?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_ca12e992a0d7",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "💼 సెంట్రల్ జాబ్స్ & రిజల్ట్స్",
+      "date": "19 Dec 2026",
+      "isoDate": "2026-12-19",
+      "time": "10:36 PM IST",
+      "title": "IBPS Clerk Mains Admit Card 2026 Out, Download Call Letter Link for 27 Dec Exam - Adda247",
+      "origTitle": "",
+      "org": "RRB / SSC / UPSC / IBPS / SBI / Banking అన్ని జాబ్స్ & రిజల్ట్స్",
+      "details": [
+        "IBPS Clerk Mains Admit Card 2026 Out, Download Call Letter Link for 27 Dec Exam Adda247"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PUjFDMlRMdWk5MmZRRzlabEFLX2NzSTYzV1NWQnVBS0ZIejBsbFJfMlE0Zkx3Sk4tUTlPMTN2Y2tNMU1yNjFDNFBmZndmY3VmODZVZ2dxX2NnN04tdDhBVFlJMC1OZnRLYlhYeFhad2NheWpjekVz?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_633b8e3f3b24",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🇮🇳 MyGov ముఖ్య అప్‌డేట్",
+      "date": "19 Dec 2026",
+      "isoDate": "2026-12-19",
+      "time": "08:42 PM IST",
+      "title": "Winner Announcement for No Shortcuts to Parenthood – Legal Adoption Awareness Quiz - mygov.in",
+      "origTitle": "",
+      "org": "MyGov India (Campaigns & Quizzes)",
+      "details": [
+        "Winner Announcement for No Shortcuts to Parenthood – Legal Adoption Awareness Quiz mygov.in"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWk5XRGpSVmQySHlhSmdYT2ZYMjdGbDF0M0hPN0RETFF2ZWNWeWVRVUR0bHBrTGpRbjNZWFJ4Nlp3Ukw4VzFlRmwxbFlEbE4tSzJXXzdHcVlRbF9zYVpZUlhuV0g1dmhvY2dlb293TDhZMEVaT1BCN1g1VE9acVEwbFA0OGZSVFRFTUtoNjduSXQ4YjB0Vk1mWlAxVnRRcHo1SThvX3BCa3EyZDhVbHc?oc=5",
+      "aspSource": "mygov",
+      "aspirantSource": "mygov"
+    },
+    {
+      "id": "auto_7268962213fd",
+      "kind": "aspirant_gov",
+      "exam": "tgpsc",
+      "badge": "📋 TS ఎగ్జామ్ & రిజల్ట్",
+      "date": "19 Dec 2026",
+      "isoDate": "2026-12-19",
+      "time": "07:29 PM IST",
+      "title": "Telangana High Court Gives Green Signal For Khairatabad Bypoll - ETV Bharat",
+      "origTitle": "",
+      "org": "TGPSC / TSLPRB / TS High Court / TG DSC రిజల్ట్స్ & జాబ్స్",
+      "details": [
+        "Telangana High Court Gives Green Signal For Khairatabad Bypoll ETV Bharat"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0hEREZuVExNeDAtTTBjN25YMGVHb3paZE4zSG1PbU5ieHJoQ1p5bHNqaURCV2FoLVVrc1hYOXRmN3NuOFJPZE1LZE5oSlVwZFJLSVI5R0dzRDAtVDlrbTVoU1JPSjB6NkZXdGFCUnh0Mi1GeEdVSkM1b3Vpd3M0dThWb2stV2dvcnc3dUdYLTNrdmJYUmcxMS14amhyYU12cGl4U3RvTS0tSExDX2pnVEx4d9IBuAFBVV95cUxQazQ2UmFMeV9Qa3ltYnpJOEtkM2tZLUh1MkJReTJzbkdTdWtxTDQ2bDlhZ2pqSXM3S2VHSHZIWVhuXzRETTc3N0xnRzF5QWdkYllCMXJMaUZwR1pBYmVLY3FxT2tWalZYSXN5MVlIYjZ2Q2M5NUo0RV9KNlEzZ09WUUx3X1o0RFNva0VZVHZsYzNVX1FVYjFXOGxXd0tSNGp2VE8zS0dDLTJRTFNnelVCcGZyM05ycGgt?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_b0b42f2aa086",
+      "kind": "aspirant_gov",
+      "exam": "appsc",
+      "badge": "⚖️ AP ఎగ్జామ్ & రిజల్ట్",
+      "date": "19 Dec 2026",
+      "isoDate": "2026-12-19",
+      "time": "04:07 PM IST",
+      "title": "AP DSC exam date 2026 revised: CBT starts December 26, 2026, window till January 13, 2027; hall ticket, exam pattern and 2,721 posts - Education Times",
+      "origTitle": "",
+      "org": "AP High Court / APPSC / AP Police / AP DSC రిజల్ట్స్ & జాబ్స్",
+      "details": [
+        "AP DSC exam date 2026 revised: CBT starts December 26, 2026, window till January 13, 2027; hall ticket, exam pattern and 2,721 posts Education Times"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOUl9SU2tpdGI2T2lua1p3YzlXSG1ydHo5VXVXUzJfc21nQUp2SHZ4LTZNWXlkREY2eG5sWXhnSkJia0VESmFaVFZKQlNVNjJFdjFTWEMydGRNaFBxRV9JLUNjem8tNGVGanU0bTB5a1U5bC1sazJOVGlmMnJVX2xvTEpSbkVPbkVySEkyWFBLRWRoMUtwdGV5Mjkwc2lEWW1PUHdacVRqY051OFNyRExPdjJOb3ZvSHhsbTVWUHp1a3Uxc0JGUnE2NmEwNnlzaVZGTzc1azNvMkZtRjZ0UUVLam14cWtiUEhTLW9KNGlHMXE1d3M3U0xUSm5vcGcxM1lGdFFkdzBDamdyTU05QVFpSU5UalM0Z9IBmwJBVV95cUxOU0FTWGxzZUVEZUJnYWxZYW9oQThXb2pIZ0ZwY3lST3lFeWE3RXdDb3VQd2g4YlB2dGRZeE5ad1lWRmRqelhQRFpjQXV6TXhSSEdpUWV6bVZtb1c5MXhuY1doSl9NZm5zVkktN2N0dXJVVVUyMFd4UkZ3Yi1RdkJLcnNScnF6bldjYVhJSHNicU5qQmE3VE9UdmZvLVc2TzlpdmFyMVpReVpDMVMwOFdZTW54aUZuT05qT1J1Xy1TTG9LUUVYcHJoakZXOFNFMU0yZTBKUXhIYUpMWXVBYS1sb0ZuOFZnTW82NlVzcWxscE9oNDFCME1uUXMyM0JhZDBSU2EyeFZzMjVQWEtqMUwtXy1wZEhFd3hCVnln?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_d09ec858394a",
+      "kind": "aspirant_gov",
+      "exam": "tgpsc",
+      "badge": "📋 TS ఎగ్జామ్ & రిజల్ట్",
+      "date": "19 Dec 2026",
+      "isoDate": "2026-12-19",
+      "time": "01:30 PM IST",
+      "title": "Telangana Police Constable Hall Ticket 2026 Out at tgprb.in, Download TSLPRB Admit Card PDF - Adda247",
+      "origTitle": "",
+      "org": "TGPSC / TSLPRB / TS High Court / TG DSC రిజల్ట్స్ & జాబ్స్",
+      "details": [
+        "Telangana Police Constable Hall Ticket 2026 Out at tgprb.in, Download TSLPRB Admit Card PDF Adda247"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUnJqRzJkSzRPYXZRdzdXZGlkNUZvTU9xY2ZoeHR4ZUhocmJWNktlYjVSVWY5emtMREdnWWtLd2ZtSFA1eEM2TlhmaGxGdy10UDdYUkN0b1oyd3JDZkRKUTJ4U0NzQmJ1SEhaODQtTVQzb2RLQmdISnU0b01lRzNkU0VVWUpxdUNZcDlGQQ?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_34a194ccbdad",
+      "kind": "aspirant_gov",
+      "exam": "appsc",
+      "badge": "⚖️ AP ఎగ్జామ్ & రిజల్ట్",
+      "date": "19 Dec 2026",
+      "isoDate": "2026-12-19",
+      "time": "01:19 AM IST",
+      "title": "AP DSC Hall Ticket 2026 released at tet2dsc.apcfss.in; recruitment exams begin on December 26 - EdexLive",
+      "origTitle": "",
+      "org": "AP High Court / APPSC / AP Police / AP DSC రిజల్ట్స్ & జాబ్స్",
+      "details": [
+        "AP DSC Hall Ticket 2026 released at tet2dsc.apcfss.in; recruitment exams begin on December 26 EdexLive"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOenh2SzY5LW1pSzBOMG5MNWgyNTg0TzJrWTJ5U3g5bmh0am1weTRvWGZvTWpLSkE0MkRmRzdyM3k3ZFBqQmRCZjA4VW5sTG1MdnFnQUNyVG5iQ3lZdVpmRElLLXJMOU9ZMkxtSGlhMmlFLTVzS3JqUUVnOVhIR2NERkxVcUNLekJBTmJIRklWOWJSemwyT0dTNi1oSG1fc2pHYW00REpueUVYNFlZVm9obDdpRWtUMnBVZWRVYnJB0gHLAUFVX3lxTE9fSkxSZk4xT1EwY0R2NkgyOGJQZTJjSFZZSmFSYXI0NkktVW1xMlU0NWtHNnZtVDcxZTUwTkRYYUdHTlpFUlFvSzRLNnFkLWh2aS1HQWs1ZE5CQ2gtNFNwTm1yWEdzVjZGS25WUVN6akg0WkpJSlBlU1FkZW9aLWNpc2pPbmpvQ2w3SElvVmo2N1hJY3BLUmVDTU1OSFgxTnh4T3g2dDV1WXl4Znk1dXZHNG5hRHhubzlUM01pWXpiWFhsM2Qzb0xldHNV?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_5fc4bacfb262",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "📰 తాజా కరెంట్ అఫైర్స్",
+      "date": "19 Dec 2026",
+      "isoDate": "2026-12-19",
+      "time": "01:02 AM IST",
+      "title": "పోటీపరీక్షల్లో గేమ్‌ ఛేంజర్‌ - Eenadu",
+      "origTitle": "",
+      "org": "Telugu Current Affairs & Govt Schemes",
+      "details": [
+        "పోటీపరీక్షల్లో గేమ్‌ ఛేంజర్‌ Eenadu"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qV3BBb0NWSGZjSVZ3YUhoUk9yZnE0ekVIczdvcTFIbVBDeTl1UWRHdENnZHhIS0syeURxNGpjdjB6U3BaVVJLb2pRQXJzVWtBcnBmVW5kbGFqRHZ1SXBuWjJVZHBRY1hqZ1JncGRsRkZmZ21ZX2RqUGpR0gF6QVVfeXFMTmpXcEFvQ1ZIZmNJVndhSGhST3JmcTR6RUhzN29xMUhtUEN5OXVRZEd0Q2dkeEhLSzJ5RHE0amN2MHpTcFpVUktvalFBcnNVa0FycGZVbmRsYWpEdnVJcG5aMlVkcFFjWGpnUmdwZGxGRmZnbVlfZGpQalE?oc=5",
+      "aspSource": "video_ca",
+      "aspirantSource": "video_ca"
+    },
+    {
+      "id": "auto_d01c9a516804",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "💼 సెంట్రల్ జాబ్స్ & రిజల్ట్స్",
+      "date": "18 Dec 2026",
+      "isoDate": "2026-12-18",
+      "time": "12:18 PM IST",
+      "title": "IBPS Clerk 2026 result out; Mains admit card likely by December 23 - FlipItMoney",
+      "origTitle": "",
+      "org": "RRB / SSC / UPSC / IBPS / SBI / Banking అన్ని జాబ్స్ & రిజల్ట్స్",
+      "details": [
+        "IBPS Clerk 2026 result out; Mains admit card likely by December 23 FlipItMoney"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTVh2VUxGSThZWjZ1MFh0ckNOd01ZREdZZ01FYkhhemtiM3pHVTlYdkRUWWhieDU3cnc2VWRBdWlLRm5BMmxLR210aER5SXM3b0F2Q2szUjBkUmJGYWgtSHZObTNRdlUtcEFFanZZd1U0SmtVaUlYZXZ0ZnpIY1ctWGlWMDM4LU5zZFdTckwwLWtTb2NnWU5V?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_afe63173fe15",
+      "kind": "aspirant_gov",
+      "exam": "appsc",
+      "badge": "⚖️ AP ఎగ్జామ్ & రిజల్ట్",
+      "date": "18 Dec 2026",
+      "isoDate": "2026-12-18",
+      "time": "11:18 AM IST",
+      "title": "AP DSC Hall Ticket 2026 expected by December 19; preparations underway, helpdesk tells EdexLive - EdexLive",
+      "origTitle": "",
+      "org": "AP High Court / APPSC / AP Police / AP DSC రిజల్ట్స్ & జాబ్స్",
+      "details": [
+        "AP DSC Hall Ticket 2026 expected by December 19; preparations underway, helpdesk tells EdexLive EdexLive"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU0FjRjFObUlGWi1HNXpsbXNzaG93aFhJWndTMmxhdl9hcElZWmtFa2tMcWpEMm55R1RpcUctNTdwUjlnLWM0ZjV6TmJuVDA4YTlpSkZFYXdydUEwS2JMYW8zZFV5WEJtSmZRMnQxM0lKN0N0a3JnNU8tRHl6T190ZXVKbWhUUkpmSWFpWlJBVkJxYW03SUlpQ3NCMGxqMTRfTnJZZGFfdWJva0FHb1lvWl9TcGY0VzRpdDRXcmE3VUZLd9IBzwFBVV95cUxNVlhBZm80cFhCdE1fYjBtV0VPNU1qWlluTWloYXlBMEY1akQ1ME5kNkVMa3JjdU5uRy1Zc0haRGpxOWJuUWJDa2Q3T19vSWxIYi0ydDhNUGR6T05hLUJiX0dRekZCX1RRLTNpVVRZVFZyeG1aazRGb2ZHUFVrQ2loaURSSTJNbjNzR3dnVlVacldvbFpOMjZKeTdzTV9Kdi1MN3EyX3ZlclpLYV9xYTczZ2o3Q1VBcm16ZEh3NThEMmlTOTVGRGZkeFlneXdSVGM?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_8a15cf41725c",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "💼 సెంట్రల్ జాబ్స్ & రిజల్ట్స్",
+      "date": "18 Dec 2026",
+      "isoDate": "2026-12-18",
+      "time": "11:18 AM IST",
+      "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23 - Business Standard",
+      "origTitle": "",
+      "org": "RRB / SSC / UPSC / IBPS / SBI / Banking అన్ని జాబ్స్ & రిజల్ట్స్",
+      "details": [
+        "IBPS Clerk Result 2026 released; Mains admit card expected by December 23 Business Standard"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZEZzZVp3NEx6MzlLRC0zUG9CWUZKVXltUkV1cmxUdDdLcVFUSHNIM3RBSFVXRlJrT2JQbnF1TXY1a3dBcTh4UzNEMnI4c3c5Z21sTEctRVVUdlhNOVg1YVctRkcwV2VUUUJSSV9KajhPY1lrMUhNeS1MYzVBRHdFeEF4WGI4OW9LcjVmbTZWV1lTTEZ0M2JDSlVFajdOd2trMEJmVTlhcXVkdVJwNFdVVE1VblhCeThtdkJVUHEwRVRTSV9JaE1tQjJ0MFRNY2RyM1Zud0dBSzJOMVg20gHiAUFVX3lxTE1YaERMaXFxa29zV3B0LXVSMDFWQkpxanhOVHdfNGlKNnRRMnJOWVY1UkpDT2Zad2poQ2RXdXc0aWZOTW04QkNsRzFWZWpSNWhSdGNaZUc2RDZOeHdnMDB3UThQaGVxREdGNFEwSFBPNnNCS2FETHZ3VWxPWkdoX2k2WGlIaWJWbEY1MXowYUFOS211LV9Rd3FtM1NlSElHQnRmZDVJYWZQZkRjUjR4aE1Ic2c1MUpNTm1OQWxwa0RKQzdaaTB5bGVfRkpDbWZyQlZnYnF1SHlGMmJMdG1tcTQzRVE?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_09f07f2ee190",
+      "kind": "aspirant_gov",
+      "exam": "tgpsc",
+      "badge": "📋 TS ఎగ్జామ్ & రిజల్ట్",
+      "date": "18 Dec 2026",
+      "isoDate": "2026-12-18",
+      "time": "10:27 PM IST",
+      "title": "TGPSC releases AEE electrical exam key, schedules medical boards for civil candidates - Hyderabad Mail",
+      "origTitle": "",
+      "org": "TGPSC / TSLPRB / TS High Court / TG DSC రిజల్ట్స్ & జాబ్స్",
+      "details": [
+        "TGPSC releases AEE electrical exam key, schedules medical boards for civil candidates Hyderabad Mail"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWUVFZ0pZZ3dXVTY1NE12ZkVLUmZEZV9Wc1FwTHJkT3Y1cHBlRzdxaUJQTEJXWWI2VENkV2U1c1RobU5ySzRQT29UVV91eDQza1lrUVFiY1Z4NWNmWXhBOVRvWmZMaTJQNVA1SFRxQmNsb2FrbXNtZllfaUszNTRSeS1HcXdfcGxsbTVDWnF3?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_5e6df869a76e",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "💼 సెంట్రల్ జాబ్స్ & రిజల్ట్స్",
+      "date": "18 Dec 2026",
+      "isoDate": "2026-12-18",
+      "time": "02:15 PM IST",
+      "title": "(OUT) IBPS Clerk Mains Admit Card 2026 at ibps.in: Download CRP CSA-XVI Call Letter PDF - Link Active - Jagran Josh",
+      "origTitle": "",
+      "org": "RRB / SSC / UPSC / IBPS / SBI / Banking అన్ని జాబ్స్ & రిజల్ట్స్",
+      "details": [
+        "(OUT) IBPS Clerk Mains Admit Card 2026 at ibps.in: Download CRP CSA-XVI Call Letter PDF - Link Active Jagran Josh"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMlBYS082ZzJ1dXJJX1RxcjFfVWlqTU1BcDR3UU9rS29kOFNqM3plNHpieWJ6V1RNOC1rSTBxeGpLV2c1R01MUy1PWEc2RFp6MC1rVkV6NUlvSzZ4Mjd1WEJZcXk5NzB3SE9mR3o0TXRYeFliZGpVM3RPSlBQVzJLTXA0Z29HNTRDZDdtRVJsMnZCaGdyR1hrdDVqNEdvY3FIaThOM2xadGFndkJEOXlaRU5MQ1JsTEZpUGFra2NnQW1rSGJJMGNja1FLTUdLZ29Uc2FEMTdqQkpqNFhSa3ptU3dBQ05LVENPNEt2YtIB8wFBVV95cUxOMHF4UUI4NXJmY280RTlyQkNRUzh0T2NaVkZIQS0wZzg2a2FuODI2VVNFMTNLZlNGcjhybU04dVBtcmpxYnNUbTRSeDhpZHN0ZmRhMm55bjdQLThxcDRKeGVIVHQyVmtmUzM2TXR0Y2JjOUVtV3ZfX29pSldINGpIN09iRFJvOW8zVThUcHZ5ZXd1eTNLR3ZGQjhJTjRyRXBBM1ZyZGhKRmxNNnN1YlpZbFMyTnh5cEdUOTZqLWtuYUFCZnhwd0w5OWtGUEU5N2lRUWk3cDdrczdkdzFuSnpmcmdBUFQ3bV9ONkw1eWl2aXRBNjA?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_27fafa1ea9a8",
+      "kind": "aspirant_gov",
+      "exam": "tgpsc",
+      "badge": "📋 TS ఎగ్జామ్ & రిజల్ట్",
+      "date": "18 Dec 2026",
+      "isoDate": "2026-12-18",
+      "time": "01:30 PM IST",
+      "title": "Telangana Police Constable Hall Ticket 2026 Out, Direct Link to Download TGPRB Admit Card - Career Power",
+      "origTitle": "",
+      "org": "TGPSC / TSLPRB / TS High Court / TG DSC రిజల్ట్స్ & జాబ్స్",
+      "details": [
+        "Telangana Police Constable Hall Ticket 2026 Out, Direct Link to Download TGPRB Admit Card Career Power"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTWY3Umc5cG5RS2xXTDMwWHc4bmJBc3dkOW5vbjZuTzhfTmJvR05Xb0c1SmpEYzBhZ3FmTk1vb1hZYnQ3TzNzVmx6b01uN2I1YUJTMmx6Y1lCTWYyODZwZUJnR3VzYkhPTnVYRWxxbjVRVENQNFJ4SGkyUWhJZXNFSg?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_b0899c71bc9f",
+      "kind": "aspirant_gov",
+      "exam": "appsc",
+      "badge": "⚖️ AP ఎగ్జామ్ & రిజల్ట్",
+      "date": "16 Dec 2026",
+      "isoDate": "2026-12-16",
+      "time": "12:06 PM IST",
+      "title": "JK Police Constable admit card 2026: Hall ticket to be released on December 17 at jkssb.nic.in, written e - The Times of India",
+      "origTitle": "",
+      "org": "AP High Court / APPSC / AP Police / AP DSC రిజల్ట్స్ & జాబ్స్",
+      "details": [
+        "JK Police Constable admit card 2026: Hall ticket to be released on December 17 at jkssb.nic.in, written e The Times of India"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOZk1iVlh3a2lkeWNiQ3ppSFVmcXRQcDdZM2FTQXFoM0Etam1NdEJGbGpVQXVzMGtQWFZHYUM1NzJKckswdzBqT21DWnY2TFVwUDZKbWZxTWVqcVNQaE9sYkV0eTlpRG1yLV9vSWtDUmk3Ym51djdBcEFNT29qUzllb2xUWGxOVlVVQm9PQnc3VEFJQTB2NzJSOUpSLVI5b3NVa05yZmk2NVRmVVFCYVRud2lDX1B6SkJabkgtTEtubUkzMi1GZjJJcXd5YU9jR1Fnd2tpYXVRZHpwOFlrTGlrSlhBaDlzMkkxbl9kX2RDRFBHOXl1eHRUQkc3X3lzaFpVcWhENTBMMzNNMzQ3QWNocFpmclk0em9LbHE5WjF2eTU2aU01YVIxaVpVNUpwTllJWEJ30gG4AkFVX3lxTFBrdEJjdF9sWTNNeG9iQVB2UlhETl9jdVRhUmNyUkotdGMta0F0Nm9BNUhNcVA3ZC1fXzg1V00yWjRvelZPTnZSb3c5eElkM05oNUw4SDVCaV9fdEFuMEU4UjN5WVJaclZ1VGJ1VFlJU2lwWmJYNW8zY0hPdzJtb3pDRTVzeXk1YkU3dGVjbGhKNVRIV1RtV3dLaEhmYUYxZ1NEVU04M2hDRGtIQ2U4M1YzZEo2THgyRXVwMWJCTlotQ0Y4ZHpLZ2tVZExCRFQ0ZGE3NW9aYlF4V3ZSZTctNFNkWUNsaWZIR0FtME1DUHM0azRUa1lFQWhJNHU4elVtaU50NEhwVTlZSVRxX2szZjNHSk5zaUJhTF9YWFAxY2RxRmRTNElrUFlkNUpSNVZUWnVDQ21UekZYbA?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_ac3fa5700636",
+      "kind": "aspirant_gov",
+      "exam": "appsc",
+      "badge": "⚖️ AP ఎగ్జామ్ & రిజల్ట్",
+      "date": "16 Dec 2026",
+      "isoDate": "2026-12-16",
+      "time": "09:49 PM IST",
+      "title": "AP Police Constable Cutoff 2027: Check Expected and Previous Years Qualifying Marks Analysis - Jagran Josh",
+      "origTitle": "",
+      "org": "AP High Court / APPSC / AP Police / AP DSC రిజల్ట్స్ & జాబ్స్",
+      "details": [
+        "AP Police Constable Cutoff 2027: Check Expected and Previous Years Qualifying Marks Analysis Jagran Josh"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYXk3enhiMGdvYVJPbzFobUNyeUtFaWlYNzVqUk1mc3dnV25CYUxzSzlCcno2SUxha3lYRWpYcHB2UGppWVRvSmVUM01fd2RtMkJieVlranRScktldE9EbGtucGF2LS1DUW5kU1AxT2JKSDl1OGUyaXJDWTJHOFFXQk4zQjNBQkV4WlFxZHRLV0VETEFVUGNuWjJzcVZPeGt0c0dBUU95X3pIcFhHV2ZpRU55bm01VlhsYzgwUHlCSTBTbmJxV0dZajJFN0pMMjJyS3VYbUJ1NNIB3gFBVV95cUxNTWRjbVNrX3NGT001c3J2a3ZnZ3RPNGFkdElpQU9TYk9ROXBnZEhtazVzaFpLV2ZIbGtON0cya0RfUmVHWWN2b3ZiT1dfdWJ1cTFCYWtYczF6dHJyajZvUEpGaUVsLVNqVUM0QThpVXJ3SkZCQTJQZC1QWXNrZzdfZmwzZWNPbG1kR3hTcktSZ2ZSTlk4ZUFmVDI4UkNpRGZZckFsM3hoV3VKVzBQU1lNem14QnZnUDV4OEdMVnRDS0lVa0g2QXhSR3BMRTZaeHhUMl9rVG9lZXQ5QXl2RXc?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
+    },
+    {
+      "id": "auto_6f5536235632",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "📰 తాజా కరెంట్ అఫైర్స్",
+      "date": "16 Dec 2026",
+      "isoDate": "2026-12-16",
+      "time": "04:20 AM IST",
+      "title": "కరెంట్‌ అఫైర్స్‌ - Eenadu",
+      "origTitle": "",
+      "org": "Telugu Current Affairs & Govt Schemes",
+      "details": [
+        "కరెంట్‌ అఫైర్స్‌ Eenadu"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pUFpqWE9vR3hlWGYtaWlmVW0tZ3ItVjVGMGxmTERRYU13U3prNTV6QXBMeFlLREtBazRVdExDME1YVDZJY2dVZVNSRlVheGFOWHlWQXgtamlfYVdHWjEyNlBnRmw3cllRVVZVaXFzRkU0U1BWYk83VW1n0gF6QVVfeXFMT2lQWmpYT29HeGVYZi1paWZVbS1nci1WNUYwbGZMRFFhTXdTems1NXpBcEx4WUtES0FrNFV0TEMwTVhUNkljZ1VlU1JGVWF4YU5YeVZBeC1qaV9hV0daMTI2UGdGbDdyWVFVVlVpcXNGRTRTUFZiTzdVbWc?oc=5",
+      "aspSource": "video_ca",
+      "aspirantSource": "video_ca"
+    },
+    {
+      "id": "auto_ac5e84ca1200",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "💼 జాబ్ & ఎగ్జామ్ అప్‌డేట్",
+      "date": "15 Dec 2026",
+      "isoDate": "2026-12-15",
+      "time": "06:40 AM IST",
+      "title": "RRB NTPC అభ్యర్థులకు అలర్ట్.. సిటీ ఇంటిమేషన్ స్లిప్ విడుదల.. డైరెక్ట్ లింక్ ఇదే! - TV9 Telugu",
+      "origTitle": "",
+      "org": "తెలుగు ప్రభుత్వ ఉద్యోగాలు & ఫలితాలు",
+      "details": [
+        "RRB NTPC అభ్యర్థులకు అలర్ట్.. సిటీ ఇంటిమేషన్ స్లిప్ విడుదల.. డైరెక్ట్ లింక్ ఇదే! TV9 Telugu"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU1ozbzZ6TElnNDNUWDB1NjdFOS1HbHZ6bnZPanRHaHZfbW1YeVcyR3RHNHZxZ3dEbWdkOGlRb3Z3MDFNY0ZkRENxWkpjckVRSkFjUVJmall5UTVPM3g3NTlWNkxmdUZMSlV6STNYVF9SaVgxZTJNZkxaRVd4X2s1Nk1UQmhMcnEyckxmMGlnbmhyc3JWTFFmTER2c3pIQmM4eEFndDJKdzBhSDdDZFBtOEFqWEJrMEQ5dGE3TC1ScmZmZ9IBxwFBVV95cUxNdlhGZjBITXROMG1IZll2aTgwcGpNd0F4SF9zekVFdFQ3NE9uVkJNWWkyNUNIOVI5c0xKNjVNUVlrYmk0YXVqTXRZYWtRT1JMZUpuNmVJT01jYVVkaGpMNWVBZVlPZ2Z6bFo5WXNvTXZsek5HTUVzVHlNQ182OERVY1FTeW5HSGFCd19zUGp5eHMzRUhFZkc4YW5LTnRsX1MzeE02a0VIaFRZTXM4VHlLamVfU1p2M0hWNThXc1BtSmpoVDFJZldJ?oc=5",
+      "aspSource": "jobs_exam",
+      "aspirantSource": "jobs_exam"
     }
   ],
   "news": [
+    {
+      "id": "auto_09bf5fda356c",
+      "kind": "general_news",
+      "exam": "all",
+      "badge": "📰 తెలుగు లైవ్ న్యూస్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "11:17 AM IST",
+      "title": "మాజీ మంత్రి సోదరుడి దారుణ హత్య.. సుపారీ ఇచ్చి భార్యే చంపించింది, కారణాలు వెల్లడించిన డీసీపీ - Samayam Telugu",
+      "origTitle": "",
+      "org": "తెలుగు ముఖ్య వార్తలు",
+      "details": [
+        "మాజీ మంత్రి సోదరుడి దారుణ హత్య.. సుపారీ ఇచ్చి భార్యే చంపించింది, కారణాలు వెల్లడించిన డీసీపీ Samayam Telugu బస్వరాజు కుమారస్వామి హత్య కేసులో భార్య అరెస్ట్ AndhraJyothy బసవరాజు కుమారస్వామి హత్య కుటుంబ సభ్యుల పనే..! కేసును చేధించిన పోలీసులు Namasthe Telangana భార్యే హంతకురాలు.. మాజీ మంత్రి సోదరుడి హత్య కేసులో షాకింగ్‌ నిజాలు! AP7AM Warangal : వీడిన కుమారస్వామి మర్డర్ మిస్టరీ - భార"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdVpUUExXblE0RlM4UmFlT05uSzUzNGxnUFNrdXN4ZGhENnRld3NGYWVkQ0hoQ3pIN3BzLWJrcWdZeDlKRENYejBuVEdBbTFiZ2NlZ2VIZXh0QmUzQ0NlUUZDTkQzQXVoX0F5S0pYOFRBM2lwRENyQlZYQk1xam16WjE0YWdsNVhiSWduMnZLcWhvcGMwQ0VsYXdkT3p5YjczSnJzdF9EMjRWZ085ZFdNZUhkdXhHNklnZXFFUXh2M3FZSlpjd0cwVFpNMFFOdUREWUktSXdwVWJ0MGdjVTlTQU9R?oc=5"
+    },
+    {
+      "id": "auto_345fad140294",
+      "kind": "general_news",
+      "exam": "all",
+      "badge": "📰 తెలుగు లైవ్ న్యూస్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "07:31 AM IST",
+      "title": "Sabarimala Spot Booking: శబరిమల భక్తులకు కీలక అలర్ట్.. డిసెంబర్ 30 నుంచి స్పాట్ బుకింగ్ బంద్.. హైకోర్టు ఆదేశం! - 10TV Telugu",
+      "origTitle": "",
+      "org": "తెలుగు ముఖ్య వార్తలు",
+      "details": [
+        "Sabarimala Spot Booking: శబరిమల భక్తులకు కీలక అలర్ట్.. డిసెంబర్ 30 నుంచి స్పాట్ బుకింగ్ బంద్.. హైకోర్టు ఆదేశం! 10TV Telugu Sabarimala: శబరిమల ఎక్కు.. ప్రణాళిక లేకుంటే చిక్కు Eenadu ఒకే బస్సులో 158 మంది.. పైకప్పుపై కూర్చుని టికెట్లు ఇచ్చిన కండక్టర్ Disha daily శబరిమలలో అయ్యప్ప భక్తులకు తీవ్ర ఇబ్బందులు: కేరళ ప్రభుత్వంపై బీజేపీ ఏపీ అధ్యక్షుడు పీవీఎన్ మాధవ్ ఆగ్రహం Times Now Telugu"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTzlIRnlxU1doMU9Wd2UyUzRJTDVfeVh5Y29FcGFUdDJTQ3BjczFlVnE3a29zUFFQV25KdHNNR3YwRXpxczZPOWptX0Z2b2NDWk4zY2p1d016ZTJkYmhmYndadHh6N1l3M2JfZVNZeUM1WjBRSzJrbkdJMHZzdFBQQTlKZ3FXY2c5V084cV9DVE1abFN2ZGtsVWViYmlzb0Z3SHItNkFUc0JDTmNEQkg0MDZEWmpyR3NWQ0JuQUNzX0RFaTVwVTVqLUpuekE3S1Br0gHQAUFVX3lxTFBPOUhGeXFTV2gxT1Z3ZTJTNElMNV95WHljb0VwYVR0MlNDcGNzMWVWcTdrb3NQUVBXbkp0c01HdjBFenFzNk85am1fRnZvY0NaTjNjanV3TXplMmRiaGZid1p0eHo3WXczYl9lU1l5QzVaMFFLMmtuR0kwdnN0UFBBOUpncVdjZzlXTzhxX0NUTVpsU3Zka2xVZWJiaXNvRndIci02QVRzQkNOY0RCSDQwNkRaanJHc1ZDQm5BQ3NfREVpNXBVNWotSm56QTdLUGs?oc=5"
+    },
+    {
+      "id": "auto_36cb6b9139d2",
+      "kind": "general_news",
+      "exam": "all",
+      "badge": "📰 తెలుగు లైవ్ న్యూస్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "06:34 PM IST",
+      "title": "Banks Merger: మరోసారి తెరపైకి ప్రభుత్వ బ్యాంకుల విలీనం.. పార్లమెంట్‌లో కేంద్రం కీలక స్పష్టత - Samayam Telugu",
+      "origTitle": "",
+      "org": "తెలుగు ముఖ్య వార్తలు",
+      "details": [
+        "Banks Merger: మరోసారి తెరపైకి ప్రభుత్వ బ్యాంకుల విలీనం.. పార్లమెంట్‌లో కేంద్రం కీలక స్పష్టత Samayam Telugu"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVXlFbDlKeTB2OHNZMVpEaUI2VHBlUVZxbFlMbmdFLTR1b09aWnhXWVVTQzB1dkZvdEU5dHMyamFEZER4Nm91UlZKMFBtU2JiZzJsVXRmQ0ZmYklOa2gtNHhYQlk3azdxVDRqelN0MzBsby03OGE1YXZjRndHaUtsd3Bybmhtd0hWM3A3X2xzVl9LWGtrMlBEQjF5YlVlS1JacDZsRmJRU1VnYW45WW50OFJmOENUSnFxS3B3OXg5dndzOWl5RTNLUTdnc1dMclVnTlVLQUUxMm1IdmtyT2RfX2ZncWxWMXI5RFB2RFZsLWVJNC1QdFB2d2RqODVxN03SAYQCQVVfeXFMTldoelNJSnBsZURkQk5WUVI4SnRoYWpjUVc4ZmtxQ1oyZTYwTVZ3RmZXRXZ2NTdubHliZmVsQ3VSUkFmVVQ3V3dvUE8zVzQ4Z2tZa0tRYWhlR2RGVDZfTnFwbGdYQmtHRXd3YUxHUV9EWm1qVVRpZ1E1UHNjN01EbmVYSVktdmNMWEVOR1hBUW5wT0JrbUlqN0p0SjJHZ2MzWGxPdnJPOXdPM3ZvaFBwLS04U3pDaFFlS0xLQ0JZX3dLUDlLMmlwWlhGWTVDTnhHdEl6bzAzNnhqVGRpT1pJRXpPNUxCdUkyZGhoNVhiZlBQSEhjVnBKaUdxU2UweTN2d3JPTzg?oc=5"
+    },
+    {
+      "id": "auto_59df7c3f0f29",
+      "kind": "general_news",
+      "exam": "all",
+      "badge": "📰 తెలుగు లైవ్ న్యూస్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "05:44 PM IST",
+      "title": "అసెంబ్లీలో బీఆర్ఎస్ అస్త్రాలు.. రైతు సమస్యల నుంచి నీటి హక్కుల వరకు.. కాంగ్రెస్ మూడేళ్ల పాలనపై కేసీఆర్ వ్యూహం - Samayam Telugu",
+      "origTitle": "",
+      "org": "తెలుగు ముఖ్య వార్తలు",
+      "details": [
+        "అసెంబ్లీలో బీఆర్ఎస్ అస్త్రాలు.. రైతు సమస్యల నుంచి నీటి హక్కుల వరకు.. కాంగ్రెస్ మూడేళ్ల పాలనపై కేసీఆర్ వ్యూహం Samayam Telugu ఎర్రవల్లి ఫాంహౌస్‌లో కేసీఆర్‌తో కేటీఆర్‌ కీలక సమావేశం Sakshi నేను ప్రజల్లోకి ఎప్పుడూ రావాలో నాకు తెలుసు... అసెంబ్లీకి అంతా హాజరుకావాల్సిందే: బీఆర్ఎస్‌ఎల్పీ సమావేశంలో కేసీఆ Times Now Telugu ఎర్రవల్లిలో బీఆర్​ఎస్​ నేతల సమావేశం - అసెంబ్లీ వ్యూహాలపై కేసీఆర్ ది"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTWI0X1pLR1BneTd1V05faEw0VVR0UjVKSXRQbjM5MkQ2Wk03ZkFPOHVyandPM3VTVHJRaEY5UWNKQlBRZHNkVjZpeVpxdjNEa3RPVHZJSm5mR3ZXdlpQZ1c4WWVIdVpRbWVNWnBkUVNVQW5FSzZsdWJObDEtM2RpRFh0TUxFNFNSWUdwV2dSX0xic0FSbldsLTI2RFE5X0RidVptd0lUUFZaN2VHZGtzRXY5TU83bHhxRDJpX1NfNnNnYlZCaW81RU5QUFR1MzhGcDhDMjhPVk9KYVExRk1SOWFmeWV1LW5tM1V3ZF9nNkF3Z0VYME5oQUd5YllmZkMt?oc=5"
+    },
+    {
+      "id": "auto_9ea3fdf48260",
+      "kind": "general_news",
+      "exam": "all",
+      "badge": "📰 తెలుగు లైవ్ న్యూస్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "05:23 PM IST",
+      "title": "Court Complex: కోర్టులో కాల్పుల కలకలం..ఇద్దరి మృతి - Eenadu",
+      "origTitle": "",
+      "org": "తెలుగు ముఖ్య వార్తలు",
+      "details": [
+        "Court Complex: కోర్టులో కాల్పుల కలకలం..ఇద్దరి మృతి Eenadu Ajmer District Court | కోర్టు ప్రాంగణంలో పట్టపగలు దుండగుల కాల్పులు.. ఇద్దరు మృతి, న్యాయవాదికి గాయాలు : వీడియో Namasthe Telangana లాయర్లలా వచ్చి కోర్టు ఆవరణలోనే కాల్పులు, గ్యాంగ్‌స్టర్‌ హతం Sakshi రాజస్థాన్‌ కోర్టులో కాల్పులు .. ఇద్దరు మృతి Prajasakti Rajasthan Ajmer Court: కోర్టు ఆవరణలో కాల్పులు.. ఇద్దరిని కాల్చి చంపిన గ"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVGR0b0dhOFlyYVVVanY3YTdNSWl3Tkc5bldYUTQtdDZkVGFMeXJoRHBjV1hVREFFbkFQVGJzbmc0T0tHM084aFZQVHRoYjQ1dmRFdm9zYWduZmlobUVxc0lGbWxQalY3dlRORnlTY3ducmJYZUc5Qk5Ya3lweU0yWnR4WGJsVk1QTTFER1cxbVFnOEhyekdWS21YUTRlOW1RTi13TWs5TlRIUdIBqgFBVV95cUxNVGR0b0dhOFlyYVVVanY3YTdNSWl3Tkc5bldYUTQtdDZkVGFMeXJoRHBjV1hVREFFbkFQVGJzbmc0T0tHM084aFZQVHRoYjQ1dmRFdm9zYWduZmlobUVxc0lGbWxQalY3dlRORnlTY3ducmJYZUc5Qk5Ya3lweU0yWnR4WGJsVk1QTTFER1cxbVFnOEhyekdWS21YUTRlOW1RTi13TWs5TlRIUQ?oc=5"
+    },
+    {
+      "id": "auto_47d6eb88fc24",
+      "kind": "general_news",
+      "exam": "all",
+      "badge": "📰 తెలుగు లైవ్ న్యూస్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "04:37 PM IST",
+      "title": "తెలంగాణలో SIR.. భారీగా తగ్గిన ఓటర్ల సంఖ్య - Sakshi",
+      "origTitle": "",
+      "org": "తెలుగు ముఖ్య వార్తలు",
+      "details": [
+        "తెలంగాణలో SIR.. భారీగా తగ్గిన ఓటర్ల సంఖ్య Sakshi Andhra news: ఏపీలో సర్ ప్రక్రియతో తగ్గిన 38 లక్షలకుపైగా ఓట్లు Eenadu ప్రతి ఐదుగురిలో ఒకరి ఓటు తీసేశారు.. తెలంగాణలో ఈ వయసు ఓటర్లే అధికం ! V6 Velugu తెలంగాణలో ఓటర్ల తుది జాబితా విడుదల.. భారీగా తగ్గిన ఓట్లు AP7AM AP SIR Final Voter List : ఏపీ తుది ఓటర్ల జాబితా విడుదల - మొత్తం ఓటర్ల సంఖ్య 3.78 కోట్లు, లెక్కలు ఇలా…. Hindustan Times"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb1lKY0RlTVh5VlJGbm1qYk5EZkdWTVNHanFBMVItOS1LRW0yOHBFM0hvVl90bk9sMTlMbEJyOG9STXJpWnEycUY1SVQ1Nld1eEJkZ3FRVmowVm9DQ1RkM1dKUW5FMHZNb2tJeHpLLVh1bkhoVWlqZFBJMEsxR3lDZ19VaEVENjB5NklHWl92aGdEdUdzb09BeE9rU2lvRnNldmh6cDdQek43Sml3Wlp0MTJNNUw?oc=5"
+    },
+    {
+      "id": "auto_08c9964111b5",
+      "kind": "general_news",
+      "exam": "all",
+      "badge": "📰 తెలుగు లైవ్ న్యూస్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "04:13 PM IST",
+      "title": "Harish Rao On Rahul Gandhi: దిల్లీలో ఒక మాట, తెలంగాణలో మరో మాటా?.. రాహుల్ గాంధీకి హరీశ్ రావు ఘాటు - ABP Desam",
+      "origTitle": "",
+      "org": "తెలుగు ముఖ్య వార్తలు",
+      "details": [
+        "Harish Rao On Rahul Gandhi: దిల్లీలో ఒక మాట, తెలంగాణలో మరో మాటా?.. రాహుల్ గాంధీకి హరీశ్ రావు ఘాటు ABP Desam Rahul Gandhi: నా ప్రశ్నలకు సమాధానమేది : రాహుల్‌ గాంధీ Eenadu 'ప్రశ్నించడమూ నేరమైపోయింది, పార్లమెంట్లో అడ్డుకుంటే..! రాహుల్ వ్యాఖ్యలు..! Oneindia Telugu Harish Rao | జవాబ్‌ దో రాహుల్‌ జీ..! ఢిల్లీలో ఒక మాట, తెలంగాణలో మరో మాటా?.. హరీశ్‌ రావు ఫైర్‌ Namasthe Telangana రాహుల్"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQVhiVXdkRmpFbXRmUFJSN2hIT0l4NDNVRk9kXzVvMEwxc3J2cEgxZFZycm9nTW9mclZPQkJTRFZBbUMwVnJBSC16Zk9jNHdvbU9KUjh5WVlxbFNsaXBZQTU4TXRoSllVejNQdmxDOTFNMVlJX0N4Q3lqelZUQzBneDlGMU1tYTBtTDhlZWRaQ25QQmk4UTNORVNQYnZCeWxqbkFRM0tSR3k1d1MzVzJNckotYTJ0T3JibS1GVXA5OTdzOGRGb0QyVk4wMS10WDVTQm5HdWxjTGFBQjVjM3dIQ1pJMTdrc05WUVR3Q0xqamPSAfYBQVVfeXFMTlZac0VFelozTWtxWGZWLUUzeUxvTXJkTk41dnRsMWo2aXNGbmJ2S2pPeU0zYXVrNnBQSF9nOFlOSUh2R1ZycEl3MDE4Y0dTOHByRVozNHlWWTd3ajlISUtNS3FNX1ctUjRvWFR1ZWhYSU5OcXRIMFhUMmlfX3FuN1pmMDNkQjdNa1kwVUtGcklmU09uaVVDQkh5TlVSeUxzVHNjdHo0QkFFNDJHV1E5MUVKV1Vybm9RZ1R1UnVHYWNabGxydWdiNk1SNm9XdGZ5R19NdFROYmNFdU05SV8tcWN6QmxQTlR5TzdDRmV3U0tkOUgxenR3?oc=5"
+    },
+    {
+      "id": "auto_94c604812cc9",
+      "kind": "general_news",
+      "exam": "all",
+      "badge": "📰 తెలుగు లైవ్ న్యూస్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "04:00 PM IST",
+      "title": "Hyderabad: అసెంబ్లీలో బీజేఎల్పీ సమావేశం.. ప్రభుత్వాన్ని నిలదీయాలని ఏకగ్రీవ తీర్మానం! - HMTV",
+      "origTitle": "",
+      "org": "తెలుగు ముఖ్య వార్తలు",
+      "details": [
+        "Hyderabad: అసెంబ్లీలో బీజేఎల్పీ సమావేశం.. ప్రభుత్వాన్ని నిలదీయాలని ఏకగ్రీవ తీర్మానం! HMTV Telangana Assembly | మొత్తం 6 రోజులు..! Andhraprabha Daily అసెంబ్లీ ప్రాంగణంలో బీజేపీ శాసనసభాపక్ష సమావేశం.. ప్రజా సమస్యలపై గళమెత్తాలని ఏకగ్రీవ నిర్ణయం Disha daily Assembly : నేడు రెండో రోజు తెలంగాణ అసెంబ్లీ సమావేశాలు Telugu Post Telangana Assembly : నేటి నుంచి తెలంగాణ అసెంబ్లీ సమావేశాలు -"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaEV0Z0FXb01UZ2Q2RXRCeFBjRWpGaUpCTHdhWEt5WXNldFB3Vi1RbkpOM0hCaDRyN1FhVTh5amZLTEwtdUdqazJwcmM2c21fNHlKUk9nODdCX05pdF9Zcld1SmE5bGZtU3hPU1E5YWtwVVdPdnp4WG9STmpfYVY0RjlUbmoyOTViZWQ4cUcydTVRWFIxWlllWWRGeERSNWtYNWpkcUN4Vmdvc09IQzJJMkw4cktlR0JTX3JOeWtDMNIBxAFBVV95cUxQLUF0RTZhQ0lvN2pvbnhiYU05MmY5ZlMtZWo5ZkotbjBTVXdoZEhzMmEyQjZCcUZ3WjZVdmdhS09fR2xVQ1RtTzdXUThaWlVCY3lSZDZaZjdVbk9sYk5aUkpJNlJZOVNKR1Z4TE1NZDl3aW5acnFpRThkTDU5RkgtRmRLQ1BGQUdQUzh3SFd4N1RRYjEwOHpPLVQ1YkQ5MEd2NExxN3pnSTZYWE1BbWxnM3cxaDlVRHplQVFZYmVzU3hST3VZ?oc=5"
+    },
+    {
+      "id": "auto_fe68bb956054",
+      "kind": "general_news",
+      "exam": "all",
+      "badge": "📰 తెలుగు లైవ్ న్యూస్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "03:17 PM IST",
+      "title": "Akbaruddin Owaisi | ముస్లింలు కాంగ్రెస్ ప్రభుత్వంపై ఎదురుతిరిగే సమయం వస్తుంది : ఎమ్మెల్యే అక్బరుద్దీన్ ఓవైసీ - Namasthe Telangana",
+      "origTitle": "",
+      "org": "తెలుగు ముఖ్య వార్తలు",
+      "details": [
+        "Akbaruddin Owaisi | ముస్లింలు కాంగ్రెస్ ప్రభుత్వంపై ఎదురుతిరిగే సమయం వస్తుంది : ఎమ్మెల్యే అక్బరుద్దీన్ ఓవైసీ Namasthe Telangana మైనార్టీలకు కేటాయించిన బడ్జెట్‌ను ఎందుకు విడుదల చేయట్లేదు: అక్బరుద్దీన్ ఓవైసీ AndhraJyothy డీలిమిటేషన్‌ తర్వాత ముస్లిం ఓట్లే కీలకం.. రేవంత్ సర్కార్‌కు అక్బరుద్దీన్‌ ఓవైసీ వార్నింగ్ Samayam Telugu కేటీఆర్ తో అక్బరుద్దీన్ కీలక భేటీ - మారుతున్న లెక్కలు..!"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeXNsMDZhbXRSZ1BTN3B6bG1IeWpGOVNYakxqWXJEQ2puM0szZ3lKY3M5NXpXNUVzOVg3bHowbmFnUHBsREY3dm9ROFQwNWhIV3MzSjRwY1pmYkUtTEFuMnBrandlVWs2UzdDeUhvQzhqUWhUOW9lNVRVSVk5NDBVUjVVd0dEYnJQYmNMcTVhX1JKVUFBTUlPUldPRFNfSmEyVEtYejdjYVR3dmt1MWxhanVMTGxheG1mUEY3ZmZtSkFwQWtFVXRiTHdtd3VTNzR6NnplUnhMWnU?oc=5"
+    },
+    {
+      "id": "auto_c3e6aa88f704",
+      "kind": "general_news",
+      "exam": "all",
+      "badge": "📰 తెలుగు లైవ్ న్యూస్",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "01:22 PM IST",
+      "title": "Nara Lokesh: విద్యార్థులకు నైతిక విలువలు చాలా అవసరం: మంత్రి నారా లోకేశ్‌ - Eenadu",
+      "origTitle": "",
+      "org": "తెలుగు ముఖ్య వార్తలు",
+      "details": [
+        "Nara Lokesh: విద్యార్థులకు నైతిక విలువలు చాలా అవసరం: మంత్రి నారా లోకేశ్‌ Eenadu Chandrababu: రాబోయే రోజుల్లో స్కూళ్లలో ఏఐ టీచర్‌: చంద్రబాబు Eenadu సీఎం పర్యటనకు పకడ్బందీ ఏర్పాట్లు చేయాలి AndhraJyothy సీఎం పర్యటన ఏర్పాట్లపై విద్యాశాఖ ఉన్నతాధికారుల సమీక్ష Andhraprabha Daily ఏఐ టెక్నాలజీని అందిపుచ్చుకోండి.. ప్రపంచాన్ని ఏలండి: సీఎం చంద్రబాబు AP7AM"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeGtJdExlQ2VpczN4WkwyTmE3eF9uVm5LU1ZvOWZoQU84OW93aHZtVFhiUjZvZ0xaWDBBSFpONlh5TjFpZXl1RFo5bEJIcF82cjdBVUZuZlpEWVp3NGEtdXVwQVVCR3d6cjUxSFZxdTVZd0taR28ybHJJM2ZZZ1g5UUlmcWlHR3RSanZ4R3JldFZSX0pna2QyWVk0RXk2aFBfcmd2U1NyMzRYeUZmcjdVejJHSGhPeVdOTnYzbdIBvAFBVV95cUxPeGtJdExlQ2VpczN4WkwyTmE3eF9uVm5LU1ZvOWZoQU84OW93aHZtVFhiUjZvZ0xaWDBBSFpONlh5TjFpZXl1RFo5bEJIcF82cjdBVUZuZlpEWVp3NGEtdXVwQVVCR3d6cjUxSFZxdTVZd0taR28ybHJJM2ZZZ1g5UUlmcWlHR3RSanZ4R3JldFZSX0pna2QyWVk0RXk2aFBfcmd2U1NyMzRYeUZmcjdVejJHSGhPeVdOTnYzbQ?oc=5"
+    },
     {
       "id": "live_news_20261221_1",
       "kind": "general_news",
@@ -384,226 +1751,226 @@
   ],
   "quiz": [
     {
-      "q": "కేంద్ర బడ్జెట్ 2026–27 ప్రకారం భారతదేశం యొక్క మొత్తం అంచనా వ్యయం (Total Expenditure) మరియు ద్రవ్య లోటు (Fiscal Deficit) లక్ష్యం వరుసగా ఎంత?",
+      "q": "దేశంలోనే తొలిసారిగా రాష్ట్రవ్యాప్తంగా 'నైపుణ్య గణన (Skill Census)' ప్రారంభించిన రాష్ట్రం ఏది?",
       "opts": [
-        "₹53,47,315 కోట్లు • GDP లో 4.3%",
-        "₹48,20,512 కోట్లు • GDP లో 4.9%",
-        "₹50,65,345 కోట్లు • GDP లో 4.4%",
-        "₹56,10,000 కోట్లు • GDP లో 3.9%"
-      ],
-      "ans": 0,
-      "exp": "కేంద్ర బడ్జెట్ 2026–27 (ఫిబ్రవరి 1, 2026) ప్రకారం మొత్తం వ్యయం ₹53,47,315 కోట్లు, ద్రవ్య లోటు (Fiscal Deficit) GDP లో 4.3% మరియు రెవెన్యూ లోటు 1.5% గా లక్ష్యంగా పెట్టుకున్నారు."
-    },
-    {
-      "q": "కేంద్ర బడ్జెట్ 2026–27 లో ప్రకటించిన 'Dedicated Rare Earth Corridors' (అరుదైన భూమి ఖనిజ కారిడార్లు) ఏ నాలుగు రాష్ట్రాలలో ఏర్పాటు చేయనున్నారు?",
-      "opts": [
-        "జార్ఖండ్, ఛత్తీస్‌గఢ్, ఒడిశా, బీహార్",
-        "ఒడిశా, కేరళ, ఆంధ్రప్రదేశ్, తమిళనాడు",
-        "గుజరాత్, మహారాష్ట్ర, గోవా, కర్ణాటక",
-        "తెలంగాణ, ఆంధ్రప్రదేశ్, కర్ణాటక, మధ్యప్రదేశ్"
+        "తెలంగాణ",
+        "ఆంధ్రప్రదేశ్",
+        "కర్ణాటక",
+        "గుజరాత్"
       ],
       "ans": 1,
-      "exp": "కేంద్ర బడ్జెట్ 2026–27 లో ఖనిజ సంపన్న రాష్ట్రాలైన ఒడిశా, కేరళ, ఆంధ్రప్రదేశ్ మరియు తమిళనాడులలో Dedicated Rare Earth Corridors ఏర్పాటు చేసి మైనింగ్, ప్రాసెసింగ్ & తయారీని ప్రోత్సహించనున్నట్లు ప్రకటించారు."
+      "exp": "ఆంధ్రప్రదేశ్ ప్రభుత్వం మంగళగిరిలో పైలట్ ప్రాజెక్ట్‌గా దేశంలోనే తొలి స్కిల్ సెన్సస్ ప్రారంభించింది."
     },
     {
-      "q": "కేంద్ర బడ్జెట్ 2026–27 లో ₹10,000 కోట్ల కేటాయింపుతో (5 ఏళ్లకు) ప్రకటించిన 'Biopharma SHAKTI' పథకం ప్రధాన ఉద్దేశ్యం ఏమిటి?",
+      "q": "పిఎం సూర్య ఘర్ ముఫ్త్ బిజిలీ యోజన కింద నెలకు ఎన్ని యూనిట్ల ఉచిత సౌర విద్యుత్ లక్ష్యం?",
       "opts": [
-        "కేవలం గ్రామీణ ఆసుపత్రులలో ఉచిత మందుల పంపిణీ",
-        "విదేశీ వ్యాక్సిన్ల దిగుమతిపై సుంకం పెంపు",
-        "భారతదేశాన్ని గ్లోబల్ బయోఫార్మా తయారీ హబ్‌గా తీర్చిదిద్దడం & 3 కొత్త NIPER ల ఏర్పాటు",
-        "ఆయుర్వేద కళాశాలల ప్రైవేటీకరణ"
+        "100 యూనిట్లు",
+        "200 యూనిట్లు",
+        "300 యూనిట్లు",
+        "400 యూనిట్లు"
       ],
       "ans": 2,
-      "exp": "Biopharma SHAKTI (Strategy for Healthcare Advancement through Knowledge, Technology and Innovation) కోసం 5 ఏళ్లలో ₹10,000 కోట్లు కేటాయించి 3 కొత్త NIPER లు, 7 ఉన్నత సంస్థల అప్‌గ్రేడ్ & 1,000+ క్లినికల్ ట్రయల్ సైట్లు ఏర్పాటు చేస్తారు."
+      "exp": "కోటి ఇళ్లకు రూఫ్‌టాప్ సోలార్ ద్వారా నెలకు 300 యూనిట్ల ఉచిత విద్యుత్ & రూ.78,000 వరకు సబ్సిడీ."
     },
     {
-      "q": "కేంద్ర బడ్జెట్ 2026–27 లో ఎలక్ట్రానిక్స్ విడిభాగాల తయారీ పథకం (Electronics Components Manufacturing Scheme) కేటాయింపును ఎంతకు పెంచారు?",
+      "q": "106వ రాజ్యాంగ సవరణ చట్టం (నారీ శక్తి వందన్) ద్వారా మహిళలకు లోక్‌సభ & అసెంబ్లీలలో ఎంత శాతం రిజర్వేషన్?",
       "opts": [
-        "₹22,919 కోట్లు",
-        "₹15,000 కోట్లు",
-        "₹60,000 కోట్లు",
-        "₹40,000 కోట్లు"
-      ],
-      "ans": 3,
-      "exp": "బడ్జెట్ 2026–27 లో Electronics Components Manufacturing Scheme కేటాయింపును ₹22,919 కోట్ల నుండి ₹40,000 కోట్లకు పెంచారు; అలాగే India Semiconductor Mission (ISM) 2.0 ను ప్రారంభించారు."
-    },
-    {
-      "q": "కేంద్ర బడ్జెట్ 2026–27 లో కార్బన్ క్యాప్చర్, యుటిలైజేషన్ అండ్ స్టోరేజ్ (CCUS) కోసం 5 ఏళ్ల కాలానికి ఎంత బడ్జెట్ కేటాయించారు?",
-      "opts": [
-        "₹20,000 కోట్లు",
-        "₹5,000 కోట్లు",
-        "₹10,000 కోట్లు",
-        "₹35,000 కోట్లు"
-      ],
-      "ans": 0,
-      "exp": "పవర్, స్టీల్, సిమెంట్, రిఫైనరీలు & రసాయన రంగాలలో కర్బన ఉద్గారాలను తగ్గించడానికి CCUS టెక్నాలజీ కోసం 5 ఏళ్లలో ₹20,000 కోట్లు బడ్జెట్ 2026–27 లో కేటాయించారు."
-    },
-    {
-      "q": "కేంద్ర బడ్జెట్ 2026–27 లో ఖాదీ, చేనేత & హస్తకళల గ్లోబల్ బ్రాండింగ్ కోసం ప్రకటించిన కొత్త కార్యక్రమం పేరు ఏమిటి?",
-      "opts": [
-        "పిఎం విశ్వకర్మ 2.0",
-        "మహాత్మా గాంధీ గ్రామ స్వరాజ్ (Mahatma Gandhi Gram Swaraj)",
-        "స్వదేశీ హస్తకళా మిషన్",
-        "ఆత్మనిర్భర్ వస్త్ర యోజన"
-      ],
-      "ans": 1,
-      "exp": "ఖాదీ, చేనేత & హస్తకళల నాణ్యత, శిక్షణ మరియు గ్లోబల్ మార్కెట్ లింకేజీ కోసం బడ్జెట్ 2026–27 లో 'మహాత్మా గాంధీ గ్రామ స్వరాజ్' కార్యక్రమాన్ని ప్రకటించారు."
-    },
-    {
-      "q": "కేంద్ర బడ్జెట్ 2026–27 ప్రకారం భారతదేశంలో డేటా సెంటర్ (Data Centre) కార్యకలాపాలకు ఏ సంవత్సరం వరకు ట్యాక్స్ హాలిడే (Tax Holiday) ప్రకటించారు?",
-      "opts": [
-        "2030 వరకు",
-        "2035 వరకు",
-        "2047 వరకు",
-        "2040 వరకు"
+        "25%",
+        "30%",
+        "33%",
+        "50%"
       ],
       "ans": 2,
-      "exp": "క్లౌడ్, AI & డిజిటల్ మౌలిక సదుపాయాల పెట్టుబడులను ఆకర్షించడానికి బడ్జెట్ 2026–27 లో డేటా సెంటర్ కార్యకలాపాలకు 2047 వరకు ట్యాక్స్ హాలిడే ప్రకటించారు."
+      "exp": "106వ రాజ్యాంగ సవరణ ద్వారా చట్టసభలలో మహిళలకు 33% రిజర్వేషన్ కల్పించారు."
     },
     {
-      "q": "ఆంధ్రప్రదేశ్ బడ్జెట్ 2026–27 (ఫిబ్రవరి 14, 2026) ను ఆర్థిక మంత్రి పయ్యావుల కేశవ్ ఎంత మొత్తం పరిమాణంతో ప్రవేశపెట్టారు?",
+      "q": "'వన్ నేషన్ – వన్ ఎలక్షన్' ఉన్నత స్థాయి కమిటీకి అధ్యక్షత వహించినది ఎవరు?",
       "opts": [
-        "₹2,94,427.25 కోట్లు",
-        "₹3,22,359.34 కోట్లు",
-        "₹3,55,100.00 కోట్లు",
-        "₹3,32,205.33 కోట్లు"
-      ],
-      "ans": 3,
-      "exp": "ఆంధ్రప్రదేశ్ రాష్ట్ర చరిత్రలోనే అత్యధికంగా ₹3,32,205.33 కోట్లతో 2026–27 బడ్జెట్‌ను ఆర్థిక మంత్రి పయ్యావుల కేశవ్ ప్రవేశపెట్టారు. GSDP అంచనా ₹19,75,073 కోట్లు; ద్రవ్య లోటు 3.84%."
-    },
-    {
-      "q": "ఆంధ్రప్రదేశ్ బడ్జెట్ 2026–27 ప్రకారం ఏప్రిల్ 1, 2026 నుండి చేనేత కార్మికులకు (Handloom) మరియు పవర్-లూమ్ కార్మికులకు నెలకు ఎన్ని యూనిట్ల ఉచిత విద్యుత్ అందిస్తున్నారు?",
-      "opts": [
-        "చేనేతకు 200 యూనిట్లు • పవర్-లూమ్‌కు 500 యూనిట్లు",
-        "చేనేతకు 100 యూనిట్లు • పవర్-లూమ్‌కు 300 యూనిట్లు",
-        "చేనేతకు 300 యూనిట్లు • పవర్-లూమ్‌కు 600 యూనిట్లు",
-        "అందరికీ 250 యూనిట్లు"
+        "రామ్ నాథ్ కోవింద్",
+        "వెంకయ్య నాయుడు",
+        "ఎన్.వి. రమణ",
+        "అమితాబ్ కాంత్"
       ],
       "ans": 0,
-      "exp": "AP బడ్జెట్ 2026–27 ప్రకారం ఏప్రిల్ 1, 2026 నుండి చేనేత కార్మికులకు నెలకు 200 యూనిట్లు, పవర్-లూమ్ కార్మికులకు 500 యూనిట్ల ఉచిత విద్యుత్ అందిస్తున్నారు."
+      "exp": "మాజీ రాష్ట్రపతి రామ్ నాథ్ కోవింద్ కమిటీ జమిలి ఎన్నికలపై కేంద్రానికి నివేదిక సమర్పించింది."
     },
     {
-      "q": "ఆంధ్రప్రదేశ్ బడ్జెట్ 2026–27 లో 'హరిత ఆంధ్రప్రదేశ్' (Harita AP) కింద రాష్ట్ర పచ్చదనం (Green Cover) ను 2030 మరియు 2047 నాటికి ఎంత శాతానికి పెంచాలని లక్ష్యంగా పెట్టుకున్నారు?",
+      "q": "భారతదేశంలో 'గ్రీన్ హైడ్రోజన్ & గ్రీన్ అమోనియా హబ్'గా ఆంధ్రప్రదేశ్‌లో ఏ నగరం అభివృద్ధి చెందుతోంది?",
       "opts": [
-        "2030 నాటికి 33% • 2047 నాటికి 40%",
-        "2030 నాటికి 37% • 2047 నాటికి 50%",
-        "2030 నాటికి 40% • 2047 నాటికి 60%",
-        "2030 నాటికి 35% • 2047 నాటికి 45%"
+        "నెల్లూరు",
+        "కాకినాడ",
+        "కర్నూలు",
+        "తిరుపతి"
       ],
       "ans": 1,
-      "exp": "జనవరి 2026 నాటికి 30% గా ఉన్న ఆంధ్రప్రదేశ్ పచ్చదనాన్ని 2030 నాటికి 37% కు, 2047 నాటికి 50% కు పెంచడం హరిత ఆంధ్రప్రదేశ్ లక్ష్యం."
+      "exp": "AP గ్రీన్ హైడ్రోజన్ పాలసీ కింద కాకినాడ దేశంలోనే ప్రధాన గ్రీన్ అమోనియా హబ్‌గా ఎదుగుతోంది."
+    },
+    {
+      "q": "భారతదేశపు 53వ ప్రధాన న్యాయమూర్తి (CJI) ఎవరు?",
+      "opts": [
+        "జస్టిస్ సంజీవ్ ఖన్నా",
+        "జస్టిస్ బి.ఆర్. గవాయ్",
+        "జస్టిస్ సూర్యకాంత్",
+        "జస్టిస్ డి.వై. చంద్రచూడ్"
+      ],
+      "ans": 2,
+      "exp": "జస్టిస్ సూర్యకాంత్ భారత 53వ ప్రధాన న్యాయమూర్తి; తొలి CJI హెచ్.జె. కనియా."
+    },
+    {
+      "q": "కొత్తగా 5 భాషలకు శాస్త్రీయ భాష హోదా ఇవ్వడంతో భారతదేశంలో మొత్తం శాస్త్రీయ భాషల సంఖ్య ఎంతకు చేరింది?",
+      "opts": [
+        "6",
+        "9",
+        "11",
+        "14"
+      ],
+      "ans": 2,
+      "exp": "మరాఠీ, పాళీ, ప్రాకృతం, అస్సామీ, బెంగాలీకి హోదా ఇవ్వడంతో మొత్తం శాస్త్రీయ భాషలు 11 కు చేరాయి."
+    },
+    {
+      "q": "భారతదేశపు వాతావరణ ఆర్థిక వర్గీకరణ (Climate Finance Taxonomy) ను ఏ మంత్రిత్వ శాఖ రూపొందించింది?",
+      "opts": [
+        "కేంద్ర ఆర్థిక మంత్రిత్వ శాఖ",
+        "వ్యవసాయ శాఖ",
+        "రైల్వే శాఖ",
+        "రక్షణ శాఖ"
+      ],
+      "ans": 0,
+      "exp": "గ్రీన్ పెట్టుబడులను ప్రోత్సహించడానికి కేంద్ర ఆర్థిక మంత్రిత్వ శాఖ క్లైమేట్ ఫైనాన్స్ టాక్సానమీని విడుదల చేసింది."
+    },
+    {
+      "q": "IPC 1860 స్థానంలో అమల్లోకి వచ్చిన కొత్త భారతీయ క్రిమినల్ చట్టం పేరు ఏమిటి?",
+      "opts": [
+        "భారతీయ న్యాయ సంహిత (BNS)",
+        "భారతీయ నాగరిక్ సురక్షా సంహిత",
+        "భారతీయ సాక్ష్య అధినియం",
+        "లోక్‌పాల్ చట్టం"
+      ],
+      "ans": 0,
+      "exp": "జులై 1, 2024 నుండి IPC స్థానంలో BNS, CrPC స్థానంలో BNSS, Evidence Act స్థానంలో BSA అమల్లోకి వచ్చాయి."
+    },
+    {
+      "q": "భారతదేశంలో UPI డిజిటల్ చెల్లింపులను ఆమోదించిన యూరోపియన్ దేశం ఏది?",
+      "opts": [
+        "జర్మనీ",
+        "ఫ్రాన్స్",
+        "ఇటలీ",
+        "స్పెయిన్"
+      ],
+      "ans": 1,
+      "exp": "ఫ్రాన్స్ (ఈఫిల్ టవర్ వద్ద ప్రారంభం), UAE, సింగపూర్, శ్రీలంక, మారిషస్, నేపాల్ & భూటాన్లలో UPI సేవలు అందుబాటులో ఉన్నాయి."
     }
   ],
   "gkQuiz": [
     {
-      "q": "భారతదేశ ప్రామాణిక రేఖాంశం (82°30' E) ఆంధ్రప్రదేశ్‌లోని ఏ నగరం గుండా వెళ్తుంది?",
+      "q": "భారత రిజర్వ్ బ్యాంక్ (RBI) ఏ సంవత్సరంలో స్థాపించబడింది మరియు ప్రధాన కార్యాలయం ఎక్కడ?",
       "opts": [
-        "విజయవాడ",
-        "కాకినాడ",
-        "విశాఖపట్నం",
-        "నెల్లూరు"
-      ],
-      "ans": 1,
-      "exp": "భారత ప్రామాణిక రేఖాంశం (IST) UP, MP, ఛత్తీస్‌గఢ్, ఒడిశా & AP లోని కాకినాడ మీదుగా వెళుతుంది."
-    },
-    {
-      "q": "భారత జాతీయ కాంగ్రెస్ (INC) 1885 లో ఎక్కడ స్థాపించబడింది?",
-      "opts": [
-        "కోల్‌కతా",
-        "బొంబాయి (ముంబై)",
-        "మద్రాసు",
-        "లాహోర్"
-      ],
-      "ans": 1,
-      "exp": "ఎ.ఓ. హ్యూమ్ చొరవతో 1885 డిసెంబర్ 28న బొంబాయిలో INC స్థాపించబడింది; తొలి అధ్యక్షుడు డబ్ల్యూ.సి. బెనర్జీ."
-    },
-    {
-      "q": "'ఆముక్తమాల్యద' అనే తెలుగు కావ్యాన్ని రచించిన విజయనగర చక్రవర్తి ఎవరు?",
-      "opts": [
-        "దేవరాయలు II",
-        "శ్రీకృష్ణదేవరాయలు",
-        "హరిహర రాయలు",
-        "బుక్కరాయలు"
-      ],
-      "ans": 1,
-      "exp": "శ్రీకృష్ణదేవరాయలు తెలుగులో 'ఆముక్తమాల్యద', సంస్కృతంలో 'జాంబవతీ కళ్యాణం' రచించారు."
-    },
-    {
-      "q": "ధ్వని వేగం (Speed of Sound) అత్యధికంగా దేనిలో ఉంటుంది?",
-      "opts": [
-        "శూన్యం",
-        "వాయువులు",
-        "ద్రవాలు",
-        "ఘన పదార్థాలు (ఉక్కు)"
-      ],
-      "ans": 3,
-      "exp": "ధ్వని యాంత్రిక తరంగం కాబట్టి శూన్యంలో ప్రయాణించదు; ఘన పదార్థాలలో (ముఖ్యంగా ఉక్కులో) వేగం అత్యధికం."
-    },
-    {
-      "q": "భారతదేశపు తొలి 'బయోస్ఫియర్ రిజర్వ్' ఏది?",
-      "opts": [
-        "సుందర్బన్స్",
-        "నీలగిరి",
-        "శేషాచలం",
-        "నంధాదేవి"
-      ],
-      "ans": 1,
-      "exp": "నీలగిరి బయోస్ఫియర్ రిజర్వ్ (1986) భారతదేశపు తొలి బయోస్ఫియర్ రిజర్వ్."
-    },
-    {
-      "q": "లోక్‌సభ సభ్యుడు కావడానికి కావలసిన కనీస వయస్సు ఎంత?",
-      "opts": [
-        "21 ఏళ్లు",
-        "25 ఏళ్లు",
-        "30 ఏళ్లు",
-        "35 ఏళ్లు"
-      ],
-      "ans": 1,
-      "exp": "లోక్‌సభ & అసెంబ్లీకి 25 ఏళ్లు; రాజ్యసభ & మండలికి 30 ఏళ్లు; రాష్ట్రపతి & గవర్నర్‌కు 35 ఏళ్లు కనీస వయస్సు."
-    },
-    {
-      "q": "భారతదేశంలో 'ఆపరేషన్ ఫ్లడ్ (శ్వేత విప్లవం)' పితామహుడు ఎవరు?",
-      "opts": [
-        "ఎం.ఎస్. స్వామినాథన్",
-        "డా. వర్గీస్ కురియన్",
-        "నార్మన్ బోర్లాగ్",
-        "సామ్ పిట్రోడా"
-      ],
-      "ans": 1,
-      "exp": "డా. వర్గీస్ కురియన్ శ్వేత విప్లవ (పాల ఉత్పత్తి) పితామహుడు; నవంబర్ 26 జాతీయ పాల దినోత్సవం."
-    },
-    {
-      "q": "భారతదేశంలో అతిపెద్ద జాతీయ ఉద్యానవనం (Largest National Park) ఏది?",
-      "opts": [
-        "జిమ్ కార్బెట్",
-        "హెమిస్ నేషనల్ పార్క్ (లడఖ్)",
-        "కాజీరంగా",
-        "గిర్ నేషనల్ పార్క్"
-      ],
-      "ans": 1,
-      "exp": "లడఖ్‌లోని హెమిస్ నేషనల్ పార్క్ (4,400 చ.కి.మీ.) దేశంలోనే అతిపెద్దది; ఇది మంచు చిరుతలకు ప్రసిద్ధి."
-    },
-    {
-      "q": "'అంతర్జాతీయ న్యాయస్థానం (ICJ)' ప్రధాన కార్యాలయం ఎక్కడ ఉంది?",
-      "opts": [
-        "జెనీవా",
-        "న్యూయార్క్",
-        "ది హేగ్ (నెదర్లాండ్స్)",
-        "పారిస్"
-      ],
-      "ans": 2,
-      "exp": "ఐక్యరాజ్యసమితి ప్రధాన న్యాయ విభాగమైన ICJ ప్రధాన కార్యాలయం నెదర్లాండ్స్‌లోని ది హేగ్‌లో ఉంది."
-    },
-    {
-      "q": "బౌద్ధమత తొలి సంగీతి (First Buddhist Council) ఎక్కడ జరిగింది?",
-      "opts": [
-        "రాజగృహ",
-        "వైశాలి",
-        "పాటలీపుత్ర",
-        "కుందలవనం"
+        "1935 — ముంబై",
+        "1947 — న్యూఢిల్లీ",
+        "1950 — కోల్‌కతా",
+        "1969 — చెన్నై"
       ],
       "ans": 0,
-      "exp": "క్రీ.పూ. 483లో అజాతశత్రువు పోషణలో మహాకశ్యపుని అధ్యక్షతన రాజగృహలో తొలి బౌద్ధ సంగీతి జరిగింది."
+      "exp": "హిల్టన్ యంగ్ కమిషన్ సిఫార్సుతో 1935 ఏప్రిల్ 1న RBI స్థాపించబడింది; 1949లో జాతీయం చేయబడింది."
+    },
+    {
+      "q": "తెలంగాణలోని ప్రసిద్ధ 'రామప్ప ఆలయం' (యునెస్కో వారసత్వ సంపద) ఏ వంశ కాలంలో నిర్మించబడింది?",
+      "opts": [
+        "శాతవాహనులు",
+        "కాకతీయులు",
+        "విజయనగర రాజులు",
+        "కుతుబ్ షాహీలు"
+      ],
+      "ans": 1,
+      "exp": "1213లో కాకతీయ గణపతిదేవుని సేనాని రేచర్ల రుద్రుడు ములుగు జిల్లాలో రామప్ప (రుద్రేశ్వర) ఆలయాన్ని నిర్మించాడు."
+    },
+    {
+      "q": "భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) ఏ తేదీన స్థాపించబడింది?",
+      "opts": [
+        "1958 జనవరి 1",
+        "1969 ఆగస్టు 15",
+        "1975 ఏప్రిల్ 19",
+        "1982 జూలై 12"
+      ],
+      "ans": 1,
+      "exp": "డా. విక్రమ్ సారాభాయ్ ఆధ్వర్యంలో 1969 ఆగస్టు 15న బెంగళూరు కేంద్రంగా ISRO స్థాపించబడింది."
+    },
+    {
+      "q": "పంచాయతీ రాజ్ సంస్థలకు రాజ్యాంగ హోదా కల్పించిన రాజ్యాంగ సవరణ ఏది?",
+      "opts": [
+        "42వ సవరణ",
+        "61వ సవరణ",
+        "73వ సవరణ (1992)",
+        "101వ సవరణ"
+      ],
+      "ans": 2,
+      "exp": "73వ రాజ్యాంగ సవరణ 11వ షెడ్యూల్‌ను చేర్చింది; 1993 ఏప్రిల్ 24న అమల్లోకి వచ్చింది."
+    },
+    {
+      "q": "ఆంధ్రప్రదేశ్ 'కొల్లేరు సరస్సు' ఏ రెండు నదుల డెల్టాల మధ్య ఉంది?",
+      "opts": [
+        "గోదావరి & కృష్ణా",
+        "కృష్ణా & పెన్నా",
+        "పెన్నా & కావేరి",
+        "వంశధార & నాగావళి"
+      ],
+      "ans": 0,
+      "exp": "కొల్లేరు సరస్సు ఆసియాలోని అతిపెద్ద మంచినీటి సరస్సులలో ఒకటి — ఇది ఏలూరు/కృష్ణా జిల్లాల మధ్య ఉంది."
+    },
+    {
+      "q": "భారతదేశంలో 'బంగారు విప్లవం (Golden Revolution)' దేనికి సంబంధించినది?",
+      "opts": [
+        "నూనె గింజలు",
+        "తేనె & ఉద్యానవన పంటలు",
+        "బంగాళదుంపలు",
+        "పత్తి ఉత్పత్తి"
+      ],
+      "ans": 1,
+      "exp": "గోల్డెన్ రివల్యూషన్ తేనె మరియు ఉద్యానవన (Horticulture) పంటల ఉత్పత్తికి సంబంధించినది."
+    },
+    {
+      "q": "సింధు నాగరికతలో ఓడరేవు (Dockyard) బయటపడిన నగరం ఏది?",
+      "opts": [
+        "హరప్పా",
+        "మొహెంజొదారో",
+        "లోథాల్",
+        "కాలీబంగన్"
+      ],
+      "ans": 2,
+      "exp": "గుజరాత్‌లోని భోగవ నది ఒడ్డున ఉన్న లోథాల్‌లో ప్రపంచంలోనే తొలి కృత్రిమ ఓడరేవు బయటపడింది."
+    },
+    {
+      "q": "భారత రాజ్యాంగంలో 'ప్రాథమిక విధులు (Fundamental Duties)' ఏ దేశం నుండి గ్రహించారు?",
+      "opts": [
+        "అమెరికా",
+        "రష్యా (USSR)",
+        "బ్రిటన్",
+        "ఐర్లాండ్"
+      ],
+      "ans": 1,
+      "exp": "ప్రాథమిక విధులను USSR (రష్యా) నుండి గ్రహించి 42వ సవరణ (1976) ద్వారా ఆర్టికల్ 51A లో చేర్చారు."
+    },
+    {
+      "q": "'అర్థశాస్త్రం' అనే ప్రసిద్ధ రాజనీతి గ్రంథాన్ని రచించినది ఎవరు?",
+      "opts": [
+        "కౌటిల్యుడు (చాణక్యుడు)",
+        "మెగస్తనీస్",
+        "బాణభట్టుడు",
+        "కాళిదాసు"
+      ],
+      "ans": 0,
+      "exp": "చంద్రగుప్త మౌర్యుని గురువు కౌటిల్యుడు (విష్ణుగుప్తుడు) అర్థశాస్త్రం రచించాడు."
+    },
+    {
+      "q": "మానవ శరీరంలో అతిపెద్ద గ్రంథి (Largest Gland) ఏది?",
+      "opts": [
+        "క్లోమం",
+        "కాలేయం (Liver)",
+        "థైరాయిడ్",
+        "పిట్యూటరీ"
+      ],
+      "ans": 1,
+      "exp": "కాలేయం (Liver) మానవ శరీరంలో అతిపెద్ద గ్రంథి; ఇది పిత్తరసాన్ని (Bile) ఉత్పత్తి చేస్తుంది."
     }
   ]
 }
