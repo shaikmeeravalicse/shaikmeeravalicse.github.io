@@ -1,8 +1,9 @@
-name: Studybuzz Evening Watchdog (Every 30 Min • 3:30–10:00 PM IST)
+name: Studybuzz Watchdog (Every 15 Min • 6:30 AM–10:15 PM IST)
 
 on:
   schedule:
-    - cron: '*/15 1-17 * * *'
+    # Every 15 minutes from 01:00 UTC (6:30 AM IST) to 16:45 UTC (10:15 PM IST)
+    - cron: '*/15 1-16 * * *'
   workflow_dispatch:
 
 permissions:
@@ -22,7 +23,16 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Run Evening Health Watchdog (Check & Auto-Fix PIB / Telegram)
+      - name: Unpack scripts from Studybuzz_Direct_Upload.zip
+        run: |
+          if [ -f "Studybuzz_Direct_Upload.zip" ]; then
+            unzip -qo Studybuzz_Direct_Upload.zip "scripts/*" -d . || true
+            if [ ! -f "live-daily-feed.json" ]; then
+              unzip -qo Studybuzz_Direct_Upload.zip "live-daily-feed.json" -d . || true
+            fi
+          fi
+
+      - name: Run Health Watchdog (Check & Auto-Fix PIB / Telegram)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
