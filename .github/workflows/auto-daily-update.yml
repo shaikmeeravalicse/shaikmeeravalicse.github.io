@@ -1,0 +1,48 @@
+name: Studybuzz Auto-Update Every 2 Hours (PIB, CA & News)
+
+on:
+  schedule:
+    # Every 2 hours on exact even IST hours (12 AM, 2 AM, 4 AM ... 10 PM IST)
+    - cron: '30 */2 * * *'
+  push:
+    branches: [ main, master ]
+    paths:
+      - 'Studybuzz_Direct_Upload.zip'
+      - 'index.html'
+      - 'scripts/auto_update_daily.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-daily-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Unpack scripts from Studybuzz_Direct_Upload.zip
+        run: |
+          if [ -f "Studybuzz_Direct_Upload.zip" ]; then
+            unzip -qo Studybuzz_Direct_Upload.zip "scripts/*" -d . || true
+            if [ ! -f "live-daily-feed.json" ]; then
+              unzip -qo Studybuzz_Direct_Upload.zip "live-daily-feed.json" -d . || true
+            fi
+          fi
+
+      - name: Fetch latest PIB, Current Affairs & AP/TS Updates
+        run: python3 scripts/auto_update_daily.py
+
+      - name: Commit and push updated live feed
+        run: |
+          git config user.name "Studybuzz Auto-Updater"
+          git config user.email "actions@github.com"
+          git add live-daily-feed.json
+          git diff --staged --quiet || git commit -m "Auto-update PIB, CA & News ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git push
