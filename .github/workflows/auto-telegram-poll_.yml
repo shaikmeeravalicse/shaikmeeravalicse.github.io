@@ -1,24 +1,29 @@
-name: Auto Telegram Quiz Poll
+name: Auto Post Telegram Exam Poll (Every 15 Min • 5:30 AM–11:15 PM IST)
 
 on:
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: '*/15 0-17 * * *'
   workflow_dispatch:
 
 jobs:
-  post-poll:
+  post-telegram-poll:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Extract poll files from zip
+
+      - name: Unpack latest scripts & poll bank from Studybuzz_Direct_Upload.zip
         run: |
-          if [ -f Studybuzz_Direct_Upload.zip ]; then
-            unzip -o Studybuzz_Direct_Upload.zip community-poll.js scripts/auto_telegram_poll.py scripts/tg_exam_view.py
+          if [ -f "Studybuzz_Direct_Upload.zip" ]; then
+            unzip -qo Studybuzz_Direct_Upload.zip "scripts/*" "community-poll.js" -d . || true
           fi
-      - name: Post Telugu Quiz Poll to Telegram
+
+      - name: Post Live Exam Quiz Poll to Telegram Channel
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
