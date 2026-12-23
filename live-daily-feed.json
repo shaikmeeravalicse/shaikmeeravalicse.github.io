@@ -1,26 +1,45 @@
 {
-  "updatedAtIST": "23 Dec 2026, 12:28 PM IST",
+  "updatedAtIST": "23 Dec 2026, 12:55 PM IST",
   "updatedIsoDate": "2026-12-23",
   "schedule": "ప్రతి 2 గంటలకు ఆటో-అప్‌డేట్ (24x7 IST)",
   "aspirants": [
     {
-      "id": "auto_22befe713219",
+      "id": "auto_2629204d7a1d",
       "kind": "aspirant_gov",
-      "exam": "appsc",
-      "badge": "🏛️ AP & TS అప్‌డేట్స్",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
       "date": "23 Dec 2026",
       "isoDate": "2026-12-23",
-      "time": "12:33 AM IST",
-      "title": "విద్యార్థుల భవిష్యత్తును కాలరాస్తున్న రాష్ట్ర ప్రభుత్వం - AndhraJyothy",
+      "time": "12:55 PM IST",
+      "title": "सरकार ने उन्नत ऑटोमोटिव उत्पादों (एएटी) के क्षेत्र में भारत की मैन्यूफैक्चरिंग क्षमताओं को बढ़ाने हेतु 25,938 करोड़ रुपये के बजटीय परिव्यय के साथ पीएलआई-ऑटो को मंजूरी दी",
       "origTitle": "",
-      "org": "AP & TS ప్రభుత్వ పథకాలు & నోటిఫికేషన్లు",
+      "org": "Press Information Bureau (PIB Delhi)",
       "details": [
-        "విద్యార్థుల భవిష్యత్తును కాలరాస్తున్న రాష్ట్ర ప్రభుత్వం AndhraJyothy"
+        "सरकार ने उन्नत ऑटोमोटिव उत्पादों (एएटी) के क्षेत्र में भारत की मैन्यूफैक्चरिंग क्षमताओं को बढ़ाने हेतु 25,938 करोड़ रुपये के बजटीय परिव्यय के साथ पीएलआई-ऑटो को मंजूरी दी"
       ],
-      "examTip": "360° Exam View (AP & TS Special): రాష్ట్ర GSDP, జిల్లాల సరిహద్దులు, సవరించిన తీరరేఖ (AP 3వ స్థానం — 1,053.07 కి.మీ.), విభజన చట్టం 2014 షెడ్యూల్స్ & రాష్ట్ర పథకాల లబ్ధిదారుల అర్హత నోట్ చేసుకోండి.",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRGdCM2VnZFVMT3RPZm04NDczb1BJZ0dnMjNaVlA1blJxWldXWDFLZHdvc245eDlERl9nSmVtUjBILVFvSlFacTI1c2UtX29faDhxLXRvQmpTTU5RVFJBZEhlUGt2ajVyTnpxQ0tNSS1YX251TWNOUHlnRkhKR253R1hSblV2T05IOFpyTWNCN3dtaklrSllnQVRZbmRuUEk4STBfdW1wTEtzOGsxWVFFY3YtR0k2cmcxZlBteHJieWhUbHp1YktuUg?oc=5",
-      "aspSource": "ap_state",
-      "aspirantSource": "ap_state"
+      "examTip": "360° Exam View (PIB/CA): పథకం ప్రారంభ తేదీ, నోడల్ మంత్రిత్వ శాఖ, బడ్జెట్ కేటాయింపు & లబ్ధిదారుల లక్ష్యాన్ని ప్రిలిమ్స్ స్టేట్‌మెంట్ ప్రశ్నల కోసం నోట్ చేసుకోండి.",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353640",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_6048a1815785",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "23 Dec 2026",
+      "isoDate": "2026-12-23",
+      "time": "12:55 PM IST",
+      "title": "केंद्रीय मंत्री श्री मनोहर लाल ने ‘ऊर्जा से उत्कर्ष तक’ उत्सव में घरेलू विद्युतीकरण योजनाओं के लाभार्थियों की मेजबानी की",
+      "origTitle": "",
+      "org": "Press Information Bureau (PIB Delhi)",
+      "details": [
+        "केंद्रीय मंत्री श्री मनोहर लाल ने ‘ऊर्जा से उत्कर्ष तक’ उत्सव में घरेलू विद्युतीकरण योजनाओं के लाभार्थियों की मेजबानी की"
+      ],
+      "examTip": "360° Exam View (PIB/CA): పథకం ప్రారంభ తేదీ, నోడల్ మంత్రిత్వ శాఖ, బడ్జెట్ కేటాయింపు & లబ్ధిదారుల లక్ష్యాన్ని ప్రిలిమ్స్ స్టేట్‌మెంట్ ప్రశ్నల కోసం నోట్ చేసుకోండి.",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353642",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
     },
     {
       "id": "auto_b35c76ebe4fa",
@@ -29,7 +48,7 @@
       "badge": "🏛️ PIB అధికారిక ప్రకటన",
       "date": "23 Dec 2026",
       "isoDate": "2026-12-23",
-      "time": "12:28 PM IST",
+      "time": "12:55 PM IST",
       "title": "ईपीएफओ ने राष्ट्रीय सामाजिक सुरक्षा कोष (एनएसएसएफ) यूगांडा के प्रतिनिधिमंडल के लिए बेंचमार्किंग और ज्ञान आदान-प्रदान कार्यक्रम की मेजबानी की",
       "origTitle": "",
       "org": "Press Information Bureau (PIB Delhi)",
@@ -48,7 +67,7 @@
       "badge": "🏛️ PIB అధికారిక ప్రకటన",
       "date": "23 Dec 2026",
       "isoDate": "2026-12-23",
-      "time": "12:28 PM IST",
+      "time": "12:55 PM IST",
       "title": "मुख्य श्रम आयुक्त (केन्द्रीय) ने श्रम संहिताओं के प्रभावी कार्यान्वयन और अनुपालन को मजबूत करने के लिए केन्द्रीय लोक निर्माण विभाग के साथ चर्चा की",
       "origTitle": "",
       "org": "Press Information Bureau (PIB Delhi)",
@@ -67,7 +86,7 @@
       "badge": "🏛️ PIB అధికారిక ప్రకటన",
       "date": "23 Dec 2026",
       "isoDate": "2026-12-23",
-      "time": "12:28 PM IST",
+      "time": "12:55 PM IST",
       "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने किसान दिवस पर नागरिकों को शुभकामनाएं दीं, कृषि और जीवन के आधार माता पृथ्वी के प्रति श्रद्धा व्यक्त करते हुए संस्कृत सुभाषित साझा किया",
       "origTitle": "",
       "org": "Press Information Bureau (PIB Delhi)",
@@ -86,7 +105,7 @@
       "badge": "🏛️ PIB అధికారిక ప్రకటన",
       "date": "23 Dec 2026",
       "isoDate": "2026-12-23",
-      "time": "12:28 PM IST",
+      "time": "12:55 PM IST",
       "title": "खेलो इंडिया यूथ गेम्स 2026 के समापन समारोह में राष्ट्रपति द्रौपदी मुर्मु ने कहा कि बेटी की जीत परिवार और समाज का नजरिया बदल देती है",
       "origTitle": "",
       "org": "Press Information Bureau (PIB Delhi)",
@@ -105,7 +124,7 @@
       "badge": "🏛️ PIB అధికారిక ప్రకటన",
       "date": "23 Dec 2026",
       "isoDate": "2026-12-23",
-      "time": "12:28 PM IST",
+      "time": "12:55 PM IST",
       "title": "कोयला कंपनियों के लिए सुरक्षा सर्वोपरि है; फंड की उपलब्धता कोई बाधा नहीं है",
       "origTitle": "",
       "org": "Press Information Bureau (PIB Delhi)",
@@ -124,7 +143,7 @@
       "badge": "🏛️ PIB అధికారిక ప్రకటన",
       "date": "23 Dec 2026",
       "isoDate": "2026-12-23",
-      "time": "12:28 PM IST",
+      "time": "12:55 PM IST",
       "title": "भारत की राष्ट्रपति खेलो इंडिया यूथ गेम्स के समापन समारोह में शामिल हुईं",
       "origTitle": "",
       "org": "Press Information Bureau (PIB Delhi)",
@@ -143,7 +162,7 @@
       "badge": "🏛️ PIB అధికారిక ప్రకటన",
       "date": "23 Dec 2026",
       "isoDate": "2026-12-23",
-      "time": "12:28 PM IST",
+      "time": "12:55 PM IST",
       "title": "पीएलआई-एमडी 2.0 के तहत निवेश के अवसरों और क्रियान्वयन की रूपरेखा पर कोच्चि फोरम का जोर",
       "origTitle": "",
       "org": "Press Information Bureau (PIB Delhi)",
@@ -162,7 +181,7 @@
       "badge": "🏛️ PIB అధికారిక ప్రకటన",
       "date": "23 Dec 2026",
       "isoDate": "2026-12-23",
-      "time": "12:28 PM IST",
+      "time": "12:55 PM IST",
       "title": "पीएलआई-एमडी 2.0 के अंतर्गत भारत की चिकित्सा उपकरण विनिर्माण क्षमता की संभावनाओं पर चर्चा के लिए सात शहरों में सीईओ गोलमेज सम्मेलन",
       "origTitle": "",
       "org": "Press Information Bureau (PIB Delhi)",
@@ -173,6 +192,25 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353592",
       "aspSource": "pib",
       "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_22befe713219",
+      "kind": "aspirant_gov",
+      "exam": "appsc",
+      "badge": "🏛️ AP & TS అప్‌డేట్స్",
+      "date": "23 Dec 2026",
+      "isoDate": "2026-12-23",
+      "time": "12:33 AM IST",
+      "title": "విద్యార్థుల భవిష్యత్తును కాలరాస్తున్న రాష్ట్ర ప్రభుత్వం - AndhraJyothy",
+      "origTitle": "",
+      "org": "AP & TS ప్రభుత్వ పథకాలు & నోటిఫికేషన్లు",
+      "details": [
+        "విద్యార్థుల భవిష్యత్తును కాలరాస్తున్న రాష్ట్ర ప్రభుత్వం AndhraJyothy"
+      ],
+      "examTip": "360° Exam View (AP & TS Special): రాష్ట్ర GSDP, జిల్లాల సరిహద్దులు, సవరించిన తీరరేఖ (AP 3వ స్థానం — 1,053.07 కి.మీ.), విభజన చట్టం 2014 షెడ్యూల్స్ & రాష్ట్ర పథకాల లబ్ధిదారుల అర్హత నోట్ చేసుకోండి.",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRGdCM2VnZFVMT3RPZm04NDczb1BJZ0dnMjNaVlA1blJxWldXWDFLZHdvc245eDlERl9nSmVtUjBILVFvSlFacTI1c2UtX29faDhxLXRvQmpTTU5RVFJBZEhlUGt2ajVyTnpxQ0tNSS1YX251TWNOUHlnRkhKR253R1hSblV2T05IOFpyTWNCN3dtaklrSllnQVRZbmRuUEk4STBfdW1wTEtzOGsxWVFFY3YtR0k2cmcxZlBteHJieWhUbHp1YktuUg?oc=5",
+      "aspSource": "ap_state",
+      "aspirantSource": "ap_state"
     },
     {
       "id": "auto_61af7481d090",
@@ -691,6 +729,25 @@
       ],
       "examTip": "MY Bharat (Mera Yuva Bharat) — జాతీయ యువజన విధానం ప్రకారం 15–29 ఏళ్ల వయస్సు యువతకు అంకితం.",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352855",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_55fe3524f26f",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "22 Dec 2026",
+      "isoDate": "2026-12-22",
+      "time": "11:39 AM IST",
+      "title": "From Ladakh to the Oscars: WAVES Bazaar Connects Indian Filmmaking Talent to the Global Stage - Press Information Bureau",
+      "origTitle": "",
+      "org": "PIB India (Live Fresh 3d)",
+      "details": [
+        "From Ladakh to the Oscars: WAVES Bazaar Connects Indian Filmmaking Talent to the Global Stage Press Information Bureau"
+      ],
+      "examTip": "360° Exam View (PIB/CA): పథకం ప్రారంభ తేదీ, నోడల్ మంత్రిత్వ శాఖ, బడ్జెట్ కేటాయింపు & లబ్ధిదారుల లక్ష్యాన్ని ప్రిలిమ్స్ స్టేట్‌మెంట్ ప్రశ్నల కోసం నోట్ చేసుకోండి.",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbHN0eEVoWUlLSURHVXpfQzlEODZVM01abDlHTUJONFdwUGZ2SlhLZEN0WFB0NTlXdFlIb01PemFuTzVfUEpTZXJtaktJLWhOZ0M1dG9QV1QwS2RfVG0yM1RLZHhDM1ZISlZSMkd4b2FzVl93TXBmNmtUOUZQSG5JV1FGZjEybnM?oc=5",
       "aspSource": "pib",
       "aspirantSource": "pib"
     },
@@ -2279,63 +2336,6 @@
       "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPM01Kd2JrSEp1U0JEYmNhVTRhVWEyRzdzdVBSV0ZqemgxM2tOVU9pbmM4dVFHNmtMTWMtaDNiQ2VkMUdJMGVIZmt0bUN6VWp6aU1ZbVVtSXNOUUpxV0l6R2g0eUF2VmFCNnJ3a0dNdVEtOW5QWVlHcGpxOTNITW02LW1fMVZaYW05aGp3WThFSVE3TDdfSmFMaDlWWC1wSDlSRERENFNkaGpfcjRGNkNxTGxoazlCaTlpNUdjQk5GMkpRQkVSZ3oyRWtkV19vbkwzYUNRMURUa0gtS0xFZVJ0VlJUbzN5b25MN2VOVVNsbXl3ZmtLa0p4V3ktUHlQaDNhcTc2dXMtWnpRY2RoV1FJdjVYNmhNNjdQWThMWk5Ddw?oc=5",
       "aspSource": "ap_state",
       "aspirantSource": "ap_state"
-    },
-    {
-      "id": "auto_54880af6c93e",
-      "kind": "aspirant_gov",
-      "exam": "all",
-      "badge": "📰 తాజా కరెంట్ అఫైర్స్",
-      "date": "21 Dec 2026",
-      "isoDate": "2026-12-21",
-      "time": "05:09 PM IST",
-      "title": "అన్ని పోటీ పరీక్షలకు కరెంట్ అఫైర్స్(21.12.2026) తెలుగులో.. - Sakshi Education",
-      "origTitle": "",
-      "org": "Telugu Current Affairs & Govt Schemes",
-      "details": [
-        "అన్ని పోటీ పరీక్షలకు కరెంట్ అఫైర్స్(21.12.2026) తెలుగులో.. Sakshi Education"
-      ],
-      "examTip": "360° Exam View (PIB/CA): పథకం ప్రారంభ తేదీ, నోడల్ మంత్రిత్వ శాఖ, బడ్జెట్ కేటాయింపు & లబ్ధిదారుల లక్ష్యాన్ని ప్రిలిమ్స్ స్టేట్‌మెంట్ ప్రశ్నల కోసం నోట్ చేసుకోండి.",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaV9weFU5VlpwY1hXRnVxYUQwNWJFRW1xN3Z6REtUZWtLbERiMXNJUTFJdFcyTFd4SE9VQlFLcGdxZ19qQXZrVUlsdjJOSDBsQ2ZTVUpLYXJfOXdJemYxRVBwYUVEREVSUUpqUmNFZlcycXFLY0pUUkJXdGxBMWtTWERUaVVXOVpGSDZ5bU1tRTlSLXhCRjlyLVRONDlWQUNCSW9NUXVXWGVMWjNETFd0LXV6OFRWdw?oc=5",
-      "aspSource": "video_ca",
-      "aspirantSource": "video_ca"
-    },
-    {
-      "id": "auto_ae1027f5fbc3",
-      "kind": "aspirant_gov",
-      "exam": "all",
-      "badge": "🏛️ PIB అధికారిక ప్రకటన",
-      "date": "21 Dec 2026",
-      "isoDate": "2026-12-21",
-      "time": "04:37 PM IST",
-      "title": "Suo moto Statement in Rajya Sabha by Shri Piyush Goyal, Hon’ble Minister of Commerce and Industry on “Trade Agreements” - Press Information Bureau",
-      "origTitle": "",
-      "org": "PIB India (Live Fresh 3d)",
-      "details": [
-        "Suo moto Statement in Rajya Sabha by Shri Piyush Goyal, Hon’ble Minister of Commerce and Industry on “Trade Agreements” Press Information Bureau"
-      ],
-      "examTip": "360° Exam View (PIB/CA): పథకం ప్రారంభ తేదీ, నోడల్ మంత్రిత్వ శాఖ, బడ్జెట్ కేటాయింపు & లబ్ధిదారుల లక్ష్యాన్ని ప్రిలిమ్స్ స్టేట్‌మెంట్ ప్రశ్నల కోసం నోట్ చేసుకోండి.",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByNXVkMVhvZHFEdDRCa3h0cVEzTkRNZEhpY19FM0hxeTU2dVhxdFppcUF3ZHJvcndPNHNCQlZrX01HWHpxTmZTU0tfY0U2OTdwdkR2ZkpmRnFmNExVMFBWMFVlVWV6c1BOcE9UY1F0TUZ0UmVBVUFfeWgxMA?oc=5",
-      "aspSource": "pib",
-      "aspirantSource": "pib"
-    },
-    {
-      "id": "auto_8676dcbe0b1c",
-      "kind": "aspirant_gov",
-      "exam": "all",
-      "badge": "🏛️ PIB అధికారిక ప్రకటన",
-      "date": "21 Dec 2026",
-      "isoDate": "2026-12-21",
-      "time": "03:57 PM IST",
-      "title": "IMPLEMENTATION OF UNIFIED NATIONAL ELECTRICITY DATA SHARING FRAMEWORK - Press Information Bureau",
-      "origTitle": "",
-      "org": "PIB India (Live Fresh 3d)",
-      "details": [
-        "IMPLEMENTATION OF UNIFIED NATIONAL ELECTRICITY DATA SHARING FRAMEWORK Press Information Bureau"
-      ],
-      "examTip": "360° Exam View (PIB/CA): పథకం ప్రారంభ తేదీ, నోడల్ మంత్రిత్వ శాఖ, బడ్జెట్ కేటాయింపు & లబ్ధిదారుల లక్ష్యాన్ని ప్రిలిమ్స్ స్టేట్‌మెంట్ ప్రశ్నల కోసం నోట్ చేసుకోండి.",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxckxGOWtvRGVUb09vWjFiMUZqaDVneHFGSGRkLUxkNjY0bkp6U0NUWmNHaGs3XzZheFJocUl4Q2M5UEF5S1V0RmYtRnVPT3VkSUtzX1ZRTUl1ell5emM5T2RCMmR1bXZ4ZmhCWmlHc2NUM1N5NEs0bi1abw?oc=5",
-      "aspSource": "pib",
-      "aspirantSource": "pib"
     }
   ],
   "news": [
@@ -2368,7 +2368,7 @@
       "origTitle": "",
       "org": "తెలుగు ముఖ్య వార్తలు",
       "details": [
-        "ఎర్రజెండా నీడన సేద తీరిన శబరిమల యాత్రికులు Prajasakti Kerala High Court: ప్రాణ నష్టం జరగకముందే మేల్కోండి Eenadu ఒకే బస్సులో 158 మంది.. పైకప్పుపై కూర్చుని టికెట్లు ఇచ్చిన కండక్టర్ Disha daily శబరిమలకు పోటెత్తిన భక్తులు - వాహనాల రద్దీతో ఘాట్ రోడ్లలో కఠిన ఆంక్షలు Hindustan Times శబరిమలలో అయ్యప్ప భక్తులకు తీవ్ర ఇబ్బందులు: కేరళ ప్రభుత్వంపై బీజేపీ ఏపీ అధ్యక్షుడు పీవీఎన్ మాధవ్ ఆగ్రహం"
+        "ఎర్రజెండా నీడన సేద తీరిన శబరిమల యాత్రికులు Prajasakti Kerala High Court: ప్రాణ నష్టం జరగకముందే మేల్కోండి Eenadu శబరిమలలో తిరుపతి మోడల్? మరిన్ని రోజులు ఆలయం తెరిచి ఉంచడంపై ప్లాన్స్ AP7AM శబరిమలకు పోటెత్తిన భక్తులు - వాహనాల రద్దీతో ఘాట్ రోడ్లలో కఠిన ఆంక్షలు Hindustan Times శబరిమలలో అయ్యప్ప భక్తులకు తీవ్ర ఇబ్బందులు: కేరళ ప్రభుత్వంపై బీజేపీ ఏపీ అధ్యక్షుడు పీవీఎన్ మాధవ్ ఆగ్రహం Times"
       ],
       "examTip": "",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUWtpN3hlbXp2NEJTRzdrX2V3eDZtMVpFd2RQNmNSRkVnZ3A3OHVsUnNYbG9feTZGQmVGdXp2bF9GMEw4WVJPYkd4QW5xVlZqLVZpT043WEpyb3JzZnIwX2xfUE5kQ0g3QW03UFZ5TEFZSE9ORUFheHVwNVhUUmpLTl9fSjFpWFY4UTdBei1CNF9ZNUJzd0I5RzlTR2l4QkJsdnFyNER3?oc=5"
@@ -2402,7 +2402,7 @@
       "origTitle": "",
       "org": "తెలుగు ముఖ్య వార్తలు",
       "details": [
-        "పార్లమెంటు ఉభయ సభల్లో ప్రారంభమైన కార్యకలాపాలు Prajasakti Parliament: నీట్‌ నుంచి ప్రభుత్వం పాఠాలు నేర్చుకోలేదు: పవన్‌ ఖేరా Sakshi పార్లమెంట్ శీతాకాల సమావేశాలు ప్రారంభం కానున్న నేపథ్యంలో విలేకరులతో ప్రధానమంత్రి శ్రీ నరేంద్ర మోదీ మాటామంతీ PM India ఉభయసభలు మధ్యాహ్నానికి వాయిదా Prajasakti Parliament Winter Session: పార్లమెంట్‌ ఉభయసభలు మధ్యాహ్నం 2 గంటలకు వాయిదా NewsBytes Telugu"
+        "పార్లమెంటు ఉభయ సభల్లో ప్రారంభమైన కార్యకలాపాలు Prajasakti Parliament: గిరిజన హక్కులపై చర్చకు పట్టు Eenadu పార్లమెంట్ శీతాకాల సమావేశాలు ప్రారంభం కానున్న నేపథ్యంలో విలేకరులతో ప్రధానమంత్రి శ్రీ నరేంద్ర మోదీ మాటామంతీ PM India Parliament: ఉభయ సభలు మధ్యాహ్నం 2 గంటలకు వాయిదా! Sakshi ఉభయసభలు మధ్యాహ్నానికి వాయిదా Prajasakti"
       ],
       "examTip": "",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUS1DcXNobGNKemp0V0xhUUQzRldrek5pN2JRYk5UNTFLNUVnb093cUlxa2JIbkQxMDYtNDFycUtiU0VET0x4bFFZQThsTXZWRkVJNGJXNDd3d0pfZld0dVhXUnVlbGl2MjZFVmQ4MkYzTS14bkxtQzNSLVRRTXRzU2JvS1AtTWtUNUZnYlQ5NXh6RjFlekwzQjhVUTkyUQ?oc=5"
@@ -2436,7 +2436,7 @@
       "origTitle": "",
       "org": "తెలుగు ముఖ్య వార్తలు",
       "details": [
-        "Pakistan: భారత్‌-అఫ్గాన్‌పై సైనిక చర్య చేపట్టే హక్కు మాకుంది: పాక్‌ Eenadu మీ గురించి ప్రపంచానికి తెలుసు.. ఇంకోసారి భారత్ వైపు వేలు చూపిస్తే: పాక్ కు భారత్ స్ట్రాంగ్ వార్నింగ్ Oneindia Telugu ‘మీ ట్రాక్ రికార్డేంటో ప్రపంచం మొత్తానికి తెలుసు’ రేకో డిక్ పేలుళ్లపై పాకిస్థాన్‌కు భారత్ కౌంటర్ Samayam Telugu పాక్ డ్రామా అట్టర్ ఫ్లాప్.. కోహ్లీ, దూబే సూపర్‌ ట్విస్ట్‌! Sakshi India vs P"
+        "Pakistan: భారత్‌-అఫ్గాన్‌పై సైనిక చర్య చేపట్టే హక్కు మాకుంది: పాక్‌ Eenadu భారత్‌పై ప్రతీకారం తప్పదు.. పాక్‌ మంత్రి సంచలన వ్యాఖ్యలు Sakshi మీ గురించి ప్రపంచానికి తెలుసు.. ఇంకోసారి భారత్ వైపు వేలు చూపిస్తే: పాక్ కు భారత్ స్ట్రాంగ్ వార్నింగ్ Oneindia Telugu ‘మీ ట్రాక్ రికార్డేంటో ప్రపంచం మొత్తానికి తెలుసు’ రేకో డిక్ పేలుళ్లపై పాకిస్థాన్‌కు భారత్ కౌంటర్ Samayam Telugu India vs Pak"
       ],
       "examTip": "",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTkh1Nm1WWGg5eWtsUEhJYjNkTGxRN1pYSjVJWUVoVGlWc1JMZEdMckNINGFhd2hlN3A5dHBhOWNpQ3Jmc2Ytdzk3WmZzcHJ4a0FkdHp4aU5GczJUSnFobzdpQXd3cVdoaWItMmVYSXU4ZXliT1A0MEtQWGo5MG1PS0oya19OZ0JXQzdnWG1rbVBrbHI5aVJQeDJYc2hKbW5obno3Uk9tbG5YOTUzQVpqT9IBsAFBVV95cUxQTkh1Nm1WWGg5eWtsUEhJYjNkTGxRN1pYSjVJWUVoVGlWc1JMZEdMckNINGFhd2hlN3A5dHBhOWNpQ3Jmc2Ytdzk3WmZzcHJ4a0FkdHp4aU5GczJUSnFobzdpQXd3cVdoaWItMmVYSXU4ZXliT1A0MEtQWGo5MG1PS0oya19OZ0JXQzdnWG1rbVBrbHI5aVJQeDJYc2hKbW5obno3Uk9tbG5YOTUzQVpqTw?oc=5"
@@ -2453,7 +2453,7 @@
       "origTitle": "",
       "org": "తెలుగు ముఖ్య వార్తలు",
       "details": [
-        "బంగ్లాదేశ్‌కు వెళ్లేందుకు షేక్ హసీనా యత్నం.. సరిహద్దు వద్ద అడ్డుకున్న బలగాలు AndhraJyothy Bangladesh: బంగ్లాదేశ్‌లోకి ప్రవేశించేందుకు హసీనా యత్నం.. Eenadu షేక్ హసీనా ఈ నెలలో బంగ్లాదేశ్‌కు తిరిగి వెళ్లగలరా? BBC దేశంలోకి రహస్య ఎంట్రీకి హసీనా యత్నం?.. బంగ్లాదేశ్ ప్రధాని సహాయకుడి సంచలన పోస్ట్ AP7AM బంగ్లాదేశ్‌లో దారుణమైన పరిస్థితులు.. ఈ వారంలో స్వదేశానికి, మాజీ ప్రధాని షేక్ హసీనా ప"
+        "బంగ్లాదేశ్‌కు వెళ్లేందుకు షేక్ హసీనా యత్నం.. సరిహద్దు వద్ద అడ్డుకున్న బలగాలు AndhraJyothy Bangladesh: బంగ్లాదేశ్‌లోకి ప్రవేశించేందుకు హసీనా యత్నం.. Eenadu షేక్ హసీనా రీఎంట్రీ.. 100 మంది అవామీ నేతల కీలక నిర్ణయం! Sakshi దేశంలోకి రహస్య ఎంట్రీకి హసీనా యత్నం?.. బంగ్లాదేశ్ ప్రధాని సహాయకుడి సంచలన పోస్ట్ AP7AM బంగ్లాదేశ్‌లో దారుణమైన పరిస్థితులు.. ఈ వారంలో స్వదేశానికి, మాజీ ప్రధాని షేక్"
       ],
       "examTip": "",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUmFVMXMwUUxyTXNHMENxSlFiQ3AxMGdpTVZ2Tk1QZ0steklpVTdwdXRRWTdvcnhZeXNyN1BlQk1PMS1yenZiR21rcklPd3FGODhldzVTdEQ4VkV0UE1fVl9EaTRlc0N5UFlKMzVMcnpsVVcxNTNLNWZZTlg5b3Z3dUFBWkp2Q01uZncyUTZKSzN3RGNFSC1EaDlxMjgzaDMzcWtBRFFsNnRjZXI2OTg5YVBCOXhJNkxSQVM0SHNGSnRJdlFPUHhBQXU1SUtZaU91M01hb3ViMk5FOHR1dWc?oc=5"
