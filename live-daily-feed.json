@@ -1,8 +1,65 @@
 {
-  "updatedAtIST": "02 Jan 2027, 08:40 AM IST",
+  "updatedAtIST": "02 Jan 2027, 10:41 AM IST",
   "updatedIsoDate": "2027-01-02",
   "schedule": "ప్రతి 2 గంటలకు ఆటో-అప్‌డేట్ (24x7 IST)",
   "aspirants": [
+    {
+      "id": "auto_e2d2b3b65f17",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "02 Jan 2027",
+      "isoDate": "2027-01-02",
+      "time": "10:41 AM IST",
+      "title": "విశ్వ గిరమితీయ రత్నాలు 2027",
+      "origTitle": "विश्व गिरमिटिया गेम्स 2027",
+      "org": "Press Information Bureau (PIB Delhi)",
+      "details": [
+        "విశ్వ గిరమితీయ రత్నాలు 2027"
+      ],
+      "examTip": "Exam View (PIB/CA): పథకం ప్రారంభ తేదీ, నోడల్ మంత్రిత్వ శాఖ, బడ్జెట్ కేటాయింపు & లబ్ధిదారుల లక్ష్యాన్ని ప్రిలిమ్స్ స్టేట్‌మెంట్ ప్రశ్నల కోసం నోట్ చేసుకోండి.",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358415",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_809810c16a29",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "02 Jan 2027",
+      "isoDate": "2027-01-02",
+      "time": "10:41 AM IST",
+      "title": "ప్రధానమంత్రి నే మన్నతు పద్మనాభన్ జీ కి జయంతి ప్రతి ఉనక స్మరణ కియా",
+      "origTitle": "प्रधानमंत्री ने मन्नथु पद्मनाभन जी की जयंती पर उनका स्मरण किया",
+      "org": "Press Information Bureau (PIB Delhi)",
+      "details": [
+        "ప్రధానమంత్రి నే మన్నతు పద్మనాభన్ జీ కి జయంతి ప్రతి ఉనక స్మరణ కియా"
+      ],
+      "examTip": "Exam View (PIB/CA): పథకం ప్రారంభ తేదీ, నోడల్ మంత్రిత్వ శాఖ, బడ్జెట్ కేటాయింపు & లబ్ధిదారుల లక్ష్యాన్ని ప్రిలిమ్స్ స్టేట్‌మెంట్ ప్రశ్నల కోసం నోట్ చేసుకోండి.",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358409",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_9174d80d9317",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "02 Jan 2027",
+      "isoDate": "2027-01-02",
+      "time": "10:41 AM IST",
+      "title": "ప్రధానమంత్రి నే గుజరాత్ ప్రఖ్యాత ఉద్యోగపతి శ్రీ అనిలభాయ్ బకరీ బాధ్యతలు స్వీకరించారు",
+      "origTitle": "प्रधानमंत्री ने गुजरात के प्रख्यात उद्योगपति श्री अनिलभाई बकेरी के निधन पर शोक व्यक्त किया",
+      "org": "Press Information Bureau (PIB Delhi)",
+      "details": [
+        "ప్రధానమంత్రి నే గుజరాత్ ప్రఖ్యాత ఉద్యోగపతి శ్రీ అనిలభాయ్ బకరీ బాధ్యతలు స్వీకరించారు"
+      ],
+      "examTip": "Exam View (PIB/CA): పథకం ప్రారంభ తేదీ, నోడల్ మంత్రిత్వ శాఖ, బడ్జెట్ కేటాయింపు & లబ్ధిదారుల లక్ష్యాన్ని ప్రిలిమ్స్ స్టేట్‌మెంట్ ప్రశ్నల కోసం నోట్ చేసుకోండి.",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358412",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
     {
       "id": "auto_77698f84741e",
       "kind": "aspirant_gov",
@@ -10,7 +67,7 @@
       "badge": "🏛️ PIB అధికారిక ప్రకటన",
       "date": "02 Jan 2027",
       "isoDate": "2027-01-02",
-      "time": "08:40 AM IST",
+      "time": "10:41 AM IST",
       "title": "భారతదేశానికి రాష్ట్రపతి నవవర్షానికి సంబంధించి రాయరంగపూర్, ఓడిషాలో భిన్నమైన కారణం హుయీం",
       "origTitle": "भारत की राष्ट्रपति नव वर्ष के अवसर पर राइरंगपुर, ओड़िशा में विभिन्न कार्यक्रमों में शामिल हुईं",
       "org": "Press Information Bureau (PIB Delhi)",
@@ -23,13 +80,70 @@
       "aspirantSource": "pib"
     },
     {
+      "id": "auto_1e62a257ce85",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "02 Jan 2027",
+      "isoDate": "2027-01-02",
+      "time": "10:41 AM IST",
+      "title": "భారత అంతర్రాష్ట్ర విజ్ఞాన మహోత్సవం 2026 కోసం డీడీ నిర్మాణ మే పరమాణు ఊర్జా కోసం యోగదాన్ కో రేఖాంకిత కియా గయా",
+      "origTitle": "भारत अंतरराष्ट्रीय विज्ञान महोत्सव 2026 के लिए डीएई के कर्टेन रेज़र में राष्ट्र निर्माण में परमाणु ऊर्जा के योगदान को रेखांकित किया गया",
+      "org": "Press Information Bureau (PIB Delhi)",
+      "details": [
+        "భారత అంతర్రాష్ట్ర విజ్ఞాన మహోత్సవం 2026 కోసం డీడీ నిర్మాణ మే పరమాణు ఊర్జా కోసం యోగదాన్ కో రేఖాంకిత కియా గయా"
+      ],
+      "examTip": "Exam View (PIB/CA): పథకం ప్రారంభ తేదీ, నోడల్ మంత్రిత్వ శాఖ, బడ్జెట్ కేటాయింపు & లబ్ధిదారుల లక్ష్యాన్ని ప్రిలిమ్స్ స్టేట్‌మెంట్ ప్రశ్నల కోసం నోట్ చేసుకోండి.",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358414",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_fea95b00cbec",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "02 Jan 2027",
+      "isoDate": "2027-01-02",
+      "time": "10:41 AM IST",
+      "title": "గుజరాత్ మరియు కార్గిల్ సెక్టార్లలో భారతీయ వాయు సేన మానవీయ సహాయత ఏవగింపు లేదు లగాతార్ జారీ",
+      "origTitle": "गुरेज़ और कारगिल सेक्टरों में भारतीय वायु सेना के मानवीय सहायता एवं आपदा राहत अभियान लगातार जारी",
+      "org": "Press Information Bureau (PIB Delhi)",
+      "details": [
+        "గుజరాత్ మరియు కార్గిల్ సెక్టార్లలో భారతీయ వాయు సేన మానవీయ సహాయత ఏవగింపు లేదు లగాతార్ జారీ"
+      ],
+      "examTip": "Exam View (PIB/CA): పథకం ప్రారంభ తేదీ, నోడల్ మంత్రిత్వ శాఖ, బడ్జెట్ కేటాయింపు & లబ్ధిదారుల లక్ష్యాన్ని ప్రిలిమ్స్ స్టేట్‌మెంట్ ప్రశ్నల కోసం నోట్ చేసుకోండి.",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358411",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_d6c448205c5e",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "🏛️ PIB అధికారిక ప్రకటన",
+      "date": "02 Jan 2027",
+      "isoDate": "2027-01-02",
+      "time": "10:41 AM IST",
+      "title": "కేంద్ర మంత్రి డాక్టర్. వీరేంద్ర కుమార్ నే లూధియానాలో 'సామాజిక అధికారి శివ'గా ఉద్ఘాటించారు",
+      "origTitle": "केंद्रीय मंत्री डॉ. वीरेंद्र कुमार ने लुधियाना में 'सामाजिक अधिकारिता शिविर' का उद्घाटन किया",
+      "org": "Press Information Bureau (PIB Delhi)",
+      "details": [
+        "కేంద్ర మంత్రి డాక్టర్. వీరేంద్ర కుమార్ నే లూధియానాలో 'సామాజిక అధికారి శివ'గా ఉద్ఘాటించారు"
+      ],
+      "examTip": "Exam View (PIB/CA): పథకం ప్రారంభ తేదీ, నోడల్ మంత్రిత్వ శాఖ, బడ్జెట్ కేటాయింపు & లబ్ధిదారుల లక్ష్యాన్ని ప్రిలిమ్స్ స్టేట్‌మెంట్ ప్రశ్నల కోసం నోట్ చేసుకోండి.",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358416",
+      "aspSource": "pib",
+      "aspirantSource": "pib"
+    },
+    {
       "id": "auto_afc0f351c5fd",
       "kind": "aspirant_gov",
       "exam": "all",
       "badge": "🏛️ PIB అధికారిక ప్రకటన",
       "date": "02 Jan 2027",
       "isoDate": "2027-01-02",
-      "time": "08:40 AM IST",
+      "time": "10:41 AM IST",
       "title": "కేంద్ర ఖేల్ మంత్రి డాక్టర్. మనసు మండవియ మరియు మేఘాలయ ముఖ్యమంత్రీ కోనరాడ్ కె. సంగమ నే ఆగమి రాష్ట్ర ఖేలోం కి తాయియారియోం కి సమీక్ష కి",
       "origTitle": "केंद्रीय खेल मंत्री डॉ. मनसुख मंडाविया और मेघालय के मुख्यमंत्री कोनराड के. संगमा ने आगामी राष्ट्रीय खेलों की तैयारियों की समीक्षा की",
       "org": "Press Information Bureau (PIB Delhi)",
@@ -48,7 +162,7 @@
       "badge": "🏛️ PIB అధికారిక ప్రకటన",
       "date": "02 Jan 2027",
       "isoDate": "2027-01-02",
-      "time": "08:40 AM IST",
+      "time": "10:41 AM IST",
       "title": "ఐపీఎఫఎ నే లాభం భుగతన్ కే లంబిత మామలోం కా నిపతారా కియా; దో మహీనేలో 188 కరోడ్ రూపే కా వితరణ",
       "origTitle": "आईईपीएफए ने लाभांश भुगतान के लंबित मामलों का निपटारा किया; दो महीने में 188 करोड़ रुपये का वितरण",
       "org": "Press Information Bureau (PIB Delhi)",
@@ -67,7 +181,7 @@
       "badge": "🏛️ PIB అధికారిక ప్రకటన",
       "date": "02 Jan 2027",
       "isoDate": "2027-01-02",
-      "time": "08:40 AM IST",
+      "time": "10:41 AM IST",
       "title": "పిచ్చలే పంచ విత్తిన వర్షములు దౌరాను ఎనఎసఎఫడీసీ మధ్యన కేరళలో 428 అనుసరణలు కౌశల్ వికాస శిక్షణ కార్యక్రమములలో నామాంకిత హుయే",
       "origTitle": "पिछले पांच वित्तीय वर्षों के दौरान एनएसएफडीसी के माध्यम से केरल में 428 अनुसूचित जाति के युवा कौशल विकास प्रशिक्षण कार्यक्रमों में नामांकित हुए",
       "org": "Press Information Bureau (PIB Delhi)",
@@ -78,6 +192,44 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358334",
       "aspSource": "pib",
       "aspirantSource": "pib"
+    },
+    {
+      "id": "auto_8a1132642540",
+      "kind": "aspirant_gov",
+      "exam": "all",
+      "badge": "📊 ఎకానమీ & RBI/NITI",
+      "date": "02 Jan 2027",
+      "isoDate": "2027-01-02",
+      "time": "10:01 AM IST",
+      "title": "పత్రికా ప్రకటనలు - రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా",
+      "origTitle": "Press Releases - Reserve Bank of India",
+      "org": "RBI / బడ్జెట్ / NITI Aayog (Economy)",
+      "details": [
+        "రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా పత్రికా ప్రకటనలు"
+      ],
+      "examTip": "Exam View (Economy): Art. 112 (బడ్జెట్), Art. 280 (16వ ఆర్థిక సంఘం — డా. అరవింద్ పనగారియా), RBI MPC (6 సభ్యులు) & Fiscal Deficit % గణాంకాలను నోట్ చేసుకోండి.",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfRWFvVXFoUDd1VE9QaWk3RVdoLVdpUVR4QV9UckJjOFhyVjhwd2hqMmlsdWVoMGpocjE1R0hIaXdyY2Z6cFpod1djY1U0a3ByMDNsT05EdlhJOHZVT25BbU5xcEJpU0k?oc=5",
+      "aspSource": "syllabus_economy",
+      "aspirantSource": "syllabus_economy"
+    },
+    {
+      "id": "auto_a641ed93286e",
+      "kind": "aspirant_gov",
+      "exam": "appsc",
+      "badge": "🏛️ AP & TS అప్‌డేట్స్",
+      "date": "02 Jan 2027",
+      "isoDate": "2027-01-02",
+      "time": "09:51 AM IST",
+      "title": "ఏపీ ప్రభుత్వ ఉద్యోగులకు శుభవార్త.. ఓపీఎస్‌లోకి మారేందుకు గడువు పొడిగింపు - Samayam Telugu",
+      "origTitle": "",
+      "org": "AP & TS ప్రభుత్వ పథకాలు & నోటిఫికేషన్లు",
+      "details": [
+        "ఏపీ ప్రభుత్వ ఉద్యోగులకు శుభవార్త.. ఓపీఎస్‌లోకి మారేందుకు గడువు పొడిగింపు Samayam Telugu"
+      ],
+      "examTip": "Exam View (AP & TS Special): రాష్ట్ర GSDP, జిల్లాల సరిహద్దులు, సవరించిన తీరరేఖ (AP 3వ స్థానం — 1,053.07 కి.మీ.), విభజన చట్టం 2014 షెడ్యూల్స్ & రాష్ట్ర పథకాల లబ్ధిదారుల అర్హత నోట్ చేసుకోండి.",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNR0c2dDFWZndZRk83eVNlT1JUVFZWVDM5TXBjYjVBWGNYZWxLRGtGNk1XR2NVaUNkZks5N19iRXgxUWhIU2RQYlJLOXZldkNHUlMwZURNM3VlTkxLd0gxSWt2elM5aGpOQThiaU9MZ3UtbWVHbzRkT1UtMFJoODRCM21MZVdxM19RLTQ3QUdfdU9IbkhlZll5UzdsQ3IyNHVicGdSa3gyLXgzSmt2dEtRMVJKcko2VTZjdUpOeHRRYXE3Y1djOWk0d2Q4Z3F5UW1NWXRiZERFNktZWDVRb3pTYXJ1c2J5R3VsTzNrdFFuUHpMVzBXUi13c2pXV1hNejRmaVlBdWNIaENzbFJxcVltdm1iMEppOGvSAZwCQVVfeXFMUE5hblZPZ1BqLXVEZmMyN1BmWS1YVjlzLWdzd2R3N3duVEpGdEprSmJSSHNoeUIyN3NSeko1RkxpYWJqNkxqX2xTbWs0UUUySmNiWHVoZWJJdzdZUEI1cXNWS19JZzdzWmU5bXh2VmhPampZa3ItNXlHNkt5b1NNamdWeFdYLU5Za1dFeFRTdUxlMDViTTgxMXNDLU04YTduVi1BNTdRQndxeXY4dzFCNWpfZ0s1M2pGdUdyel9VaDhiNDZlblU5WnVnWXBncmo0M1U4b2JhMzdXbFBVOHlYQnYtcTNxS0dJZ25kMml3NTJwdjlaTjRaVE9yZ29VeUJhaGdGNmZCU2xYYTNfc0dMSDR6by1iNjUtVnZvNTU?oc=5",
+      "aspSource": "ap_state",
+      "aspirantSource": "ap_state"
     },
     {
       "id": "auto_abeeb546b832",
@@ -213,6 +365,25 @@
       "aspirantSource": "pib"
     },
     {
+      "id": "auto_51aed9739168",
+      "kind": "aspirant_gov",
+      "exam": "appsc",
+      "badge": "🏛️ AP & TS అప్‌డేట్స్",
+      "date": "02 Jan 2027",
+      "isoDate": "2027-01-02",
+      "time": "04:30 AM IST",
+      "title": "ఆల్మట్టి ఎత్తు ఉభయ తెలుగు రాష్ట్రాలకు శరాఘాతమే! - Prajasakti",
+      "origTitle": "",
+      "org": "AP & TS ప్రభుత్వ పథకాలు & నోటిఫికేషన్లు",
+      "details": [
+        "ఆల్మట్టి ఎత్తు ఉభయ తెలుగు రాష్ట్రాలకు శరాఘాతమే! Prajasakti"
+      ],
+      "examTip": "Exam View (AP & TS Special): రాష్ట్ర GSDP, జిల్లాల సరిహద్దులు, సవరించిన తీరరేఖ (AP 3వ స్థానం — 1,053.07 కి.మీ.), విభజన చట్టం 2014 షెడ్యూల్స్ & రాష్ట్ర పథకాల లబ్ధిదారుల అర్హత నోట్ చేసుకోండి.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc1hyR1JwTEg3dHRoUnNuN09kM2hhYzNjekxyU1hLWE9NTTdUbTU0bGNpdUUwbmZMZC1nNW5HQjhEQ3RkS1ZfYjNHeDVqOWZtelEyZWZkTld0OGI1Q3o0ejJCOGhtOGZFQmFOSDl5UXBLeDhaY3lxS0NtVmhrQV9jTnF6S0ZGd1pXU0U4ZWtfR1B1dGE2UFdjVE01V0puemY2OWl2LXNXMjFCWnFyZDVjQy15ZFZlVmlzVUhxbk9tc1ZRWTA?oc=5",
+      "aspSource": "ap_state",
+      "aspirantSource": "ap_state"
+    },
+    {
       "id": "auto_e93b6db59383",
       "kind": "aspirant_gov",
       "exam": "all",
@@ -230,25 +401,6 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5STE1FMWp2bHdjNk0waEhsOHJvVHk4a2lNS29FOWdQYVVXOHFKUTVkTXVGSEwtZC1wYURsM04wRGtjQjZiVC01bERETzJfVVNsdFpUVDYxMXJsbmxmWm4xbWQ0dVh5OTJEQTFzZThWdWNnV1U2WWVIdHJ30gF6QVVfeXFMTlJMTUUxanZsd2M2TTBoSGw4cm9UeThraU1Lb0U5Z1BhVVc4cUpRNWRNdUZITC1kLXBhRGwzTjBEa2NCNmJULTVsRERPMl9VU2x0WlRUNjExcmxubGZabjFtZDR1WHk5MkRBMXNlOFZ1Y2dXVTZZZUh0cnc?oc=5",
       "aspSource": "video_ca",
       "aspirantSource": "video_ca"
-    },
-    {
-      "id": "auto_8a1132642540",
-      "kind": "aspirant_gov",
-      "exam": "all",
-      "badge": "📊 ఎకానమీ & RBI/NITI",
-      "date": "02 Jan 2027",
-      "isoDate": "2027-01-02",
-      "time": "02:06 AM IST",
-      "title": "పత్రికా ప్రకటనలు - రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా",
-      "origTitle": "Press Releases - Reserve Bank of India",
-      "org": "RBI / బడ్జెట్ / NITI Aayog (Economy)",
-      "details": [
-        "రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా పత్రికా ప్రకటనలు"
-      ],
-      "examTip": "Exam View (Economy): Art. 112 (బడ్జెట్), Art. 280 (16వ ఆర్థిక సంఘం — డా. అరవింద్ పనగారియా), RBI MPC (6 సభ్యులు) & Fiscal Deficit % గణాంకాలను నోట్ చేసుకోండి.",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfRWFvVXFoUDd1VE9QaWk3RVdoLVdpUVR4QV9UckJjOFhyVjhwd2hqMmlsdWVoMGpocjE1R0hIaXdyY2Z6cFpod1djY1U0a3ByMDNsT05EdlhJOHZVT25BbU5xcEJpU0k?oc=5",
-      "aspSource": "syllabus_economy",
-      "aspirantSource": "syllabus_economy"
     },
     {
       "id": "auto_5d458ac2a0d7",
@@ -277,14 +429,14 @@
       "date": "01 Jan 2027",
       "isoDate": "2027-01-01",
       "time": "12:25 PM IST",
-      "title": "ప్రభుత్వం టెలికమ్యూనికేషన్స్ (టెలివిజన్, రేడియో మరియు అసోసియేటెడ్ సర్వీసెస్) రూల్స్ 2026ని నోటిఫై చేస్తుంది - www.pib.gov.in",
+      "title": "ప్రభుత్వం టెలికమ్యూనికేషన్స్ (టెలివిజన్, రేడియో మరియు అసోసియేటెడ్ సర్వీసెస్) రూల్స్ 2026ని తెలియజేస్తుంది - www.pib.gov.in",
       "origTitle": "Government Notifies the Telecommunications (Television, Radio and Associated Services) Rules 2026 - www.pib.gov.in",
-      "org": "PIB India (Latest Press Releases)",
+      "org": "PIB India (Live Fresh 3d)",
       "details": [
         "ప్రభుత్వం టెలికమ్యూనికేషన్స్ (టెలివిజన్, రేడియో మరియు అసోసియేటెడ్ సర్వీసెస్) నియమాలు 2026 www.pib.gov.inని తెలియజేస్తుంది"
       ],
       "examTip": "Exam View (PIB/CA): పథకం ప్రారంభ తేదీ, నోడల్ మంత్రిత్వ శాఖ, బడ్జెట్ కేటాయింపు & లబ్ధిదారుల లక్ష్యాన్ని ప్రిలిమ్స్ స్టేట్‌మెంట్ ప్రశ్నల కోసం నోట్ చేసుకోండి.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42ZjNaNU1hY3BvRWhnS3NFWmRmSldHT2JEcGw3dHgtNXRweGhDLWM1OVdsRHBGSC1QWk9jSDNHYlpYbWFPX2xpdXItQlEwSzEyLWtVaUNGaW1HTklobG9CLUVObzJ4VDZGVVpJ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jM2JtVXVpUlFRZFRJNzdweGtsWGNpdVg3VUZSa3QtNXpQN0JlbGctcUlSTHlNSXVFN1A3cjBzU1B1d203MWp3S1VlZjdLUFVfWGJZMFZVV1dJNVlFNm5UbUlfcFk3WHhF?oc=5",
       "aspSource": "pib",
       "aspirantSource": "pib"
     },
@@ -1291,28 +1443,9 @@
         "కేంద్ర హోం మంత్రి శ్రీ అమిత్ షా వివిధ పథకాలు, ప్రాజెక్ట్‌లు, పౌర-కేంద్రీకృత కార్యక్రమాలు మరియు హోం వ్యవహారాల మంత్రిత్వ శాఖ www.pib.gov.in సర్వీస్ డెలివరీల యొక్క నిజ-సమయ పర్యవేక్షణ కోసం అభివృద్ధి చేసిన MHA డాష్‌బోర్డ్‌ను సమీక్షించారు."
       ],
       "examTip": "Exam View (Economy): Art. 112 (బడ్జెట్), Art. 280 (16వ ఆర్థిక సంఘం — డా. అరవింద్ పనగారియా), RBI MPC (6 సభ్యులు) & Fiscal Deficit % గణాంకాలను నోట్ చేసుకోండి.",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tYzU3MWV3WVJNNDQ0anQ3TVZKT2Y5ODFUTlRvUVNYMVpoSzU0TzJyRGxSdUlKSUdPdk9Bay1WOTM3NGxjdlNOczdKVl9LNFpBOUVjNGtMZ3pFWkxrM0pCcnotcmpOQ2F6SkoyM29Ma2FwbjlRY3ItczQxY3A?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXdk9JQ1M3aldzb2NCcnZCbWo0T0NKVWs1bzFHOE1ScjMxa2puRWVBZlZBTVJkUGJHckZKQkZsQVotV05zS3MxUHdZd0JHU3J0R0gwb0JwNGh4S2hwOW85VWptQTBibEgy?oc=5",
       "aspSource": "pib",
       "aspirantSource": "pib"
-    },
-    {
-      "id": "auto_3036181bd5cf",
-      "kind": "aspirant_gov",
-      "exam": "appsc",
-      "badge": "⚖️ AP ఎగ్జామ్ & రిజల్ట్",
-      "date": "01 Jan 2027",
-      "isoDate": "2027-01-01",
-      "time": "03:01 AM IST",
-      "title": "APPSC AEE పరీక్ష తేదీ 2026 ముగిసింది, 503 అసిస్టెంట్ ఎగ్జిక్యూటివ్ ఇంజనీర్ పోస్టుల కోసం అధికారిక షెడ్యూల్‌ను తనిఖీ చేయండి - కెరీర్ పవర్",
-      "origTitle": "APPSC AEE Exam Date 2026 Out, Check Official Schedule for 503 Assistant Executive Engineer Posts - Career Power",
-      "org": "AP High Court / APPSC / AP Police / AP DSC రిజల్ట్స్ & జాబ్స్",
-      "details": [
-        "APPSC AEE పరీక్ష తేదీ 2026 ముగిసింది, 503 అసిస్టెంట్ ఎగ్జిక్యూటివ్ ఇంజనీర్ పోస్టుల కెరీర్ పవర్ కోసం అధికారిక షెడ్యూల్‌ను తనిఖీ చేయండి"
-      ],
-      "examTip": "Exam View (Exam Alert): అధికారిక పోర్టల్‌లో చివరి తేదీ, కట్-ఆఫ్ & డాక్యుమెంట్ వెరిఫికేషన్ షెడ్యూల్ చెక్ చేసి, మన Studybuzz మాక్ టెస్ట్‌తో రివిజన్ చేయండి.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85Q3JULTlIcUdhRUxORzl1M0hFYkFRb0pBVi1wR0dPRzBBZjVxem1WZWJsb2xKbmk0SlVGWTFsd0NfYUV1T1o1Smh4ay1CekxhVno1dTRXUDNyTHBXS21GREFYVzJmT1Z6VXdB?oc=5",
-      "aspSource": "jobs_exam",
-      "aspirantSource": "jobs_exam"
     },
     {
       "id": "auto_32267bebdd85",
@@ -1436,7 +1569,7 @@
       "date": "01 Jan 2027",
       "isoDate": "2027-01-01",
       "time": "02:28 PM IST",
-      "title": "భారతదేశం మరియు పాకిస్తాన్ దౌత్య మార్గాల ద్వారా అణు వ్యవస్థాపనల జాబితాలను మార్పిడి చేసుకుంటాయి - న్యూస్ ఆన్ AIR",
+      "title": "భారతదేశం మరియు పాకిస్తాన్ దౌత్య మార్గాల ద్వారా అణు స్థాపనల జాబితాలను మార్పిడి చేసుకుంటాయి - న్యూస్ ఆన్ AIR",
       "origTitle": "India and Pakistan exchange nuclear installations lists through diplomatic channels - News On AIR",
       "org": "AIR News / Newsonair జాతీయ అప్‌డేట్స్",
       "details": [
@@ -2149,139 +2282,6 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357475",
       "aspSource": "pib",
       "aspirantSource": "pib"
-    },
-    {
-      "id": "auto_c55384e25574",
-      "kind": "aspirant_gov",
-      "exam": "all",
-      "badge": "🏛️ PIB అధికారిక ప్రకటన",
-      "date": "31 Dec 2026",
-      "isoDate": "2026-12-31",
-      "time": "07:25 AM IST",
-      "title": "संसद में प्रश्न: एकल शिक्षक वाले विद्यालय और शिक्षकों की कमी",
-      "origTitle": "",
-      "org": "Press Information Bureau (PIB Delhi)",
-      "details": [
-        "संसद में प्रश्न: एकल शिक्षक वाले विद्यालय और शिक्षकों की कमी"
-      ],
-      "examTip": "360° Exam View (PIB/CA): పథకం ప్రారంభ తేదీ, నోడల్ మంత్రిత్వ శాఖ, బడ్జెట్ కేటాయింపు & లబ్ధిదారుల లక్ష్యాన్ని ప్రిలిమ్స్ స్టేట్‌మెంట్ ప్రశ్నల కోసం నోట్ చేసుకోండి.",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357388",
-      "aspSource": "pib",
-      "aspirantSource": "pib"
-    },
-    {
-      "id": "auto_775b1446b368",
-      "kind": "aspirant_gov",
-      "exam": "all",
-      "badge": "🏛️ PIB అధికారిక ప్రకటన",
-      "date": "31 Dec 2026",
-      "isoDate": "2026-12-31",
-      "time": "07:17 PM IST",
-      "title": "CAQM యొక్క 146వ ఎన్‌ఫోర్స్‌మెంట్ టాస్క్ ఫోర్స్ సమావేశం NCR అంతటా అమలు చర్యలు మరియు సమ్మతి స్థితిని సమీక్షిస్తుంది - ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో",
-      "origTitle": "CAQM's 146th Enforcement Task Force Meeting Reviews Enforcement Actions and Compliance Status Across NCR - Press Information Bureau",
-      "org": "PIB India (Latest Press Releases)",
-      "details": [
-        "CAQM యొక్క 146వ ఎన్‌ఫోర్స్‌మెంట్ టాస్క్ ఫోర్స్ సమావేశం NCR ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో అంతటా ఎన్‌ఫోర్స్‌మెంట్ చర్యలు మరియు సమ్మతి స్థితిని సమీక్షిస్తుంది"
-      ],
-      "examTip": "Exam View (Polity): సంబంధిత రాజ్యాంగ ఆర్టికల్స్ (Art. 107–111 బిల్లులు, Art. 124/214 న్యాయస్థానాలు, Art. 324 ECI, Art. 368 సవరణలు) & నోడల్ మంత్రిత్వ శాఖను జతచేసి చదవండి.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xeVFadWRJRzQ5SFNkVHpwQlFBSUtxMHh2dEZ6aGNOSmEtVENwenJ1TVdVV1dLSndpclB1blpEc3ZLVi1SdFQ2eEF0STFuUjJ2dklSNTVLaEdmcDRsaE9ySTlGeGF1UnIwdkU0?oc=5",
-      "aspSource": "pib",
-      "aspirantSource": "pib"
-    },
-    {
-      "id": "auto_e31b9e44b921",
-      "kind": "aspirant_gov",
-      "exam": "all",
-      "badge": "🏛️ PIB అధికారిక ప్రకటన",
-      "date": "31 Dec 2026",
-      "isoDate": "2026-12-31",
-      "time": "07:14 PM IST",
-      "title": "2026: కోవిడ్ సంవత్సరం 2020 మినహా 2018 నుండి ఢిల్లీ అత్యల్ప సగటు AQI (187) నమోదు చేసింది; కేవలం 2 రోజులు మాత్రమే ‘తీవ్రమైన నుండి తీవ్రమైన+’ కేటగిరీ కిందకు వస్తాయి - ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో",
-      "origTitle": "2026: Delhi Records Lowest Average AQI (187) Since 2018, except for COVID Year 2020; Only 2 days fall under ‘Severe to Severe+’ category - Press Information Bureau",
-      "org": "PIB India (Latest Press Releases)",
-      "details": [
-        "2026: కోవిడ్ సంవత్సరం 2020 మినహా 2018 నుండి ఢిల్లీ అత్యల్ప సగటు AQI (187) నమోదు చేసింది; ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో కేటగిరీ కింద కేవలం 2 రోజులు మాత్రమే ‘తీవ్రమైన నుండి తీవ్రమైన వరకు ఉంటాయి"
-      ],
-      "examTip": "Exam View (PIB/CA): పథకం ప్రారంభ తేదీ, నోడల్ మంత్రిత్వ శాఖ, బడ్జెట్ కేటాయింపు & లబ్ధిదారుల లక్ష్యాన్ని ప్రిలిమ్స్ స్టేట్‌మెంట్ ప్రశ్నల కోసం నోట్ చేసుకోండి.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pZ2EwY1VHTTBodG11QWRNV1JPV3k3UmJ2T0hTMlJYOGM0ZzFlUEo2Zkl1azdhV0YxbFBsWWxzZkV2eXpqVW1Yd05PSnJsNlRFbVpRbmUzM0tYaUVEVjlUX1FNSTJTcnQ0UGhB?oc=5",
-      "aspSource": "pib",
-      "aspirantSource": "pib"
-    },
-    {
-      "id": "auto_03e1241f0ca8",
-      "kind": "aspirant_gov",
-      "exam": "appsc",
-      "badge": "🏛️ AP & TS అప్‌డేట్స్",
-      "date": "31 Dec 2026",
-      "isoDate": "2026-12-31",
-      "time": "07:07 PM IST",
-      "title": "School Holiday: విద్యార్థులకు గుడ్‌న్యూస్‌.. ఏపీ, తెలంగాణ రాష్ట్రాల్లో రేపు స్కూళ్లకు సెలవుపై కీలక ప్రకటన - Sakshi Education",
-      "origTitle": "",
-      "org": "AP & TS ప్రభుత్వ పథకాలు & నోటిఫికేషన్లు",
-      "details": [
-        "School Holiday: విద్యార్థులకు గుడ్‌న్యూస్‌.. ఏపీ, తెలంగాణ రాష్ట్రాల్లో రేపు స్కూళ్లకు సెలవుపై కీలక ప్రకటన Sakshi Education"
-      ],
-      "examTip": "Exam View (AP & TS Special): రాష్ట్ర GSDP, జిల్లాల సరిహద్దులు, సవరించిన తీరరేఖ (AP 3వ స్థానం — 1,053.07 కి.మీ.), విభజన చట్టం 2014 షెడ్యూల్స్ & రాష్ట్ర పథకాల లబ్ధిదారుల అర్హత నోట్ చేసుకోండి.",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNR1ByU0pzSG9SZ3R2M2twczNWMDd4UjFXZWtaSGJ2MXZwNEFNZG1uWkgydk1wRTctcXRKU2F5azJxWmpDRUJwd3RKd0RuM19qb2xpbXoyVmhxdXJhMER0aWZJc1hSTXFjdlB4a1FwT0lKR2p0S1otN0U5cVNwUHdSSEhIakt1Y3poLTFwVEE3UFFZQVZNcVhqR0pOWUZ4UHNkcEJ0S0xGN1ZmNkFqcUtlNUg3LXd2eDVobWNXWk12YnU2WFF1Z3JUU1ZsMWk0WllKYjEyNTRpT0xuUHR1cnF6OGtrT2FqODlTbExkOGZCM2E?oc=5",
-      "aspSource": "ap_state",
-      "aspirantSource": "ap_state"
-    },
-    {
-      "id": "auto_3c362b8ad0b1",
-      "kind": "aspirant_gov",
-      "exam": "appsc",
-      "badge": "⚖️ AP ఎగ్జామ్ & రిజల్ట్",
-      "date": "31 Dec 2026",
-      "isoDate": "2026-12-31",
-      "time": "07:00 AM IST",
-      "title": "APPSC DIET లెక్చరర్ రిక్రూట్‌మెంట్ 2026: దరఖాస్తు ఫారమ్ ఈరోజు 11:55 pmకి ముగుస్తుంది; పరీక్ష తేదీలు వేచి ఉన్నాయి - EdexLive",
-      "origTitle": "APPSC DIET Lecturer Recruitment 2026: Application form closes today at 11:55 pm; exam dates awaited - EdexLive",
-      "org": "AP High Court / APPSC / AP Police / AP DSC రిజల్ట్స్ & జాబ్స్",
-      "details": [
-        "APPSC DIET లెక్చరర్ రిక్రూట్‌మెంట్ 2026: దరఖాస్తు ఫారమ్ ఈరోజు 11:55 pmకి ముగుస్తుంది; EdexLive కోసం పరీక్ష తేదీలు వేచి ఉన్నాయి"
-      ],
-      "examTip": "Exam View (Exam Alert): అధికారిక పోర్టల్‌లో చివరి తేదీ, కట్-ఆఫ్ & డాక్యుమెంట్ వెరిఫికేషన్ షెడ్యూల్ చెక్ చేసి, మన Studybuzz మాక్ టెస్ట్‌తో రివిజన్ చేయండి.",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMzZSdHVGRHNGZHpKbGdPTE9NUGN6UTloaUwtR0I4ZjN6UzhwRFNQYUM1dWtzbTI2NHFsZldxdV8wcGNjRG9FMzJIb2NMenBYYW8xVHhxbjh0SmRyNE1WMFJpMVZVaHdzbXZmLURaOGZ0dV9yS01vM1lZbEdiYnhvQmVhanFWZWFIamhGUG1RekcySGd5ZFVyaTVRdlXSAaoBQVVfeXFMUEdqNlVuSGlmQWpPbld3Z2FVMG9qd3RCN2FrdzM5aHBZTGhIV0FRTTZncXA4ZFZCTmRlNEE5Xy15Y29KeXMzWFpSdWdDMHNKNURzbW1YbS1reERtUGlzdTJxZEd6LVRFOXB6R2xhNEtfT1o0MDEwb0UyRWd3SlpKQllNZ0RzSUZsa0VBTWZxY0VvSmItSHJVaHlqUU43QXc3VHBBZFpzdnVQM1E?oc=5",
-      "aspSource": "jobs_exam",
-      "aspirantSource": "jobs_exam"
-    },
-    {
-      "id": "auto_79d4e0c51849",
-      "kind": "aspirant_gov",
-      "exam": "all",
-      "badge": "🏛️ PIB అధికారిక ప్రకటన",
-      "date": "31 Dec 2026",
-      "isoDate": "2026-12-31",
-      "time": "06:57 PM IST",
-      "title": "केंद्रीय मंत्री डॉ. जितेंद्र सिंह ने सीएसआईआर के सेवानिवृत्त वैज्ञानिकों के प्रतिनिधिमंडल से भेंट की; उनके सुझावों को संबंधित स्वास्थ्य अधिकारियों के समक्ष रखने का आश्वासन दिया",
-      "origTitle": "",
-      "org": "Press Information Bureau (PIB Delhi)",
-      "details": [
-        "केंद्रीय मंत्री डॉ. जितेंद्र सिंह ने सीएसआईआर के सेवानिवृत्त वैज्ञानिकों के प्रतिनिधिमंडल से भेंट की; उनके सुझावों को संबंधित स्वास्थ्य अधिकारियों के समक्ष रखने का आश्वासन दिया"
-      ],
-      "examTip": "Exam View (PIB/CA): పథకం ప్రారంభ తేదీ, నోడల్ మంత్రిత్వ శాఖ, బడ్జెట్ కేటాయింపు & లబ్ధిదారుల లక్ష్యాన్ని ప్రిలిమ్స్ స్టేట్‌మెంట్ ప్రశ్నల కోసం నోట్ చేసుకోండి.",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357825",
-      "aspSource": "pib",
-      "aspirantSource": "pib"
-    },
-    {
-      "id": "auto_2a370eef8aad",
-      "kind": "aspirant_gov",
-      "exam": "all",
-      "badge": "🏛️ PIB అధికారిక ప్రకటన",
-      "date": "31 Dec 2026",
-      "isoDate": "2026-12-31",
-      "time": "06:57 PM IST",
-      "title": "केंद्रीय सूचना और प्रसारण मंत्री श्री अश्विनी वैष्णव ने भारत सरकार के कैलेंडर 2027 का अनावरण किया",
-      "origTitle": "",
-      "org": "Press Information Bureau (PIB Delhi)",
-      "details": [
-        "केंद्रीय सूचना और प्रसारण मंत्री श्री अश्विनी वैष्णव ने भारत सरकार के कैलेंडर 2027 का अनावरण किया"
-      ],
-      "examTip": "Exam View (PIB/CA): పథకం ప్రారంభ తేదీ, నోడల్ మంత్రిత్వ శాఖ, బడ్జెట్ కేటాయింపు & లబ్ధిదారుల లక్ష్యాన్ని ప్రిలిమ్స్ స్టేట్‌మెంట్ ప్రశ్నల కోసం నోట్ చేసుకోండి.",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357830",
-      "aspSource": "pib",
-      "aspirantSource": "pib"
     }
   ],
   "news": [
@@ -2297,7 +2297,7 @@
       "origTitle": "",
       "org": "తెలుగు ముఖ్య వార్తలు",
       "details": [
-        "Liquor sales: Rs 14 crore మద్యం విక్రయాలు రూ.14 కోట్లు Andhrajyothy మద్యం ఏరులై పారింది Eenadu తెగ తాగారు Andhrajyothy మందేయ‌మ‌న్నారు స‌రే… చిందేస్తే చిత్త‌డే! Gulte మద్యం ‘కిక్కు’.. రూ.11.44 కోట్లు Andhrajyothy"
+        "Liquor sales: Rs 14 crore మద్యం విక్రయాలు రూ.14 కోట్లు Andhrajyothy Liquor: నూతన సంవత్సర వేళ.. ఏపీలో రూ.300 కోట్ల మద్యం తాగేశారు Eenadu మద్యం ‘కిక్కు’.. రూ.11.44 కోట్లు Andhrajyothy 346 కోట్లు తాగేశారు! Namasthe Telangana మందేయ‌మ‌న్నారు స‌రే… చిందేస్తే చిత్త‌డే! Gulte"
       ],
       "examTip": "",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMnJxeDh5Z0VNZzhDZG1peGdHRUhvN0NDMGo4dWVZcEhfZ1VyOFh6OFhPdnBVb1NWYVQ3cnlqT01wa0Q4SW5uMmVLcU9HcTI1ZnFFc3JRZ1RYaUFsVG9qemZMbUhGUzl1T2ZmelVzcFN0Qy1taWZQZldtbUxMaE9kS19BUWZ1WWxBMDQ4RDJMSFJKY2FFemUwT2xVYVctU3du?oc=5"
@@ -2318,6 +2318,91 @@
       ],
       "examTip": "",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONWVlWjB5Zlp5NDBVd2h2VHZKVnpLcXdYU0hWN3QxQnVTdUtUQWNfTGROM1NjYkowcU14NmlsMTFSQlVZMVBnendFYWMxMEszRnV1V29jblVnLTZkVjdYZ3lGOHdaUHZZcGU5bmVENXF4Rk5WZ3Z0LXhrcFFvb1d3d2gxRjc3a0VfenF4Z3JEYm5FTG03NXpaeG53eWZQclRsUVlBemVySGpWYzBzcFlVOTJR0gGyAUFVX3lxTE41ZWVaMHlmWnk0MFV3aHZUdkpWektxd1hTSFY3dDFCdVN1S1RBY19MZE4zU2NiSjBxTXg2aWwxMVJCVVkxUGd6d0VhYzEwSzNGdXVXb2NuVWctNmRWN1hneUY4d1pQdllwZTluZUQ1cXhGTlZndnQteGtwUW9vV3d3aDFGNzdrRV96cXhnckRibkVMbTc1elp4bnd5ZlByVGxRWUF6ZXJIalZjMHNwWVU5MlE?oc=5"
+    },
+    {
+      "id": "auto_441e36f5b2d5",
+      "kind": "general_news",
+      "exam": "all",
+      "badge": "📰 తెలుగు లైవ్ న్యూస్",
+      "date": "02 Jan 2027",
+      "isoDate": "2027-01-02",
+      "time": "08:12 AM IST",
+      "title": "Indian Railways: రైలు ప్రయాణికులకు బిగ్ అలర్ట్.. 14 రైళ్ల సూపర్‌ఫాస్ట్ హోదా తొలగింపు - HMTV",
+      "origTitle": "",
+      "org": "తెలుగు ముఖ్య వార్తలు",
+      "details": [
+        "Indian Railways: రైలు ప్రయాణికులకు బిగ్ అలర్ట్.. 14 రైళ్ల సూపర్‌ఫాస్ట్ హోదా తొలగింపు HMTV Indian Railways: సూపర్‌ఫాస్ట్‌లు.. ఇక సాధారణ ఎక్స్‌ప్రెస్‌లుగా.. Eenadu సాధారణ ఎక్స్‌ప్రెస్‌లుగా సూపర్‌ఫాస్ట్‌ రైళ్లు Sakshi అమల్లోకి దక్షిణ మధ్య రైల్వే కొత్త టైంటేబుల్- ఈ రైళ్ల టైమింగ్స్ మార్పు- కొత్త సర్వీసులు..! Oneindia Telugu ఏపీలో ఈ ఎక్స్‌ప్రెస్ రైళ్ల టైమింగ్స్ మారాయి.. జనవరి 1 నుంచి"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZi1yV01hVnB2M2JmR0lzdUt6VV9SRWE1VkJFczRZaVZ0SEd0ajlpLWppYUZESnlUOTRTZk9Ga294M181OXo1Nkh5U1BjaUxvbHpleFYxaHNsVHNtQ0FnTEhfai12OUFqakFRNGRlUFRra1NIZ0RiTTA3LUdzdTN6YV9tVm9lbWNraHNRTXhQSU9VS1VZaVE2WFZCdlMxZEZfa3g4MW40ZWpBVW5LX1c3MmlWTlNWS1V3MEZKZlhDT3VVV00tbDUzdA?oc=5"
+    },
+    {
+      "id": "auto_2172c54440db",
+      "kind": "general_news",
+      "exam": "all",
+      "badge": "📰 తెలుగు లైవ్ న్యూస్",
+      "date": "02 Jan 2027",
+      "isoDate": "2027-01-02",
+      "time": "08:04 AM IST",
+      "title": "గురేజ్‌ లోయలో మంచు బీభత్సం.. మరో గ్రామంలో 13 మంది మృతి! - V6 Velugu",
+      "origTitle": "",
+      "org": "తెలుగు ముఖ్య వార్తలు",
+      "details": [
+        "గురేజ్‌ లోయలో మంచు బీభత్సం.. మరో గ్రామంలో 13 మంది మృతి! V6 Velugu జమ్మూ కాశ్మీర్‌లో కళ్లముందే కుప్పకూలిన మంచు దిబ్బ.. షాకింగ్ వీడియో వైరల్ Andhrajyothy అంత్యక్రియలు కూడా చేయలేకపోతున్నాం..సాయం చేయండి: గురేజ్ ఎమ్మెల్యే కన్నీళ్లు V6 Velugu Another Avalanche | గురేజ్ ఏరియాలో మ‌రో హిమోత్పాతం.. 13 మంది దుర్మ‌ర‌ణం..! Namasthe Telangana మృత్యుఘోష.. 60 మంది దుర్మరణం! Oneindia Telugu"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSUxjTVgwSkZGOElXbWpFN1dfeVNIQTZxQWR2bzc3R0hJWjJldUgwT205U3ZyLV9VMEIyR3Y4Um9MNjg5WmdCZVl4dWZHeEdjWlI2Wi1RNzMyUXpvNXBBSFMyVFNxai1Tb21fUEJqZ1hnbUxQVk5MZUlCZ2c1eVY3a0l3TjVKMWxtM0FGN3FFS0xXcnhfUG9MTXJQYXZ2aUVtR3M0bXdua0dJQkczSTBtdDFaTHcwQ0NqSWROQm9nSlgtZ3FCcjh0ZkZVWWU?oc=5"
+    },
+    {
+      "id": "auto_c16fbbfa5ae7",
+      "kind": "general_news",
+      "exam": "all",
+      "badge": "📰 తెలుగు లైవ్ న్యూస్",
+      "date": "02 Jan 2027",
+      "isoDate": "2027-01-02",
+      "time": "07:42 AM IST",
+      "title": "ఇరాన్‌పై దాడులు విజయవంతమయ్యాయ్: డొనాల్డ్ ట్రంప్ - Andhrajyothy",
+      "origTitle": "",
+      "org": "తెలుగు ముఖ్య వార్తలు",
+      "details": [
+        "ఇరాన్‌పై దాడులు విజయవంతమయ్యాయ్: డొనాల్డ్ ట్రంప్ Andhrajyothy Mother Of All Bombs: ఇరాన్‌పై పేలిన ‘మదర్‌ ఆఫ్‌ ఆల్‌ బాంబ్స్‌’.. Eenadu పశ్చిమాసియాలో భీకర యుద్ధం... ఇరాన్ పై 'మదర్ ఆఫ్ ఆల్ బాంబ్స్' ప్రయోగించిన అమెరికా..! V6 Velugu ఇరాన్‌పై అమెరికా–ఇజ్రాయెల్‌ ఉమ్మడి దాడులు Sakshi Mother of All Bombs: యుద్ధభూమిలో విస్పోటన విశ్వరూపం, అమెరికా వదిలిన 11 టన్నుల యముడు Oneindia Telugu"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGMtNkZfV2FjVlJPMjJzc0NzWFg0czNFUlBwZ1hRanJVTVJSU1o0Q2RYOFZUaFNDR1J2WTlfMHVQTlhNbTlFYmJHNThqZnRTUXo3SU01cGJ4Unh2dGxKUGRkcWVsSkhfS29INmRTTGFVdlJDRW1yU243OExjcTREVEFVVGdZTVF4dThYWkJ6OV9iR002aER6RXlKU0VsVjM3ZWI1SDk3N0J1UXZfMmlpeWZoRVF5YUo5S2o4cWl2QnVRSXhib1g0XzNQYmNRbl96Y1d6UFo2YXFySzl3?oc=5"
+    },
+    {
+      "id": "auto_c88607462d97",
+      "kind": "general_news",
+      "exam": "all",
+      "badge": "📰 తెలుగు లైవ్ న్యూస్",
+      "date": "02 Jan 2027",
+      "isoDate": "2027-01-02",
+      "time": "07:06 AM IST",
+      "title": "రేవంత్‌‌ కు రిటర్న్ గిఫ్ట్ ఇస్తం..కేటీఆర్, నేను బావ బామ్మర్దులమే కాదు.. దోస్తులం కూడా: హరీశ్‌‌ - V6 Velugu",
+      "origTitle": "",
+      "org": "తెలుగు ముఖ్య వార్తలు",
+      "details": [
+        "రేవంత్‌‌ కు రిటర్న్ గిఫ్ట్ ఇస్తం..కేటీఆర్, నేను బావ బామ్మర్దులమే కాదు.. దోస్తులం కూడా: హరీశ్‌‌ V6 Velugu Harish Rao: ‘నోటీసు ఇవ్వకుండానే శైలిమపై లుకౌటా?.. కోర్టులను కించపరచడమే’ Eenadu KCR, చంద్రబాబు TDPలో ఎవరు సీనియర్.. ఎవరికి ఎవరు గురువు..? సోషల్ మీడియాలో చర్చ Samayam Telugu \"కృష్ణా జలాల పంపిణీ విషయంలో తెలంగాణకు కేసీఆర్ మరణ శాసనం \" Oneindia Telugu రేవంత్ రెడ్డికి హరీష్ రావు మా"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUURQSDlfWGE0ckJDRmVEZGdaaGpqU2NGYXF0Vk1pb3FqUXNDSWVmY3BjMU1xTnpvZnA2NWJVekJxelZ0dExjb3Nic012WGN2ejZsdFNWOFdqVHB6LUQyeHZiT1lCV0djMmczTnp5aFpsbDNuaTZzZDRuMVdjMU5VV2ZOQmtJMXJKWFBUcl95cUpfdEFaaGlUSjcxckpvcnpYaXh6VE0tV0I5MHp2dTBvQVJmUVh3SlUyRmY0VWtpYUprR1hiTVZtdUhrcmh6WlFaMzFzcW16cw?oc=5"
+    },
+    {
+      "id": "auto_52a6fbdb4090",
+      "kind": "general_news",
+      "exam": "all",
+      "badge": "📰 తెలుగు లైవ్ న్యూస్",
+      "date": "02 Jan 2027",
+      "isoDate": "2027-01-02",
+      "time": "06:56 AM IST",
+      "title": "Hyderabad Police: 2027 న్యూ ఇయర్ వేడుకలు.. హైదరాబాద్ పోలీస్ సరికొత్త రికార్డ్ - 10TV Telugu",
+      "origTitle": "",
+      "org": "తెలుగు ముఖ్య వార్తలు",
+      "details": [
+        "Hyderabad Police: 2027 న్యూ ఇయర్ వేడుకలు.. హైదరాబాద్ పోలీస్ సరికొత్త రికార్డ్ 10TV Telugu kumaram bheem asifabad- జిల్లాలో న్యూ ఇయర్‌ సందడి Andhrajyothy కోటి ఆశలతో.. కొత్త కాంతులతో! Eenadu హైదరాబాద్‌లో సందడిగా న్యూ ఇయర్ వేడుకలు (ఫొటోలు) Sakshi పోలీస్ శాఖకు వెన్నెముక మినిస్టీరియల్ సిబ్బందే : డీజీపీ సీవీ ఆనంద్ Disha daily"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSlotMVRFTVNsdEpGVlhCM0dtam4tM2ZFSnJqNE81SWhKd3ZWQXBqcWlSY2JJWnRBbFZSaGlGTGY5R19TeGtpSjc4SHZtRGxfNHVybWFqd1pyNEhjWEdoUEhtUC00aF9vdDZDSE1qRDM3cklDUm1KNVV5Y1dQZlpPcTJlT2V6YW1hUzlDdEpkZUlyVmQyU3NKUkdyUlVsaDZ0NWNCb09PQVRPai1heXV6QjlreXVLdGxmNU5oRkNWRnE5c25SYkJuY25sYmtzLTg?oc=5"
     },
     {
       "id": "auto_3cd126e5f90b",
@@ -2386,6 +2471,23 @@
       ],
       "examTip": "",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGMXFLdU82cFkzOVI1S05aM1dFLWFtNmpQVEFYQ0p2ek0xSzltZmpjRUZ4ZG0tZFg4V0QtVkpTTzJVOHQxQnI2dnFaSDhRT2dNTURzdnpWdkFaZWNhbnVZbU1aUllZZXJkcFZJcTBjM2Z3SnU3WWo5T0p5Z1PSAXxBVV95cUxQRjFxS3VPNnBZMzlSNUtOWjNXRS1hbTZqUFRBWENKdnpNMUs5bWZqY0VGeGRtLWRYOFdELVZKU08yVTh0MUJyNnZxWkg4UU9nTU1Ec3Z6VnZBWmVjYW51WW1NWlJZWWVyZHBWSXEwYzNmd0p1N1lqOU9KeWdT?oc=5"
+    },
+    {
+      "id": "auto_612db7dcd4c9",
+      "kind": "general_news",
+      "exam": "all",
+      "badge": "📰 తెలుగు లైవ్ న్యూస్",
+      "date": "02 Jan 2027",
+      "isoDate": "2027-01-02",
+      "time": "04:52 AM IST",
+      "title": "KTR: శైలిమపై లుకౌట్‌.. కోర్టు పరిధిని అధిగమించడమే: కేటీఆర్‌ - Eenadu",
+      "origTitle": "",
+      "org": "తెలుగు ముఖ్య వార్తలు",
+      "details": [
+        "KTR: శైలిమపై లుకౌట్‌.. కోర్టు పరిధిని అధిగమించడమే: కేటీఆర్‌ Eenadu KTR: లుకౌట్ సర్క్యులర్.. కోర్టు పరిధిని అతిక్రమించే ప్రయత్నమే: కేటీఆర్‌ Eenadu అండాల దందా కేసు.. కేటీఆర్ భార్య శైలిమకు లుక్ అవుట్ సర్క్యులర్ జారీ Andhrajyothy లుకౌట్‌ నోటీసులపై కేటీఆర్‌ స్పందన Sakshi కేటీఆర్ భార్య శైలిమకు మధ్యంతర రక్షణ కల్పించాలి.. హైకోర్టులో వాదనలు Hindustan Times"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM1AtQTdWZll2akRIYV9VenNCdlZzZW5vcTBYdXJhaVZDVnlzc0g3ZU5pWkRFaXc5Tlp2UkRYZXU4ZEJhaWMycHhsaWhrRW5hOXRsX3NBRVI5Ym9KRmtJT3pXVFBlSGVaMWx4bVZCYUxUbGZ3QTZMelIxTi0xbW5fNTZ0cnl5U3pvS2NRbEVoaXpGN0dxV3NmMEdVLXZVZTFiWFRkMXNjT0ZuUlRtOUFJ0gGvAUFVX3lxTE8zUC1BN1ZmWXZqREhhX1V6c0J2VnNlbm9xMFh1cmFpVkNWeXNzSDdlTmlaREVpdzlOWnZSRFhldThkQmFpYzJweGxpaGtFbmE5dGxfc0FFUjlib0pGa0lPeldUUGVIZVoxbHhtVkJhTFRsZndBNkx6UjFOLTFtbl81NnRyeXlTem9LY1FsRWhpekY3R3FXc2YwR1UtdlVlMWJYVGQxc2NPRm5SVG05QUk?oc=5"
     },
     {
       "id": "auto_bbe147228d2f",
@@ -2677,6 +2779,23 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDFDN1hhQzdxUDhITHlGSjE0WEwydHNHTW1xZUVoeTVGQlcwdmJKdDd5ZHFtWGNTaGE4OEdKaF81SkxxWlJ2NDF0QXFKWmdZdWYzX1pKczRnNUJsdEl3RENKZWlBbDFFY2tEWVB4RWpvTXZPTFJEbmNYTXNMaTF1ckFULVB2QjQ0WllWNkNpZF90TjYyNnJWV291TGFBLWtrb2dnRm50UzI1Zi1rYlI4bDlreXNfZ2tEaFHSAb8BQVVfeXFMT01jWXpRTGF5SEpHUmFaOEEyaGttX3drYk5fZ01iTzU3dHdrS2k1R3hHNG5RbW8tNnJWRkRnUERKc010VVNHa29ES09LVzM4cUl2OGhLcWJrZ084R1ZhclR0WGw3Qkx1RjJsRG9zT2FtVXdINWtSSkN4S0NVQW5fSkJoRVMyWTJIR3VOeU5rWWdjbGhISVlPY2t3ZTZXX2FNTk5kTFRoSFZwTzNyT3NsOGdLeDNJSlk0NUlfdFgwd28?oc=5"
     },
     {
+      "id": "auto_58f424829592",
+      "kind": "general_news",
+      "exam": "all",
+      "badge": "📰 తెలుగు లైవ్ న్యూస్",
+      "date": "01 Jan 2027",
+      "isoDate": "2027-01-01",
+      "time": "11:14 AM IST",
+      "title": "గడువులోగా రీ–సర్వే పూర్తి కావాలి - Sakshi",
+      "origTitle": "",
+      "org": "తెలుగు ముఖ్య వార్తలు",
+      "details": [
+        "గడువులోగా రీ–సర్వే పూర్తి కావాలి Sakshi భూముల రీసర్వే ప్రక్రియలో వేగం పెంచాలి Andhrajyothy రైతుల సమక్షంలోనే సర్వే Sakshi భూముల రీసర్వే బిల్లుకు మండలి ఆమోదం Namasthe Telangana భూముల రీ సర్వే పనులను పారదర్శకంగా, పకడ్బందీగా చేపట్టాలి SIRA NEWS"
+      ],
+      "examTip": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10V3llMVJnRHFoQ2xwUVYzVFhXb3BqeHBvRk9ZVUU5dFJzQk4xSm9PcEM2MGx4UW53a2t2WGN1NnptU2FETDN1WkkzSVJJLTYwUEQzZXFhejM3WmZHZUZBN014MA?oc=5"
+    },
+    {
       "id": "auto_7ae32f2f89db",
       "kind": "general_news",
       "exam": "all",
@@ -2760,183 +2879,9 @@
       ],
       "examTip": "",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU2hCdDd1NU1Ba2VLa1F5YVNONTQ4d0I0Um41NGY0OGFNdG1vVExPM3hZSnV3SktMLUVEakx3QXVuQVZmVUJyTnBubmROWDNOblpjQmp3dlNBSU1HcENhMHQzWlN1cGE1UVBrM2VCZm1nWWJETEZuMmRLR1Fva2Y2WjB0NnlvbHI1dExPOXBaNWRHdjd4UUhQMHotVFNYdkg10gGgAUFVX3lxTE1TaEJ0N3U1TUFrZUtrUXlhU041NDh3QjRSbjU0ZjQ4YU10bW9UTE8zeFlKdXdKS0wtRURqTHdBdW5BVmZVQnJOcG5uZE5YM05uWmNCand2U0FJTUdwQ2EwdDNaU3VwYTVRUGszZUJmbWdZYkRMRm4yZEtHUW9rZjZaMHQ2eW9scjV0TE85cFo1ZEd2N3hRSFAwei1UU1h2SDU?oc=5"
-    },
-    {
-      "id": "auto_6689da4b3c5b",
-      "kind": "general_news",
-      "exam": "all",
-      "badge": "📰 తెలుగు లైవ్ న్యూస్",
-      "date": "01 Jan 2027",
-      "isoDate": "2027-01-01",
-      "time": "10:25 AM IST",
-      "title": "PNB MCLR: కొత్త సంవత్సరం వేళ ప్రభుత్వ బ్యాంక్ షాక్.. భారీగా వడ్డీ రేట్ల పెంపు.. జనవరి 1 నుంచే అమలు - Samayam Telugu",
-      "origTitle": "",
-      "org": "తెలుగు ముఖ్య వార్తలు",
-      "details": [
-        "PNB MCLR: కొత్త సంవత్సరం వేళ ప్రభుత్వ బ్యాంక్ షాక్.. భారీగా వడ్డీ రేట్ల పెంపు.. జనవరి 1 నుంచే అమలు Samayam Telugu Canara Bank: రుణగ్రహీతలకు షాకిచ్చిన కెనరా బ్యాంక్.. రుణాలపై వడ్డీ రేట్లు పెంపు..! Goodreturns న్యూఇయర్ వేళ.. భారీగా వడ్డీ రేట్ల పెంచిన పంజాబ్ నేషనల్ బ్యాంకు, లోన్లు తీసుకున్నవారికి షాక్ BigTvLive PNB: కొత్త సంవత్సరం వేళ షాకిచ్చిన పంజాబ్ నేషనల్ బ్యాంక్.. రుణాలపై వడ్డ"
-      ],
-      "examTip": "",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQX1V1UVBMUzBDaDBXOUQ5bmxKLVFLRy1hRlJzVk0xVjFoakVVejQ5ZHlvYXhhVjNZM0hOeTdJeVJPd2p4SXRBcm90MXdfNnJzczdic29maUxtSmZIM1hYYzVTU3p3RmhxdjhSTEVlREFGejN0eHNlSXU2Zlk4WnNXdFpSX1JGcGVyWmNrVURZb3hnM2g3ZjlmbWdfN2RBbFlCYmh0Q1ozQkpBNi1yV21ib2RPS1FCSjhuRG0tLVB3V3BDZFFTUnRjSlUzN2FXVW1fRVBZY0pXOUlVSUV5d3FBT0E3VUcxYlEzRHIwU1EwWm84YkxoVjZPRk1seHNLWVo2eDJwY3FfTTRMU2ZDTVHSAZMCQVVfeXFMTVluN3g5MWNuVTUxeXdVb3kwQVl3WTU4eVRsZkM4N01zX0N0amVERzNiUTRoaWRESk9icXYyTEgwTnpZbGFuRnlhMlp6MzhlamtPaGRHcU96Ry0xYUNzLWxEMkplYnFMN2VQaEM0c29hR0lEN1NFeHp6OWY0d2lqNEhLdDZDWUdiZUMyZU1YWmhTOUhNcjNIU3doT2NDMEdhWm82VlNkbklyZTh6dlFkMkRXWVljOFpDWkV4ZkYwaHhQWkRna2ZtUy1VSnU5dmdxakhKcjdhNlExM3I5a2E5OWN4V1d2S1BqSkthMW5PTC1PbVk1blk5WUZDQjUteHdzaVRmOEF2LWlwVVJwYU5WcXBRdFU?oc=5"
-    },
-    {
-      "id": "auto_2e0ce0b44b2c",
-      "kind": "general_news",
-      "exam": "all",
-      "badge": "📰 తెలుగు లైవ్ న్యూస్",
-      "date": "01 Jan 2027",
-      "isoDate": "2027-01-01",
-      "time": "10:03 PM IST",
-      "title": "PM Modi replies to Tarique Rahman: బంగ్లాదేశ్‌ ప్రధాని విషెస్‌.. స్పందించిన మోదీ - Eenadu",
-      "origTitle": "",
-      "org": "తెలుగు ముఖ్య వార్తలు",
-      "details": [
-        "PM Modi replies to Tarique Rahman: బంగ్లాదేశ్‌ ప్రధాని విషెస్‌.. స్పందించిన మోదీ Eenadu బంగ్లా ప్రధానికి మోడీ రియాక్షన్- హసీనా వివాదం వేళ..! Oneindia Telugu ప్రధాని మోదీకి 'జామదానీ కుర్తా' గిఫ్ట్.. భారత్‌తో బంధం పునరుద్ధరణకు బంగ్లాదేశ్ ప్రధాని తారిఖ్ రెహమాన్ కొత్త అడుగు! News18 Telugu హసీనాా వివాదం వేళ.. బంగ్లాదేశ్ ప్రధాని నూతన సంవత్సర శుభాకాంక్షలు.. స్పందించిన ప్రధాన మంత్రి మో"
-      ],
-      "examTip": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZWU1akRfanBicnBocXBMMmtuajFrQ1V4UFJYZlhkdmdQT2lUMTJDbzBtUVhBNzZfeFlRYTJVZWhRNFNCQlJCYjBabUZUNnF4Z3ozU0FEVkVDcEFNUDdYalhqekNhNUNfX0FsNXo4R3hvX2JTdFBLbmtJOGFnTEx1UWpJVm5JWF9QVEJJc0xOdXM2YTlXX0VoWDRZUzU3bkJuWDdZakt3ekRDUdIBqgFBVV95cUxNZWU1akRfanBicnBocXBMMmtuajFrQ1V4UFJYZlhkdmdQT2lUMTJDbzBtUVhBNzZfeFlRYTJVZWhRNFNCQlJCYjBabUZUNnF4Z3ozU0FEVkVDcEFNUDdYalhqekNhNUNfX0FsNXo4R3hvX2JTdFBLbmtJOGFnTEx1UWpJVm5JWF9QVEJJc0xOdXM2YTlXX0VoWDRZUzU3bkJuWDdZakt3ekRDUQ?oc=5"
-    },
-    {
-      "id": "auto_abdabd9cce6f",
-      "kind": "general_news",
-      "exam": "all",
-      "badge": "📰 తెలుగు లైవ్ న్యూస్",
-      "date": "01 Jan 2027",
-      "isoDate": "2027-01-01",
-      "time": "09:51 AM IST",
-      "title": "తిరుపతి జిల్లాలో ఘోర రోడ్డు ప్రమాదం.. ముగ్గురి మృతి - Andhrajyothy",
-      "origTitle": "",
-      "org": "తెలుగు ముఖ్య వార్తలు",
-      "details": [
-        "తిరుపతి జిల్లాలో ఘోర రోడ్డు ప్రమాదం.. ముగ్గురి మృతి Andhrajyothy tirupati: న్యూ ఇయర్‌ వేడుకల వేళ విషాదం.. కారు బోల్తాపడి ముగ్గురు యువతుల మృతి Eenadu Tragedy | నూతన సంవత్సర వేళ ఏపీలో రోడ్డు ప్రమాదాలు..ముగ్గురు సాఫ్ట్‌వేర్‌ యువతులతో పాటు నలుగురు యువకులు దుర్మరణం Namasthe Telangana తిరుపతి: న్యూ ఇయర్‌ వేడుకల వేళ విషాదం Sakshi నూతన సంవత్సర వేళ విషాదం.. తిరుపతిలో ముగ్గురు యువతుల దుర"
-      ],
-      "examTip": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYmVLeG5NdE53NFNKeDNJRWZLazNNUHN4RDlMRy1wVWhSSzlkaTlNWDRLUm05U01YbFhuZmhoOXRWdGRLd3lSSVl5bVQxLUhiVzJWWThyN2xFeGJ5Y2lGYlpQU1dsQ3FFdm1oODQtQlo4MG10NHA5Nkk1WURsT3lDeFg2SkZRNFAteDFqQ2ZEa1l3WFNXVWcxQmlqUjZXWDJCWW9DaTNvZFRSOUFQS2Vxa3BB?oc=5"
-    },
-    {
-      "id": "auto_deebe8cb4769",
-      "kind": "general_news",
-      "exam": "all",
-      "badge": "📰 తెలుగు లైవ్ న్యూస్",
-      "date": "01 Jan 2027",
-      "isoDate": "2027-01-01",
-      "time": "09:39 PM IST",
-      "title": "రుషికొండ భవనాలపై రాజకీయ దుమారం.. పల్లా శ్రీనివాసరావు ఆరోపణలు, వైసీపీ ఖండన - Suryaa News",
-      "origTitle": "",
-      "org": "తెలుగు ముఖ్య వార్తలు",
-      "details": [
-        "రుషికొండ భవనాలపై రాజకీయ దుమారం.. పల్లా శ్రీనివాసరావు ఆరోపణలు, వైసీపీ ఖండన Suryaa News ప్రజలకు ఉపయోగపడేలా రిషికొండ భవనాలు Prajasakti Amarnath | రుషికొండ భవనాల నిర్మాణాలపై వైఎస్‌ జగన్‌పై తప్పుడు ప్రచారం : మాజీ మంత్రి అమర్‌నాథ్‌ Namasthe Telangana రుషికొండ భవనాల్లో మసాజ్ సెంటర్ ఎందుకు?: వైఎస్ జగన్‌ను ప్రశ్నించిన టీడీపీ రాష్ట్ర అధ్యక్షులు పల్లా శ్రీనివాసరావ Times Now Telugu పేరు టూ"
-      ],
-      "examTip": "",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE9VSEtLcUE2RWcxT0ZaekIwaFN6dlQ2SHh3blRiM3FCS0VZeGY0Zk94aXFwMlJvbXBmbTYtTFlFcnFqNmhtUHJkZGF5OVU4TW9fLVF5eEVsOTV4Zl9Oc2VNQ05BTWEzTlRyQThadmRzYnZlUVJVaVhEZHNHT1pvRHRQWmxhdVo2RHlyYUNHbnQ1bzhHekJCaG1HeUhBQjFFSHl0OGYydXBNdVhuaU95dE5zclBMbDU00gGuAUFVX3lxTE1NQnpiU2NadWtDdWp4cldmeWpSRkw1cXdUTWFpaGN2VmJldklzeEdpMnNKTEEtc0JBTFIzeWctQzRTem5vTloteWJFbjFiMDdTdE5DNGN1Mms2aTUzRGc4aWpCc3p3TDhXZjloSTdHMFNMa1BxRXhFOTE0VkR2ejJUR1N6eloxUTVnRVk3YVgzMWlWUUI2dHJQTTdxc0ViWWlsQ0VGd2hmQzIxaEw0UQ?oc=5"
-    },
-    {
-      "id": "auto_f525c2df7c85",
-      "kind": "general_news",
-      "exam": "all",
-      "badge": "📰 తెలుగు లైవ్ న్యూస్",
-      "date": "01 Jan 2027",
-      "isoDate": "2027-01-01",
-      "time": "09:35 PM IST",
-      "title": "దయచేసి మమ్మల్ని కాపాడండి.. కశ్మీర్ ఎమ్మెల్యే భావోద్వేగ విజ్ఞప్తి - Andhrajyothy",
-      "origTitle": "",
-      "org": "తెలుగు ముఖ్య వార్తలు",
-      "details": [
-        "దయచేసి మమ్మల్ని కాపాడండి.. కశ్మీర్ ఎమ్మెల్యే భావోద్వేగ విజ్ఞప్తి Andhrajyothy Jammu and Kashmir: ఆగని హిమవిలయం Eenadu మరో ఊరిపై హిమపాశం! Andhrajyothy అంత్యక్రియలు కూడా చేయలేకపోతున్నాం..సాయం చేయండి: గురేజ్ ఎమ్మెల్యే కన్నీళ్లు V6 Velugu Another Avalanche | గురేజ్ ఏరియాలో మ‌రో హిమోత్పాతం.. 13 మంది దుర్మ‌ర‌ణం..! Namasthe Telangana"
-      ],
-      "examTip": "",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVURwU3dJTDF4a0pBcmoxSVlmd3BQMXZUTU5kRTNYdGVTRV9MbzhYM1ZxTkFMQi11TjNBdkU3MVdUZnpiYXZ1c0FlWkh6TndXRDhIZ05NNkRYWXVIUGJJRGVTYWhZQ05OWmYycVBPOE1ZM2xfcGh4amRtdG1DcFlUeTVzMG14YllUTVFhVko4MjBLLTh2VDV6bWZ4VGZWenlBdTR6OXc2MExTaXRJY1FyRFNTWklIY2tuWDlaUnFoTVNfWkhNVC1fdXp5bw?oc=5"
-    },
-    {
-      "id": "auto_843510541394",
-      "kind": "general_news",
-      "exam": "all",
-      "badge": "📰 తెలుగు లైవ్ న్యూస్",
-      "date": "01 Jan 2027",
-      "isoDate": "2027-01-01",
-      "time": "08:41 AM IST",
-      "title": "హోర్ముజ్‌‌లో చమురు నౌకపై దాడి.. ఇద్దరు భారతీయ నావికుల గల్లంతు! - Andhrajyothy",
-      "origTitle": "",
-      "org": "తెలుగు ముఖ్య వార్తలు",
-      "details": [
-        "హోర్ముజ్‌‌లో చమురు నౌకపై దాడి.. ఇద్దరు భారతీయ నావికుల గల్లంతు! Andhrajyothy 13 మంది భారతీయులతో వెళ్తున్న చమురు ట్యాంకర్‌పై దాడి.. | Eenadu హర్మూజ్‌లో మరో నౌకపై దాడి.. ఇద్దరు భారతీయుల గల్లంతు Sakshi భారతీయులున్న నౌకపై అమెరికా డ్రోన్‌ దాడి Andhrajyothy Strait of Hormuz: హర్మూజ్ జలసంధిలో మరో చమురు ట్యాంకర్‌పై దాడి.. ఇద్దరు భారతీయులు గల్లంతు! NewsBytes Telugu"
-      ],
-      "examTip": "",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV2hjbktURVJKWUpZUEE5SExRSmZzRXhWaUFuNDhBZ1hlRkg5YnUxanNiaFZYVlRPbDQzeHlKYlI5YXR1TWMtbUkzQ1NJcU1xbHZjQW1iYWxSblQweW1IUi0zX2Z0MVBYSWpGSFJaV0tfY0ZiQ3N5cmE1ZHQ0WWx6MW9MMmJKT0tqaWZNTzJ5c2NadjhKRklDRGFBckM4SkxEazBGX3pHQ3NVckphamhRWTlNdksxNS1ybnpIb010bzQ1eWUzSVhFQ043ZlBOc3dfd1JsenVB?oc=5"
-    },
-    {
-      "id": "auto_f18986c80627",
-      "kind": "general_news",
-      "exam": "all",
-      "badge": "📰 తెలుగు లైవ్ న్యూస్",
-      "date": "01 Jan 2027",
-      "isoDate": "2027-01-01",
-      "time": "08:30 AM IST",
-      "title": "January 1 Stock Market: న్యూ ఇయర్ వేళ జనవరి 1న ఫోకస్‌లో ఉన్న స్టాక్స్ ఇవే.. లిస్ట్‌లో క్యుపిడ్, లుపిన్, HDFC బ్యాంక్ - Samayam Telugu",
-      "origTitle": "",
-      "org": "తెలుగు ముఖ్య వార్తలు",
-      "details": [
-        "January 1 Stock Market: న్యూ ఇయర్ వేళ జనవరి 1న ఫోకస్‌లో ఉన్న స్టాక్స్ ఇవే.. లిస్ట్‌లో క్యుపిడ్, లుపిన్, HDFC బ్యాంక్ Samayam Telugu జనవరి 1న బ్యాంకులు ఉంటాయా..? మూసివేస్తారా..? ఖాతాదారులు ఈ విషయం తెలుసుకోండి.. TV9 Telugu జనవరి 1న స్టాక్ మార్కెట్‌కు సెలవా.. కొత్త ఏడాది తొలి రోజున సెన్సెక్స్, నిఫ్టీ ట్రేడింగ్ ఉంటుందా.. Goodreturns డిసెంబర్ 31న బ్యాంకులు మూసివేస్తారు? ఆర్‌బిఐ ఎందు"
-      ],
-      "examTip": "",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbmd3Qk56U1JJa2tFQjNDb0lQaHlrbTdBUlM0am1TSUhlUkpGeHVMWmZXaGozQW9SRWNOcDIxNFZlQ09uT1FQM3hxb29jeFhPakE4UVhySkRPdmF1NG00eHNLMHpjUU54SGtJOW9TWkoyUXRpSjZKZDdnYXVKemtLcW9UdkUtUjE4S1ItSzlOMkFpQjdmdmhOdndXelgwSFdlNkNMc3c5dHVNbGU3OHpISVBkMUx2Z1FYUHB1aXdlWjFSTkpWNjA1dHgtcFl3Q29Nbmx1YkQxcDhTWFhwLWgxcEhlZmp5LVBibE5ka0hEczk5VVJoQkNzVdIB_gFBVV95cUxOVWFCVlA5UUY4OGhzRDZNLVFnUmZCcUxZRDQyaENYY2N3c2ZXUHM2bFFDSk92TmxHWV9zeGJVVDdUMFFXbUZub0d2cXlYRWdCTWROM0ZXbHYxOUxScjdhZ1pXLXdOa1dxSnVkQVZYUzB5aF8yMWtKTlRZeENUWU01cWNwd3RWTUpfS0RvMkRVUUk0YjdmdTNENEg3QlROMFpDWjRRM1BLbjdpcXZtVkt1XzB2TlFJMDRLdWx0QjYzSVF6d295YjB4NWVNTTVHaUY5MTR1Y05JLXJHOGtfbE1QaERwWTU3Qm94ck11V1l1QVlVYzg2c19nRzhSc1Bjdw?oc=5"
     }
   ],
   "quiz": [
-    {
-      "q": "దేశంలోనే తొలిసారిగా రాష్ట్రవ్యాప్తంగా 'నైపుణ్య గణన (Skill Census)' ప్రారంభించిన రాష్ట్రం ఏది?",
-      "opts": [
-        "తెలంగాణ",
-        "ఆంధ్రప్రదేశ్",
-        "కర్ణాటక",
-        "గుజరాత్"
-      ],
-      "ans": 1,
-      "exp": "ఆంధ్రప్రదేశ్ ప్రభుత్వం మంగళగిరిలో పైలట్ ప్రాజెక్ట్‌గా దేశంలోనే తొలి స్కిల్ సెన్సస్ ప్రారంభించింది."
-    },
-    {
-      "q": "పిఎం సూర్య ఘర్ ముఫ్త్ బిజిలీ యోజన కింద నెలకు ఎన్ని యూనిట్ల ఉచిత సౌర విద్యుత్ లక్ష్యం?",
-      "opts": [
-        "100 యూనిట్లు",
-        "200 యూనిట్లు",
-        "300 యూనిట్లు",
-        "400 యూనిట్లు"
-      ],
-      "ans": 2,
-      "exp": "కోటి ఇళ్లకు రూఫ్‌టాప్ సోలార్ ద్వారా నెలకు 300 యూనిట్ల ఉచిత విద్యుత్ & రూ.78,000 వరకు సబ్సిడీ."
-    },
-    {
-      "q": "106వ రాజ్యాంగ సవరణ చట్టం (నారీ శక్తి వందన్) ద్వారా మహిళలకు లోక్‌సభ & అసెంబ్లీలలో ఎంత శాతం రిజర్వేషన్?",
-      "opts": [
-        "25%",
-        "30%",
-        "33%",
-        "50%"
-      ],
-      "ans": 2,
-      "exp": "106వ రాజ్యాంగ సవరణ ద్వారా చట్టసభలలో మహిళలకు 33% రిజర్వేషన్ కల్పించారు."
-    },
-    {
-      "q": "'వన్ నేషన్ – వన్ ఎలక్షన్' ఉన్నత స్థాయి కమిటీకి అధ్యక్షత వహించినది ఎవరు?",
-      "opts": [
-        "రామ్ నాథ్ కోవింద్",
-        "వెంకయ్య నాయుడు",
-        "ఎన్.వి. రమణ",
-        "అమితాబ్ కాంత్"
-      ],
-      "ans": 0,
-      "exp": "మాజీ రాష్ట్రపతి రామ్ నాథ్ కోవింద్ కమిటీ జమిలి ఎన్నికలపై కేంద్రానికి నివేదిక సమర్పించింది."
-    },
-    {
-      "q": "భారతదేశంలో 'గ్రీన్ హైడ్రోజన్ & గ్రీన్ అమోనియా హబ్'గా ఆంధ్రప్రదేశ్‌లో ఏ నగరం అభివృద్ధి చెందుతోంది?",
-      "opts": [
-        "నెల్లూరు",
-        "కాకినాడ",
-        "కర్నూలు",
-        "తిరుపతి"
-      ],
-      "ans": 1,
-      "exp": "AP గ్రీన్ హైడ్రోజన్ పాలసీ కింద కాకినాడ దేశంలోనే ప్రధాన గ్రీన్ అమోనియా హబ్‌గా ఎదుగుతోంది."
-    },
     {
       "q": "భారతదేశపు 53వ ప్రధాన న్యాయమూర్తి (CJI) ఎవరు?",
       "opts": [
@@ -2991,64 +2936,64 @@
       ],
       "ans": 1,
       "exp": "ఫ్రాన్స్ (ఈఫిల్ టవర్ వద్ద ప్రారంభం), UAE, సింగపూర్, శ్రీలంక, మారిషస్, నేపాల్ & భూటాన్లలో UPI సేవలు అందుబాటులో ఉన్నాయి."
+    },
+    {
+      "q": "16వ ఆర్థిక సంఘం (2026-31) చైర్మన్ ఎవరు?",
+      "opts": [
+        "డా. అరవింద్ పనగారియా",
+        "ఎన్.కె. సింగ్",
+        "రఘురామ్ రాజన్",
+        "అమితాబ్ కాంత్"
+      ],
+      "ans": 0,
+      "exp": "16వ ఆర్థిక సంఘం చైర్మన్ డా. అరవింద్ పనగారియా; కార్యదర్శి ఋత్విక్ రంజనం పాండే."
+    },
+    {
+      "q": "సెమికాన్ 2.0 (Semicon India) కింద 'డిజైన్ పిల్లర్' ప్రధాన లక్ష్యం ఏమిటి?",
+      "opts": [
+        "సెమీకండక్టర్ చిప్ డిజైన్ & స్టార్టప్స్ ప్రోత్సాహం",
+        "రైల్వే విద్యుదీకరణ",
+        "సౌర పార్కుల నిర్మాణం",
+        "బ్యాంకుల విలీనం"
+      ],
+      "ans": 0,
+      "exp": "కేంద్ర ఎలక్ట్రానిక్స్ & ఐటీ మంత్రి అశ్విని వైష్ణవ్ సెమికాన్ 2.0 కింద డిజైన్ పిల్లర్‌ను ప్రారంభించారు."
+    },
+    {
+      "q": "'స్వర్ణాంధ్ర విజన్-2047' ప్రకారం 2047 నాటికి AP ఆర్థిక వ్యవస్థ లక్ష్యం ఎంత?",
+      "opts": [
+        "$1.2 ట్రిలియన్",
+        "$2.4 ట్రిలియన్",
+        "$3.8 ట్రిలియన్",
+        "$5.0 ట్రిలియన్"
+      ],
+      "ans": 1,
+      "exp": "2047 నాటికి ఆంధ్రప్రదేశ్‌ను $2.4 ట్రిలియన్ ఆర్థిక వ్యవస్థగా తీర్చిదిద్దడం స్వర్ణాంధ్ర విజన్ లక్ష్యం."
+    },
+    {
+      "q": "భారతదేశపు తొలి 'భారతీయ అంతరిక్ష స్టేషన్ (BAS)' పూర్తి నిర్మాణ లక్ష్య సంవత్సరం ఏది?",
+      "opts": [
+        "2028",
+        "2030",
+        "2035",
+        "2040"
+      ],
+      "ans": 2,
+      "exp": "ఇస్రో 2028లో తొలి మాడ్యూల్, 2035 నాటికి పూర్తి భారతీయ అంతరిక్ష స్టేషన్ నిర్మించనుంది."
+    },
+    {
+      "q": "ఆయుష్మాన్ భారత్ (PM-JAY) కింద ఎంత వయస్సు పైబడిన వారందరికీ ఆదాయంతో సంబంధం లేకుండా రూ.5 లక్షల ఉచిత ఆరోగ్య బీమా?",
+      "opts": [
+        "60 ఏళ్లు",
+        "65 ఏళ్లు",
+        "70 ఏళ్లు",
+        "75 ఏళ్లు"
+      ],
+      "ans": 2,
+      "exp": "70 ఏళ్లు పైబడిన సీనియర్ సిటిజన్లందరికీ ఆయుష్మాన్ వయ వందన కార్డు ద్వారా రూ.5 లక్షల ఉచిత బీమా."
     }
   ],
   "gkQuiz": [
-    {
-      "q": "భారత రిజర్వ్ బ్యాంక్ (RBI) ఏ సంవత్సరంలో స్థాపించబడింది మరియు ప్రధాన కార్యాలయం ఎక్కడ?",
-      "opts": [
-        "1935 — ముంబై",
-        "1947 — న్యూఢిల్లీ",
-        "1950 — కోల్‌కతా",
-        "1969 — చెన్నై"
-      ],
-      "ans": 0,
-      "exp": "హిల్టన్ యంగ్ కమిషన్ సిఫార్సుతో 1935 ఏప్రిల్ 1న RBI స్థాపించబడింది; 1949లో జాతీయం చేయబడింది."
-    },
-    {
-      "q": "తెలంగాణలోని ప్రసిద్ధ 'రామప్ప ఆలయం' (యునెస్కో వారసత్వ సంపద) ఏ వంశ కాలంలో నిర్మించబడింది?",
-      "opts": [
-        "శాతవాహనులు",
-        "కాకతీయులు",
-        "విజయనగర రాజులు",
-        "కుతుబ్ షాహీలు"
-      ],
-      "ans": 1,
-      "exp": "1213లో కాకతీయ గణపతిదేవుని సేనాని రేచర్ల రుద్రుడు ములుగు జిల్లాలో రామప్ప (రుద్రేశ్వర) ఆలయాన్ని నిర్మించాడు."
-    },
-    {
-      "q": "భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) ఏ తేదీన స్థాపించబడింది?",
-      "opts": [
-        "1958 జనవరి 1",
-        "1969 ఆగస్టు 15",
-        "1975 ఏప్రిల్ 19",
-        "1982 జూలై 12"
-      ],
-      "ans": 1,
-      "exp": "డా. విక్రమ్ సారాభాయ్ ఆధ్వర్యంలో 1969 ఆగస్టు 15న బెంగళూరు కేంద్రంగా ISRO స్థాపించబడింది."
-    },
-    {
-      "q": "పంచాయతీ రాజ్ సంస్థలకు రాజ్యాంగ హోదా కల్పించిన రాజ్యాంగ సవరణ ఏది?",
-      "opts": [
-        "42వ సవరణ",
-        "61వ సవరణ",
-        "73వ సవరణ (1992)",
-        "101వ సవరణ"
-      ],
-      "ans": 2,
-      "exp": "73వ రాజ్యాంగ సవరణ 11వ షెడ్యూల్‌ను చేర్చింది; 1993 ఏప్రిల్ 24న అమల్లోకి వచ్చింది."
-    },
-    {
-      "q": "ఆంధ్రప్రదేశ్ 'కొల్లేరు సరస్సు' ఏ రెండు నదుల డెల్టాల మధ్య ఉంది?",
-      "opts": [
-        "గోదావరి & కృష్ణా",
-        "కృష్ణా & పెన్నా",
-        "పెన్నా & కావేరి",
-        "వంశధార & నాగావళి"
-      ],
-      "ans": 0,
-      "exp": "కొల్లేరు సరస్సు ఆసియాలోని అతిపెద్ద మంచినీటి సరస్సులలో ఒకటి — ఇది ఏలూరు/కృష్ణా జిల్లాల మధ్య ఉంది."
-    },
     {
       "q": "భారతదేశంలో 'బంగారు విప్లవం (Golden Revolution)' దేనికి సంబంధించినది?",
       "opts": [
@@ -3103,6 +3048,61 @@
       ],
       "ans": 1,
       "exp": "కాలేయం (Liver) మానవ శరీరంలో అతిపెద్ద గ్రంథి; ఇది పిత్తరసాన్ని (Bile) ఉత్పత్తి చేస్తుంది."
+    },
+    {
+      "q": "భారతదేశ ప్రామాణిక రేఖాంశం (82°30' E) ఆంధ్రప్రదేశ్‌లోని ఏ నగరం గుండా వెళ్తుంది?",
+      "opts": [
+        "విజయవాడ",
+        "కాకినాడ",
+        "విశాఖపట్నం",
+        "నెల్లూరు"
+      ],
+      "ans": 1,
+      "exp": "భారత ప్రామాణిక రేఖాంశం (IST) UP, MP, ఛత్తీస్‌గఢ్, ఒడిశా & AP లోని కాకినాడ మీదుగా వెళుతుంది."
+    },
+    {
+      "q": "భారత జాతీయ కాంగ్రెస్ (INC) 1885 లో ఎక్కడ స్థాపించబడింది?",
+      "opts": [
+        "కోల్‌కతా",
+        "బొంబాయి (ముంబై)",
+        "మద్రాసు",
+        "లాహోర్"
+      ],
+      "ans": 1,
+      "exp": "ఎ.ఓ. హ్యూమ్ చొరవతో 1885 డిసెంబర్ 28న బొంబాయిలో INC స్థాపించబడింది; తొలి అధ్యక్షుడు డబ్ల్యూ.సి. బెనర్జీ."
+    },
+    {
+      "q": "'ఆముక్తమాల్యద' అనే తెలుగు కావ్యాన్ని రచించిన విజయనగర చక్రవర్తి ఎవరు?",
+      "opts": [
+        "దేవరాయలు II",
+        "శ్రీకృష్ణదేవరాయలు",
+        "హరిహర రాయలు",
+        "బుక్కరాయలు"
+      ],
+      "ans": 1,
+      "exp": "శ్రీకృష్ణదేవరాయలు తెలుగులో 'ఆముక్తమాల్యద', సంస్కృతంలో 'జాంబవతీ కళ్యాణం' రచించారు."
+    },
+    {
+      "q": "ధ్వని వేగం (Speed of Sound) అత్యధికంగా దేనిలో ఉంటుంది?",
+      "opts": [
+        "శూన్యం",
+        "వాయువులు",
+        "ద్రవాలు",
+        "ఘన పదార్థాలు (ఉక్కు)"
+      ],
+      "ans": 3,
+      "exp": "ధ్వని యాంత్రిక తరంగం కాబట్టి శూన్యంలో ప్రయాణించదు; ఘన పదార్థాలలో (ముఖ్యంగా ఉక్కులో) వేగం అత్యధికం."
+    },
+    {
+      "q": "భారతదేశపు తొలి 'బయోస్ఫియర్ రిజర్వ్' ఏది?",
+      "opts": [
+        "సుందర్బన్స్",
+        "నీలగిరి",
+        "శేషాచలం",
+        "నంధాదేవి"
+      ],
+      "ans": 1,
+      "exp": "నీలగిరి బయోస్ఫియర్ రిజర్వ్ (1986) భారతదేశపు తొలి బయోస్ఫియర్ రిజర్వ్."
     }
   ]
 }
